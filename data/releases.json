@@ -1,6 +1,6 @@
 {
   "source": "https://www.notateslaapp.com/software-updates/history/",
-  "scrapedAt": "2026-11-26T22:04:41.499Z",
+  "scrapedAt": "2026-11-29T02:22:42.999Z",
   "categories": [
     "Vehicle OS",
     "Autopilot / Full Self-Driving",
@@ -55,12 +55,12 @@
     "Productivity": 80,
     "Safety / Emergency": 645,
     "Service / Support": 219,
-    "UI / Visualization": 577,
+    "UI / Visualization": 580,
     "Onboarding / Tutorial": 110,
     "Scenario / Mode": 185
   },
   "releaseCount": 1101,
-  "featureCount": 13243,
+  "featureCount": 13246,
   "releases": [
     {
       "version": "2026.44.1",
@@ -361,7 +361,8 @@
             "S",
             "3",
             "X",
-            "Y"
+            "Y",
+            "CT"
           ],
           "categories": [
             "Range / Charging / Energy"
@@ -771,6 +772,24 @@
           "primaryCategory": "Security"
         },
         {
+          "id": "improved-parked-visualization-202638-detail",
+          "title": "Improved Parked Visualization",
+          "type": "undocumented",
+          "description": "Tesla has applied the Unreal Engine parked visualization to HW3 vehicles with AMD Ryzen infotainment units. Previously, these improved visuals were limited to HW4 vehicles with AMD Ryzen.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/spring-update-new-visualizations-3.webp/80366bf07db954b6707af016793ab5ea/spring-update-new-visualizations-3.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y"
+          ],
+          "categories": [
+            "UI / Visualization"
+          ],
+          "primaryCategory": "UI / Visualization"
+        },
+        {
           "id": "model-y-l-badge-animation-202638-detail",
           "title": "Model Y L Badge Animation",
           "type": "undocumented",
@@ -999,6 +1018,24 @@
             "Security"
           ],
           "primaryCategory": "Security"
+        },
+        {
+          "id": "improved-parked-visualization-2026383-detail",
+          "title": "Improved Parked Visualization",
+          "type": "undocumented",
+          "description": "Tesla has applied the Unreal Engine parked visualization to HW3 vehicles with AMD Ryzen infotainment units. Previously, these improved visuals were limited to HW4 vehicles with AMD Ryzen.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/spring-update-new-visualizations-3.webp/80366bf07db954b6707af016793ab5ea/spring-update-new-visualizations-3.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y"
+          ],
+          "categories": [
+            "UI / Visualization"
+          ],
+          "primaryCategory": "UI / Visualization"
         },
         {
           "id": "model-y-l-badge-animation-2026383-detail",
@@ -1330,6 +1367,24 @@
             "Security"
           ],
           "primaryCategory": "Security"
+        },
+        {
+          "id": "improved-parked-visualization-20263845-detail",
+          "title": "Improved Parked Visualization",
+          "type": "undocumented",
+          "description": "Tesla has applied the Unreal Engine parked visualization to HW3 vehicles with AMD Ryzen infotainment units. Previously, these improved visuals were limited to HW4 vehicles with AMD Ryzen.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/spring-update-new-visualizations-3.webp/80366bf07db954b6707af016793ab5ea/spring-update-new-visualizations-3.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y"
+          ],
+          "categories": [
+            "UI / Visualization"
+          ],
+          "primaryCategory": "UI / Visualization"
         },
         {
           "id": "model-y-l-badge-animation-20263845-detail",
@@ -283505,7 +283560,8 @@
         "S",
         "3",
         "X",
-        "Y"
+        "Y",
+        "CT"
       ],
       "categories": [
         "Range / Charging / Energy"
@@ -283968,6 +284024,27 @@
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38/release-notes"
     },
     {
+      "id": "improved-parked-visualization-202638-detail",
+      "title": "Improved Parked Visualization",
+      "type": "undocumented",
+      "description": "Tesla has applied the Unreal Engine parked visualization to HW3 vehicles with AMD Ryzen infotainment units. Previously, these improved visuals were limited to HW4 vehicles with AMD Ryzen.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/spring-update-new-visualizations-3.webp/80366bf07db954b6707af016793ab5ea/spring-update-new-visualizations-3.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y"
+      ],
+      "categories": [
+        "UI / Visualization"
+      ],
+      "primaryCategory": "UI / Visualization",
+      "version": "2026.38",
+      "releaseDate": "September 30, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38/release-notes"
+    },
+    {
       "id": "model-y-l-badge-animation-202638-detail",
       "title": "Model Y L Badge Animation",
       "type": "undocumented",
@@ -284219,6 +284296,27 @@
         "Security"
       ],
       "primaryCategory": "Security",
+      "version": "2026.38.3",
+      "releaseDate": "October 6, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.3/release-notes"
+    },
+    {
+      "id": "improved-parked-visualization-2026383-detail",
+      "title": "Improved Parked Visualization",
+      "type": "undocumented",
+      "description": "Tesla has applied the Unreal Engine parked visualization to HW3 vehicles with AMD Ryzen infotainment units. Previously, these improved visuals were limited to HW4 vehicles with AMD Ryzen.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/spring-update-new-visualizations-3.webp/80366bf07db954b6707af016793ab5ea/spring-update-new-visualizations-3.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y"
+      ],
+      "categories": [
+        "UI / Visualization"
+      ],
+      "primaryCategory": "UI / Visualization",
       "version": "2026.38.3",
       "releaseDate": "October 6, 2026",
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.3/release-notes"
@@ -284591,6 +284689,27 @@
         "Security"
       ],
       "primaryCategory": "Security",
+      "version": "2026.38.4.5",
+      "releaseDate": "November 11, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.4.5/release-notes"
+    },
+    {
+      "id": "improved-parked-visualization-20263845-detail",
+      "title": "Improved Parked Visualization",
+      "type": "undocumented",
+      "description": "Tesla has applied the Unreal Engine parked visualization to HW3 vehicles with AMD Ryzen infotainment units. Previously, these improved visuals were limited to HW4 vehicles with AMD Ryzen.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/spring-update-new-visualizations-3.webp/80366bf07db954b6707af016793ab5ea/spring-update-new-visualizations-3.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y"
+      ],
+      "categories": [
+        "UI / Visualization"
+      ],
+      "primaryCategory": "UI / Visualization",
       "version": "2026.38.4.5",
       "releaseDate": "November 11, 2026",
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.4.5/release-notes"
@@ -599328,7 +599447,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-11-26T22:04:41.676Z",
+    "enrichedAt": "2026-11-29T02:22:43.228Z",
     "enrichedCount": 81
   },
   "model3Historical": {
