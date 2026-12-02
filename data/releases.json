@@ -357,13 +357,7 @@
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/user-presence-detection.png",
           "links": [],
           "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
+          "models": [],
           "categories": [
             "Onboarding / Tutorial"
           ],
@@ -283577,13 +283571,7 @@
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/user-presence-detection.png",
       "links": [],
       "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
+      "models": [],
       "categories": [
         "Onboarding / Tutorial"
       ],
@@ -599492,7 +599480,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-11-30T23:29:42.653Z",
+    "enrichedAt": "2026-12-02T11:02:31.497Z",
     "enrichedCount": 81
   },
   "model3Historical": {
@@ -599597,5 +599585,6 @@
   },
   "electrekSxDedupe": {
     "paired": 52
-  }
+  },
+  "contentUnchanged": true
 }
