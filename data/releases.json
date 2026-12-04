@@ -1,6 +1,6 @@
 {
   "source": "https://www.notateslaapp.com/software-updates/history/",
-  "scrapedAt": "2026-12-03T13:38:57.466Z",
+  "scrapedAt": "2026-12-04T23:59:35.513Z",
   "categories": [
     "Vehicle OS",
     "Autopilot / Full Self-Driving",
@@ -31,7 +31,7 @@
     "Scenario / Mode"
   ],
   "categoryCounts": {
-    "Vehicle OS": 1682,
+    "Vehicle OS": 1683,
     "Autopilot / Full Self-Driving": 1912,
     "Mobile App": 635,
     "Profile": 65,
@@ -59,8 +59,8 @@
     "Onboarding / Tutorial": 112,
     "Scenario / Mode": 185
   },
-  "releaseCount": 1103,
-  "featureCount": 13277,
+  "releaseCount": 1104,
+  "featureCount": 13278,
   "releases": [
     {
       "version": "2026.44.1",
@@ -4016,6 +4016,256 @@
         },
         {
           "id": "service-mode-improvements-2026261-detail",
+          "title": "Service Mode Improvements",
+          "type": "undocumented",
+          "description": "Service Mode Update - Customer Profile Isolation Entering Service Mode now activates a default profile to isolate customer data, helping to prevent technicians from inadvertently accessing customer media accounts or modifying customer settings during service. Models : All Signal Viewer Panel Updates (Service Mode Plus) The Signal Viewer panel now supports viewing multiple CAN signals on the same chart for easier comparison and analysis. Signals can be dragged between charts to group related data, moved to an empty space to create a new chart, or reordered by dragging chart cards. Charts can also be paused to inspect specific values and resumed to continue live streaming. Models: Model 3 and Model Y with AMD Ryzen infotainment processor, Model S (2021+), Model X (2021+), Cybertruck",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026.26-service-mode.webp/c87064ad18f3f13688ede0f4a57f8b04/2026.26-service-mode.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Service / Support"
+          ],
+          "primaryCategory": "Service / Support"
+        }
+      ]
+    },
+    {
+      "version": "2026.26.300.12",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes",
+      "releaseDate": "November 5, 2026",
+      "features": [
+        {
+          "id": "new-tesla-wraps-20262630012-detail",
+          "title": "New Tesla Wraps",
+          "type": "undocumented",
+          "description": "Tesla has added a couple new wraps to its digital vehicle wrap feature in this update. This includes the Summer Camp wrap that Tesla advertised with the 2026 Summer Update .",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/new-wraps.webp/d7ffa969b4218e64fc50a9173df811e1/new-wraps.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "shift-icon-on-instrument-cluster-20262630012-detail",
+          "title": "Shift Icon on Instrument Cluster",
+          "type": "undocumented",
+          "description": "The instrument cluster on the Model S and Model X will now show an icon when you shift into drive or reverse, making it more obvious that the vehicle has shifted.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/gear-shift-model-s-x.webp/b94c7cf9cb1776b9497224ada9bbbfc0/gear-shift-model-s-x.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "X"
+          ],
+          "categories": [
+            "Display"
+          ],
+          "primaryCategory": "Display"
+        },
+        {
+          "id": "destination-icons-20262630012-detail",
+          "title": "Destination Icons",
+          "type": "undocumented",
+          "description": "With the exception of Superchargers, destination icones used to all be the same color. With this update, destination icons will now appear in their own unique category color category points of interest now have their own colored icon. For example, parks will be green, restaurants will be orange and stores will be blue",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/destination-icons.webp/e7f1c8abec597fada30f88d9352f1b46/destination-icons.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "rear-screen-lyrics-removed-20262630012-detail",
+          "title": "Rear Screen Lyrics Removed",
+          "type": "undocumented",
+          "description": "Tesla’s Caraoke feature, which lets passengers sing along to popular songs has been updated in this update. However, one popular feature has been removed. The rear screen in supported vehicles no longer shows lyrics when a user is using Caraoke. Instead users will now now have to use their mobile devices to see lyrics on their phone, which was a feature added in this update.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/caraoke-rear-screen.webp/e3eb1a96043976c847d91ac600cc8fde/caraoke-rear-screen.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Gaming"
+          ],
+          "primaryCategory": "Gaming"
+        },
+        {
+          "id": "browser-bookmark-sync-20262630012-detail",
+          "title": "Browser Bookmark Sync",
+          "type": "undocumented",
+          "description": "Your web browser bookmarks are now synced along with your Tesla data, meaning that they’re now available across all of your vehicles.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/browser-bookmarks.webp/dc68e44c91a57d4f3c70e4e35ddb2729/browser-bookmarks.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Media / Entertainment"
+          ],
+          "primaryCategory": "Media / Entertainment"
+        },
+        {
+          "id": "web-browser-zoom-20262630012-detail",
+          "title": "Web Browser Zoom",
+          "type": "undocumented",
+          "description": "The browser zoom level has been increased to make content appear larger. On some sites, such as X, or YouTube, this could trigger a different viewport, causing the site to look more like the tablet or mobile version. While the Tesla browser is based on Chromium, you can't manually adjust the zoom level.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/browser-camera-mic.webp/76ad22250a20b001b1e9b8241902d312/browser-camera-mic.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Media / Entertainment"
+          ],
+          "primaryCategory": "Media / Entertainment"
+        },
+        {
+          "id": "visualization-zoom-shortcut-20262630012-detail",
+          "title": "Visualization Zoom Shortcut",
+          "type": "undocumented",
+          "description": "You can change the new visualization zoom level while driving. A small magnifying glass icon appears near the top-right of the visualization and can be tapped to change the zoom level to 0.5x, 1x, or 2x. If you’re using full-screen visualizations, then the magnifying glass icon appears in the bottom-left corner.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/vis-zoom.webp/6c06d8d3fd2f69e326c29cce26e5cb60/vis-zoom.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "UI / Visualization"
+          ],
+          "primaryCategory": "UI / Visualization"
+        },
+        {
+          "id": "grok-voice-improvements-20262630012-detail",
+          "title": "Grok Voice Improvements",
+          "type": "undocumented",
+          "description": "Grok now uses Grok Voice Think Fast 2.0. Grok Voice is Grok’s speech-to-speech engine that helps it better understand an individual’s voice and tone, rather than just converting their voice to text. This engine also improves Grok’s speech output as well, making it behave more like a human’s voice.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2025/grok-ui-3.webp/bf6c99cdc1d0b627d04ddf1ba8b580ef/grok-ui-3.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": null,
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "grok-highlights-menus-20262630012-detail",
+          "title": "Grok Highlights Menus",
+          "type": "undocumented",
+          "description": "When you use Grok to bring up a feature or option in settings, Grok will now highlight the area in pulsating blue.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/grok-menus.webp/87aab5449bd5f0329787c2f551105787/grok-menus.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": null,
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "improved-lighting-in-visualization-20262630012-detail",
+          "title": "Improved Lighting in Visualization",
+          "type": "undocumented",
+          "description": "In update 2026.14, Tesla improved vehicle visualizations by switching to Unreal Engine to render vehicle models. However, some of the colors and lighting looked off. With this update, Tesla has tweaked the lighting effects, making the vehicle colors more accurate.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/improved-lighting.webp/edfd8e3ca03dcb17ef35f3955f35d12b/improved-lighting.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "UI / Visualization"
+          ],
+          "primaryCategory": "UI / Visualization"
+        },
+        {
+          "id": "rear-spoiler-visualization-20262630012-detail",
+          "title": "Rear Spoiler Visualization",
+          "type": "undocumented",
+          "description": "On the Model Y Performance, Tesla has added the vehicle’s spoiler back to the in-car visualization.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rear-spoiler-vis.webp/1e28bf271680d842568f7bd71f5f3ef7/rear-spoiler-vis.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "Y"
+          ],
+          "categories": [
+            "UI / Visualization"
+          ],
+          "primaryCategory": "UI / Visualization"
+        },
+        {
+          "id": "service-mode-improvements-20262630012-detail",
           "title": "Service Mode Improvements",
           "type": "undocumented",
           "description": "Service Mode Update - Customer Profile Isolation Entering Service Mode now activates a default profile to isolate customer data, helping to prevent technicians from inadvertently accessing customer media accounts or modifying customer settings during service. Models : All Signal Viewer Panel Updates (Service Mode Plus) The Signal Viewer panel now supports viewing multiple CAN signals on the same chart for easier comparison and analysis. Signals can be dragged between charts to group related data, moved to an empty space to create a new chart, or reordered by dragging chart cards. Charts can also be paused to inspect specific values and resumed to continue live streaming. Models: Model 3 and Model Y with AMD Ryzen infotainment processor, Model S (2021+), Model X (2021+), Cybertruck",
@@ -83621,6 +83871,33 @@
       ]
     },
     {
+      "version": "2026.45.3.1",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes",
+      "releaseDate": "December 4, 2026",
+      "features": [
+        {
+          "id": "release-notes-not-available-2026.45.3.1",
+          "title": "Release notes are not available.",
+          "type": "official",
+          "description": "Please check back shortly. If you have received 2026.45.3.1, you can share release notes with us below.",
+          "image": null,
+          "imageDark": null,
+          "links": [
+            {
+              "title": "Share Release Notes",
+              "url": "https://www.notateslaapp.com/share-release?version=2026.45.3.1"
+            }
+          ],
+          "availability": null,
+          "models": [],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        }
+      ]
+    },
+    {
       "version": "2026.44.3.2",
       "url": "https://www.notateslaapp.com/software-updates/version/2026.44.3.2/release-notes",
       "releaseDate": "December 2, 2026",
@@ -84799,256 +85076,6 @@
             "Map / Navigation / Trip / Route"
           ],
           "primaryCategory": "Autopilot / Full Self-Driving"
-        }
-      ]
-    },
-    {
-      "version": "2026.26.300.12",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes",
-      "releaseDate": "November 5, 2026",
-      "features": [
-        {
-          "id": "new-tesla-wraps-20262630012-detail",
-          "title": "New Tesla Wraps",
-          "type": "undocumented",
-          "description": "Tesla has added a couple new wraps to its digital vehicle wrap feature in this update. This includes the Summer Camp wrap that Tesla advertised with the 2026 Summer Update .",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/new-wraps.webp/d7ffa969b4218e64fc50a9173df811e1/new-wraps.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Vehicle OS"
-          ],
-          "primaryCategory": "Vehicle OS"
-        },
-        {
-          "id": "shift-icon-on-instrument-cluster-20262630012-detail",
-          "title": "Shift Icon on Instrument Cluster",
-          "type": "undocumented",
-          "description": "The instrument cluster on the Model S and Model X will now show an icon when you shift into drive or reverse, making it more obvious that the vehicle has shifted.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/gear-shift-model-s-x.webp/b94c7cf9cb1776b9497224ada9bbbfc0/gear-shift-model-s-x.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "X"
-          ],
-          "categories": [
-            "Display"
-          ],
-          "primaryCategory": "Display"
-        },
-        {
-          "id": "destination-icons-20262630012-detail",
-          "title": "Destination Icons",
-          "type": "undocumented",
-          "description": "With the exception of Superchargers, destination icones used to all be the same color. With this update, destination icons will now appear in their own unique category color category points of interest now have their own colored icon. For example, parks will be green, restaurants will be orange and stores will be blue",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/destination-icons.webp/e7f1c8abec597fada30f88d9352f1b46/destination-icons.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Vehicle OS"
-          ],
-          "primaryCategory": "Vehicle OS"
-        },
-        {
-          "id": "rear-screen-lyrics-removed-20262630012-detail",
-          "title": "Rear Screen Lyrics Removed",
-          "type": "undocumented",
-          "description": "Tesla’s Caraoke feature, which lets passengers sing along to popular songs has been updated in this update. However, one popular feature has been removed. The rear screen in supported vehicles no longer shows lyrics when a user is using Caraoke. Instead users will now now have to use their mobile devices to see lyrics on their phone, which was a feature added in this update.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/caraoke-rear-screen.webp/e3eb1a96043976c847d91ac600cc8fde/caraoke-rear-screen.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Gaming"
-          ],
-          "primaryCategory": "Gaming"
-        },
-        {
-          "id": "browser-bookmark-sync-20262630012-detail",
-          "title": "Browser Bookmark Sync",
-          "type": "undocumented",
-          "description": "Your web browser bookmarks are now synced along with your Tesla data, meaning that they’re now available across all of your vehicles.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/browser-bookmarks.webp/dc68e44c91a57d4f3c70e4e35ddb2729/browser-bookmarks.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Media / Entertainment"
-          ],
-          "primaryCategory": "Media / Entertainment"
-        },
-        {
-          "id": "web-browser-zoom-20262630012-detail",
-          "title": "Web Browser Zoom",
-          "type": "undocumented",
-          "description": "The browser zoom level has been increased to make content appear larger. On some sites, such as X, or YouTube, this could trigger a different viewport, causing the site to look more like the tablet or mobile version. While the Tesla browser is based on Chromium, you can't manually adjust the zoom level.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/browser-camera-mic.webp/76ad22250a20b001b1e9b8241902d312/browser-camera-mic.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Media / Entertainment"
-          ],
-          "primaryCategory": "Media / Entertainment"
-        },
-        {
-          "id": "visualization-zoom-shortcut-20262630012-detail",
-          "title": "Visualization Zoom Shortcut",
-          "type": "undocumented",
-          "description": "You can change the new visualization zoom level while driving. A small magnifying glass icon appears near the top-right of the visualization and can be tapped to change the zoom level to 0.5x, 1x, or 2x. If you’re using full-screen visualizations, then the magnifying glass icon appears in the bottom-left corner.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/vis-zoom.webp/6c06d8d3fd2f69e326c29cce26e5cb60/vis-zoom.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "3",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "UI / Visualization"
-          ],
-          "primaryCategory": "UI / Visualization"
-        },
-        {
-          "id": "grok-voice-improvements-20262630012-detail",
-          "title": "Grok Voice Improvements",
-          "type": "undocumented",
-          "description": "Grok now uses Grok Voice Think Fast 2.0. Grok Voice is Grok’s speech-to-speech engine that helps it better understand an individual’s voice and tone, rather than just converting their voice to text. This engine also improves Grok’s speech output as well, making it behave more like a human’s voice.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2025/grok-ui-3.webp/bf6c99cdc1d0b627d04ddf1ba8b580ef/grok-ui-3.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": null,
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Voice & AI"
-          ],
-          "primaryCategory": "Voice & AI"
-        },
-        {
-          "id": "grok-highlights-menus-20262630012-detail",
-          "title": "Grok Highlights Menus",
-          "type": "undocumented",
-          "description": "When you use Grok to bring up a feature or option in settings, Grok will now highlight the area in pulsating blue.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/grok-menus.webp/87aab5449bd5f0329787c2f551105787/grok-menus.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": null,
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Voice & AI"
-          ],
-          "primaryCategory": "Voice & AI"
-        },
-        {
-          "id": "improved-lighting-in-visualization-20262630012-detail",
-          "title": "Improved Lighting in Visualization",
-          "type": "undocumented",
-          "description": "In update 2026.14, Tesla improved vehicle visualizations by switching to Unreal Engine to render vehicle models. However, some of the colors and lighting looked off. With this update, Tesla has tweaked the lighting effects, making the vehicle colors more accurate.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/improved-lighting.webp/edfd8e3ca03dcb17ef35f3955f35d12b/improved-lighting.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "UI / Visualization"
-          ],
-          "primaryCategory": "UI / Visualization"
-        },
-        {
-          "id": "rear-spoiler-visualization-20262630012-detail",
-          "title": "Rear Spoiler Visualization",
-          "type": "undocumented",
-          "description": "On the Model Y Performance, Tesla has added the vehicle’s spoiler back to the in-car visualization.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rear-spoiler-vis.webp/1e28bf271680d842568f7bd71f5f3ef7/rear-spoiler-vis.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "Y"
-          ],
-          "categories": [
-            "UI / Visualization"
-          ],
-          "primaryCategory": "UI / Visualization"
-        },
-        {
-          "id": "service-mode-improvements-20262630012-detail",
-          "title": "Service Mode Improvements",
-          "type": "undocumented",
-          "description": "Service Mode Update - Customer Profile Isolation Entering Service Mode now activates a default profile to isolate customer data, helping to prevent technicians from inadvertently accessing customer media accounts or modifying customer settings during service. Models : All Signal Viewer Panel Updates (Service Mode Plus) The Signal Viewer panel now supports viewing multiple CAN signals on the same chart for easier comparison and analysis. Signals can be dragged between charts to group related data, moved to an empty space to create a new chart, or reordered by dragging chart cards. Charts can also be paused to inspect specific values and resumed to continue live streaming. Models: Model 3 and Model Y with AMD Ryzen infotainment processor, Model S (2021+), Model X (2021+), Cybertruck",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026.26-service-mode.webp/c87064ad18f3f13688ede0f4a57f8b04/2026.26-service-mode.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Service / Support"
-          ],
-          "primaryCategory": "Service / Support"
         }
       ]
     },
@@ -288316,6 +288343,285 @@
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.1/release-notes"
     },
     {
+      "id": "new-tesla-wraps-20262630012-detail",
+      "title": "New Tesla Wraps",
+      "type": "undocumented",
+      "description": "Tesla has added a couple new wraps to its digital vehicle wrap feature in this update. This includes the Summer Camp wrap that Tesla advertised with the 2026 Summer Update .",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/new-wraps.webp/d7ffa969b4218e64fc50a9173df811e1/new-wraps.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "shift-icon-on-instrument-cluster-20262630012-detail",
+      "title": "Shift Icon on Instrument Cluster",
+      "type": "undocumented",
+      "description": "The instrument cluster on the Model S and Model X will now show an icon when you shift into drive or reverse, making it more obvious that the vehicle has shifted.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/gear-shift-model-s-x.webp/b94c7cf9cb1776b9497224ada9bbbfc0/gear-shift-model-s-x.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "X"
+      ],
+      "categories": [
+        "Display"
+      ],
+      "primaryCategory": "Display",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "destination-icons-20262630012-detail",
+      "title": "Destination Icons",
+      "type": "undocumented",
+      "description": "With the exception of Superchargers, destination icones used to all be the same color. With this update, destination icons will now appear in their own unique category color category points of interest now have their own colored icon. For example, parks will be green, restaurants will be orange and stores will be blue",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/destination-icons.webp/e7f1c8abec597fada30f88d9352f1b46/destination-icons.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "rear-screen-lyrics-removed-20262630012-detail",
+      "title": "Rear Screen Lyrics Removed",
+      "type": "undocumented",
+      "description": "Tesla’s Caraoke feature, which lets passengers sing along to popular songs has been updated in this update. However, one popular feature has been removed. The rear screen in supported vehicles no longer shows lyrics when a user is using Caraoke. Instead users will now now have to use their mobile devices to see lyrics on their phone, which was a feature added in this update.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/caraoke-rear-screen.webp/e3eb1a96043976c847d91ac600cc8fde/caraoke-rear-screen.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Gaming"
+      ],
+      "primaryCategory": "Gaming",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "browser-bookmark-sync-20262630012-detail",
+      "title": "Browser Bookmark Sync",
+      "type": "undocumented",
+      "description": "Your web browser bookmarks are now synced along with your Tesla data, meaning that they’re now available across all of your vehicles.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/browser-bookmarks.webp/dc68e44c91a57d4f3c70e4e35ddb2729/browser-bookmarks.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Media / Entertainment"
+      ],
+      "primaryCategory": "Media / Entertainment",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "web-browser-zoom-20262630012-detail",
+      "title": "Web Browser Zoom",
+      "type": "undocumented",
+      "description": "The browser zoom level has been increased to make content appear larger. On some sites, such as X, or YouTube, this could trigger a different viewport, causing the site to look more like the tablet or mobile version. While the Tesla browser is based on Chromium, you can't manually adjust the zoom level.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/browser-camera-mic.webp/76ad22250a20b001b1e9b8241902d312/browser-camera-mic.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Media / Entertainment"
+      ],
+      "primaryCategory": "Media / Entertainment",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "visualization-zoom-shortcut-20262630012-detail",
+      "title": "Visualization Zoom Shortcut",
+      "type": "undocumented",
+      "description": "You can change the new visualization zoom level while driving. A small magnifying glass icon appears near the top-right of the visualization and can be tapped to change the zoom level to 0.5x, 1x, or 2x. If you’re using full-screen visualizations, then the magnifying glass icon appears in the bottom-left corner.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/vis-zoom.webp/6c06d8d3fd2f69e326c29cce26e5cb60/vis-zoom.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "UI / Visualization"
+      ],
+      "primaryCategory": "UI / Visualization",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "grok-voice-improvements-20262630012-detail",
+      "title": "Grok Voice Improvements",
+      "type": "undocumented",
+      "description": "Grok now uses Grok Voice Think Fast 2.0. Grok Voice is Grok’s speech-to-speech engine that helps it better understand an individual’s voice and tone, rather than just converting their voice to text. This engine also improves Grok’s speech output as well, making it behave more like a human’s voice.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2025/grok-ui-3.webp/bf6c99cdc1d0b627d04ddf1ba8b580ef/grok-ui-3.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": null,
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "grok-highlights-menus-20262630012-detail",
+      "title": "Grok Highlights Menus",
+      "type": "undocumented",
+      "description": "When you use Grok to bring up a feature or option in settings, Grok will now highlight the area in pulsating blue.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/grok-menus.webp/87aab5449bd5f0329787c2f551105787/grok-menus.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": null,
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "improved-lighting-in-visualization-20262630012-detail",
+      "title": "Improved Lighting in Visualization",
+      "type": "undocumented",
+      "description": "In update 2026.14, Tesla improved vehicle visualizations by switching to Unreal Engine to render vehicle models. However, some of the colors and lighting looked off. With this update, Tesla has tweaked the lighting effects, making the vehicle colors more accurate.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/improved-lighting.webp/edfd8e3ca03dcb17ef35f3955f35d12b/improved-lighting.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "UI / Visualization"
+      ],
+      "primaryCategory": "UI / Visualization",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "rear-spoiler-visualization-20262630012-detail",
+      "title": "Rear Spoiler Visualization",
+      "type": "undocumented",
+      "description": "On the Model Y Performance, Tesla has added the vehicle’s spoiler back to the in-car visualization.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rear-spoiler-vis.webp/1e28bf271680d842568f7bd71f5f3ef7/rear-spoiler-vis.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "Y"
+      ],
+      "categories": [
+        "UI / Visualization"
+      ],
+      "primaryCategory": "UI / Visualization",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
+      "id": "service-mode-improvements-20262630012-detail",
+      "title": "Service Mode Improvements",
+      "type": "undocumented",
+      "description": "Service Mode Update - Customer Profile Isolation Entering Service Mode now activates a default profile to isolate customer data, helping to prevent technicians from inadvertently accessing customer media accounts or modifying customer settings during service. Models : All Signal Viewer Panel Updates (Service Mode Plus) The Signal Viewer panel now supports viewing multiple CAN signals on the same chart for easier comparison and analysis. Signals can be dragged between charts to group related data, moved to an empty space to create a new chart, or reordered by dragging chart cards. Charts can also be paused to inspect specific values and resumed to continue live streaming. Models: Model 3 and Model Y with AMD Ryzen infotainment processor, Model S (2021+), Model X (2021+), Cybertruck",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026.26-service-mode.webp/c87064ad18f3f13688ede0f4a57f8b04/2026.26-service-mode.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Service / Support"
+      ],
+      "primaryCategory": "Service / Support",
+      "version": "2026.26.300.12",
+      "releaseDate": "November 5, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
+    },
+    {
       "id": "estimated-range-2026-26-6-detail",
       "title": "Estimated Range",
       "type": "official",
@@ -376952,6 +377258,29 @@
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2019.40.50.1/release-notes"
     },
     {
+      "id": "release-notes-not-available-2026.45.3.1",
+      "title": "Release notes are not available.",
+      "type": "official",
+      "description": "Please check back shortly. If you have received 2026.45.3.1, you can share release notes with us below.",
+      "image": null,
+      "imageDark": null,
+      "links": [
+        {
+          "title": "Share Release Notes",
+          "url": "https://www.notateslaapp.com/share-release?version=2026.45.3.1"
+        }
+      ],
+      "availability": null,
+      "models": [],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.45.3.1",
+      "releaseDate": "December 4, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.45.3.1/release-notes"
+    },
+    {
       "id": "user-presence-detection-20264432-detail",
       "title": "User Presence Detection",
       "type": "official",
@@ -378258,285 +378587,6 @@
       "version": "2026.39.100",
       "releaseDate": "November 11, 2026",
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.39.100/release-notes"
-    },
-    {
-      "id": "new-tesla-wraps-20262630012-detail",
-      "title": "New Tesla Wraps",
-      "type": "undocumented",
-      "description": "Tesla has added a couple new wraps to its digital vehicle wrap feature in this update. This includes the Summer Camp wrap that Tesla advertised with the 2026 Summer Update .",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/new-wraps.webp/d7ffa969b4218e64fc50a9173df811e1/new-wraps.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "shift-icon-on-instrument-cluster-20262630012-detail",
-      "title": "Shift Icon on Instrument Cluster",
-      "type": "undocumented",
-      "description": "The instrument cluster on the Model S and Model X will now show an icon when you shift into drive or reverse, making it more obvious that the vehicle has shifted.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/gear-shift-model-s-x.webp/b94c7cf9cb1776b9497224ada9bbbfc0/gear-shift-model-s-x.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "X"
-      ],
-      "categories": [
-        "Display"
-      ],
-      "primaryCategory": "Display",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "destination-icons-20262630012-detail",
-      "title": "Destination Icons",
-      "type": "undocumented",
-      "description": "With the exception of Superchargers, destination icones used to all be the same color. With this update, destination icons will now appear in their own unique category color category points of interest now have their own colored icon. For example, parks will be green, restaurants will be orange and stores will be blue",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/destination-icons.webp/e7f1c8abec597fada30f88d9352f1b46/destination-icons.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "rear-screen-lyrics-removed-20262630012-detail",
-      "title": "Rear Screen Lyrics Removed",
-      "type": "undocumented",
-      "description": "Tesla’s Caraoke feature, which lets passengers sing along to popular songs has been updated in this update. However, one popular feature has been removed. The rear screen in supported vehicles no longer shows lyrics when a user is using Caraoke. Instead users will now now have to use their mobile devices to see lyrics on their phone, which was a feature added in this update.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/caraoke-rear-screen.webp/e3eb1a96043976c847d91ac600cc8fde/caraoke-rear-screen.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Gaming"
-      ],
-      "primaryCategory": "Gaming",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "browser-bookmark-sync-20262630012-detail",
-      "title": "Browser Bookmark Sync",
-      "type": "undocumented",
-      "description": "Your web browser bookmarks are now synced along with your Tesla data, meaning that they’re now available across all of your vehicles.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/browser-bookmarks.webp/dc68e44c91a57d4f3c70e4e35ddb2729/browser-bookmarks.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Media / Entertainment"
-      ],
-      "primaryCategory": "Media / Entertainment",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "web-browser-zoom-20262630012-detail",
-      "title": "Web Browser Zoom",
-      "type": "undocumented",
-      "description": "The browser zoom level has been increased to make content appear larger. On some sites, such as X, or YouTube, this could trigger a different viewport, causing the site to look more like the tablet or mobile version. While the Tesla browser is based on Chromium, you can't manually adjust the zoom level.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/browser-camera-mic.webp/76ad22250a20b001b1e9b8241902d312/browser-camera-mic.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Media / Entertainment"
-      ],
-      "primaryCategory": "Media / Entertainment",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "visualization-zoom-shortcut-20262630012-detail",
-      "title": "Visualization Zoom Shortcut",
-      "type": "undocumented",
-      "description": "You can change the new visualization zoom level while driving. A small magnifying glass icon appears near the top-right of the visualization and can be tapped to change the zoom level to 0.5x, 1x, or 2x. If you’re using full-screen visualizations, then the magnifying glass icon appears in the bottom-left corner.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/vis-zoom.webp/6c06d8d3fd2f69e326c29cce26e5cb60/vis-zoom.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "3",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "UI / Visualization"
-      ],
-      "primaryCategory": "UI / Visualization",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "grok-voice-improvements-20262630012-detail",
-      "title": "Grok Voice Improvements",
-      "type": "undocumented",
-      "description": "Grok now uses Grok Voice Think Fast 2.0. Grok Voice is Grok’s speech-to-speech engine that helps it better understand an individual’s voice and tone, rather than just converting their voice to text. This engine also improves Grok’s speech output as well, making it behave more like a human’s voice.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2025/grok-ui-3.webp/bf6c99cdc1d0b627d04ddf1ba8b580ef/grok-ui-3.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": null,
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Voice & AI"
-      ],
-      "primaryCategory": "Voice & AI",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "grok-highlights-menus-20262630012-detail",
-      "title": "Grok Highlights Menus",
-      "type": "undocumented",
-      "description": "When you use Grok to bring up a feature or option in settings, Grok will now highlight the area in pulsating blue.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/grok-menus.webp/87aab5449bd5f0329787c2f551105787/grok-menus.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": null,
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Voice & AI"
-      ],
-      "primaryCategory": "Voice & AI",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "improved-lighting-in-visualization-20262630012-detail",
-      "title": "Improved Lighting in Visualization",
-      "type": "undocumented",
-      "description": "In update 2026.14, Tesla improved vehicle visualizations by switching to Unreal Engine to render vehicle models. However, some of the colors and lighting looked off. With this update, Tesla has tweaked the lighting effects, making the vehicle colors more accurate.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/improved-lighting.webp/edfd8e3ca03dcb17ef35f3955f35d12b/improved-lighting.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "UI / Visualization"
-      ],
-      "primaryCategory": "UI / Visualization",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "rear-spoiler-visualization-20262630012-detail",
-      "title": "Rear Spoiler Visualization",
-      "type": "undocumented",
-      "description": "On the Model Y Performance, Tesla has added the vehicle’s spoiler back to the in-car visualization.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/rear-spoiler-vis.webp/1e28bf271680d842568f7bd71f5f3ef7/rear-spoiler-vis.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "Y"
-      ],
-      "categories": [
-        "UI / Visualization"
-      ],
-      "primaryCategory": "UI / Visualization",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
-    },
-    {
-      "id": "service-mode-improvements-20262630012-detail",
-      "title": "Service Mode Improvements",
-      "type": "undocumented",
-      "description": "Service Mode Update - Customer Profile Isolation Entering Service Mode now activates a default profile to isolate customer data, helping to prevent technicians from inadvertently accessing customer media accounts or modifying customer settings during service. Models : All Signal Viewer Panel Updates (Service Mode Plus) The Signal Viewer panel now supports viewing multiple CAN signals on the same chart for easier comparison and analysis. Signals can be dragged between charts to group related data, moved to an empty space to create a new chart, or reordered by dragging chart cards. Charts can also be paused to inspect specific values and resumed to continue live streaming. Models: Model 3 and Model Y with AMD Ryzen infotainment processor, Model S (2021+), Model X (2021+), Cybertruck",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/2026.26-service-mode.webp/c87064ad18f3f13688ede0f4a57f8b04/2026.26-service-mode.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Service / Support"
-      ],
-      "primaryCategory": "Service / Support",
-      "version": "2026.26.300.12",
-      "releaseDate": "November 5, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.26.300.12/release-notes"
     },
     {
       "id": "halloween-mode-202638512-detail",
@@ -600780,7 +600830,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-12-03T13:38:57.625Z",
+    "enrichedAt": "2026-12-04T23:59:35.671Z",
     "enrichedCount": 81
   },
   "model3Historical": {
