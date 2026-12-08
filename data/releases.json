@@ -1,6 +1,6 @@
 {
   "source": "https://www.notateslaapp.com/software-updates/history/",
-  "scrapedAt": "2026-12-05T15:59:27.276Z",
+  "scrapedAt": "2026-12-08T00:57:27.094Z",
   "categories": [
     "Vehicle OS",
     "Autopilot / Full Self-Driving",
@@ -31,8 +31,8 @@
     "Scenario / Mode"
   ],
   "categoryCounts": {
-    "Vehicle OS": 1683,
-    "Autopilot / Full Self-Driving": 1913,
+    "Vehicle OS": 1684,
+    "Autopilot / Full Self-Driving": 1925,
     "Mobile App": 635,
     "Profile": 65,
     "Range / Charging / Energy": 788,
@@ -42,25 +42,25 @@
     "Connectivity": 143,
     "Media / Entertainment": 890,
     "Audio": 810,
-    "Map / Navigation / Trip / Route": 1375,
-    "Camera": 1699,
+    "Map / Navigation / Trip / Route": 1379,
+    "Camera": 1703,
     "Lighting": 192,
     "Display": 181,
     "Performance": 102,
     "Phone Call": 72,
-    "Security": 502,
-    "Voice & AI": 319,
+    "Security": 503,
+    "Voice & AI": 322,
     "Trailering": 68,
     "Gaming": 444,
     "Productivity": 80,
-    "Safety / Emergency": 647,
-    "Service / Support": 220,
-    "UI / Visualization": 582,
+    "Safety / Emergency": 649,
+    "Service / Support": 221,
+    "UI / Visualization": 584,
     "Onboarding / Tutorial": 112,
     "Scenario / Mode": 185
   },
-  "releaseCount": 1105,
-  "featureCount": 13282,
+  "releaseCount": 1106,
+  "featureCount": 13302,
   "releases": [
     {
       "version": "2026.44.1",
@@ -252,6 +252,43 @@
           "primaryCategory": "Autopilot / Full Self-Driving"
         },
         {
+          "id": "grok-in-search-along-route-2026441-detail",
+          "title": "Grok in Search Along Route",
+          "type": "undocumented",
+          "description": "Tesla has added a button to the Search Along Route input box that lets users quickly bring up Grok when searching for a destination along their route. To bring up the Search Along Route feature, simply have a destination set, then tap the screen to show the search menu. This lets you search for specific destinations that are along your route, like coffee shops or restaurants.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "improved-camera-visibility-alerts-2026441-detail",
+          "title": "Improved Camera Visibility Alerts",
+          "type": "undocumented",
+          "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Camera"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
           "id": "service-menu-redesign-2026441-detail",
           "title": "Service Menu Redesign",
           "type": "undocumented",
@@ -370,12 +407,15 @@
           "description": "You can now manually precondition your battery to reach its optimal temperature before fast charging to save time. Start preconditioning about one hour before you plan to charge. Once the optimal temperature is reached, it will be maintained for thirty minutes. You can now also precondition your battery via the Mobile App before driving to a fast charger. To start, go to Charging > Precondition for Fast Charging. Requires Mobile App v4.63.0.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/manual-battery-preconditioning.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/manual-battery-preconditioning.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Photos of Feature",
+              "url": "https://www.notateslaapp.com/news/5089/first-look-at-teslas-manual-battery-preconditioning-in-update-20264431-photos"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
-            "S",
             "3",
-            "X",
             "Y",
             "CT"
           ],
@@ -613,6 +653,43 @@
             "Security"
           ],
           "primaryCategory": "Security"
+        },
+        {
+          "id": "grok-in-search-along-route-20264431-detail",
+          "title": "Grok in Search Along Route",
+          "type": "undocumented",
+          "description": "Tesla has added a button to the Search Along Route input box that lets users quickly bring up Grok when searching for a destination along their route. To bring up the Search Along Route feature, simply have a destination set, then tap the screen to show the search menu. This lets you search for specific destinations that are along your route, like coffee shops or restaurants.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "improved-camera-visibility-alerts-20264431-detail",
+          "title": "Improved Camera Visibility Alerts",
+          "type": "undocumented",
+          "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Camera"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
         },
         {
           "id": "service-menu-redesign-20264431-detail",
@@ -2534,6 +2611,302 @@
         },
         {
           "id": "halloween-mode-wraps-license-plates-for-intel-202638612-detail",
+          "title": "Halloween Mode Wraps & License Plates for Intel",
+          "type": "undocumented",
+          "description": "While Tesla’s Halloween Mode is not available on Intel vehicles , these vehicles do still receive the same Halloween Mode wraps and license plates that are available on AMD vehicles. Unfortunately, the rest of the features, including, the Halloween visualizations, Trick or Treat Mode and the lock sound are not available on Intel vehicles.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/tesla-screen-license-plate.webp/40a7d1e572b2ed8a214f0a2856208f06/tesla-screen-license-plate.jpg",
+          "imageDark": null,
+          "links": [
+            {
+              "title": "Features of Halloween Mode",
+              "url": "https://www.notateslaapp.com/news/4780/everything-in-teslas-halloween-mode-photos-videos"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Security"
+          ],
+          "primaryCategory": "Security"
+        }
+      ]
+    },
+    {
+      "version": "2026.38.6.13",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes",
+      "releaseDate": "December 7, 2026",
+      "features": [
+        {
+          "id": "fsd-supervised-v1503-202638613-detail",
+          "title": "FSD (Supervised) v15.0.3",
+          "type": "official",
+          "description": "v15 upgrades every part of the end-to-end driving network. Includes: - Upgraded vision encoder shared between FSD, Robotaxi, and Optimus, which is trained on millions of internet videos for improved generalization and data efficiency, improving the critical intervention rate by 25x. - Introduced Tesla Reality View, replacing all of the explicit model signals into a single end-to-end visualization using less total compute. - Improved navigation by using an end-to-end learned model based on route preference data from the fleet. - Improved parking location selection by using personalized parking history, and the map will now display multiple parking options at your destination. - Improved driver monitoring by increasing vision-based attention monitoring availability with hats and sunglasses and decreasing strictness in higher speed driver profiles. - Improved detection of road signs, small animals, road debris, and chains. - Improved detection of potholes, road details, and avoidance of deep standing water. - Improved speed handling for each driver profile, school zones and speed limits, and inclement weather. - Improved Autoshift functionality by unifying with FSD-based gear predictions.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/fsd-supervised-v1501.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/dark/fsd-supervised-v1501.png",
+          "links": [
+            {
+              "title": "More Details",
+              "url": "https://www.notateslaapp.com/news/5065/tesla-fsd-v15-rolls-out-with-incredible-new-reality-view-and-25x-better-safety-video"
+            }
+          ],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Map / Navigation / Trip / Route"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "tesla-reality-view-202638613-detail",
+          "title": "Tesla Reality View",
+          "type": "official",
+          "description": "- New real-time generative driving visualization that continuously streams a view from an arbitrary virtual camera situated above your vehicle, enabling you to see and control what FSD is planning to do. - Select between fullscreen visualizations, maps or a split view - or choose quiet mode for a calming cabin experience. - Upcoming navigation turns display directly in the driving visualization. - Turn signals are quieter and fade out after a few clicks.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/tesla-reality-view.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/dark/tesla-reality-view.png",
+          "links": [
+            {
+              "title": "Videos",
+              "url": "https://www.notateslaapp.com/news/5065/tesla-fsd-v15-rolls-out-with-incredible-new-reality-view-and-25x-better-safety-video"
+            }
+          ],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Camera"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "speed-camera-slowdown-202638613-detail",
+          "title": "Speed Camera Slowdown",
+          "type": "official",
+          "description": "FSD (Supervised) can now slow down when it detects a speed camera. Press the accelerator or increase your speed profile to cancel the slowdown. If you cancel twice at the same camera, your Tesla saves that location and will not slow down there again. To remove saved cameras, go to Controls > Service > Manage Saved Locations.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/speed-camera-slowdown.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/dark/speed-camera-slowdown.png",
+          "links": [],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Camera"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "bike-rack-mode-202638613-detail",
+          "title": "Bike Rack Mode",
+          "type": "official",
+          "description": "With Bike Rack Mode, you can now engage FSD (Supervised) and Autosteer when a bike rack or similar hitch accessory is installed. When Bike Rack Mode is enabled, FSD (Supervised) pulls over near your destination and does not reverse. Autopark, Summon, and Backup chimes and warnings will be disabled.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/bike-rack-mode.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/dark/bike-rack-mode.png",
+          "links": [],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Safety / Emergency"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "quieter-turn-signals-option-202638613-detail",
+          "title": "Quieter Turn Signals Option",
+          "type": "undocumented",
+          "description": "FSD v15 features a quieter turn signal chime, which causes the turn signal to be quieter and to fade out when FSD is active. However, this feature can be turned off in settings. Users can navigate to Controls > Self-Driving and scroll down to the bottom, where they can turn off “Quieter turn signal chimes.”",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-quiet-blinkers.webp/b30563a88eff10b476b386f6438c15ca/fsd-v15-quiet-blinkers.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Safety / Emergency"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "take-over-recommended-202638613-detail",
+          "title": "Take Over Recommended",
+          "type": "undocumented",
+          "description": "Tesla has added a new message that recommends when the driver should take over. The vehicle isn’t forcing the driver to take over in this case, but confidence levels are likely lower, and it’s letting the driver know before the vehicle needs to stop. The message reads “Take over recommended. Vehicle may stop in lane soon.”",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-take-over-recommended.webp/7529588cf013f7b33278fc069cc61556/fsd-v15-take-over-recommended.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "reality-view-button-name-202638613-detail",
+          "title": "Reality View Button Name",
+          "type": "undocumented",
+          "description": "With FSD v15.0.2, Tesla has renamed the button that switches between Reality View and Map View. The button now reads ‘Reality’ instead of ‘World’, as it did in FSD v15.0.1.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-reality-view-button.webp/186ad987db254864ddf828da02de1ad7/fsd-v15-reality-view-button.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Map / Navigation / Trip / Route"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "disengagement-menu-202638613-detail",
+          "title": "Disengagement Menu",
+          "type": "undocumented",
+          "description": "With FSD v15, Tesla has completely removed the disengagement menu when you disable FSD. Users no longer need to dismiss anything upon taking over — no prompts or dialogs appear of any kind",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-14-3-3-disengagement-menu-options-1779008636.webp/349f5d8221103b4bf63f536f6881facf/fsd-14-3-3-disengagement-menu-options-1779008636.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "hide-fsd-visualizations-map-mode-202638613-detail",
+          "title": "Hide FSD Visualizations — Map Mode",
+          "type": "undocumented",
+          "description": "With FSD v15, Tesla has finally added a feature many users have been requesting—the ability to hide FSD visualizations. In this new view, the navigation maps go full screen, completely hiding the FSD visuals. This is similar to the screen on a Model S/X, since the FSD visuals are on the driver display and the maps use the entire center display.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-map-mode.webp/771eb67e3e960b225f703cd3f3629c53/fsd-v15-map-mode.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Map / Navigation / Trip / Route"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "improved-parked-visualization-202638613-detail",
+          "title": "Improved Parked Visualization",
+          "type": "undocumented",
+          "description": "Tesla has applied the Unreal Engine parked visualization to HW3 vehicles with AMD Ryzen infotainment units. Previously, these improved visuals were limited to HW4 vehicles with AMD Ryzen.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/spring-update-new-visualizations-3.webp/80366bf07db954b6707af016793ab5ea/spring-update-new-visualizations-3.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y"
+          ],
+          "categories": [
+            "UI / Visualization"
+          ],
+          "primaryCategory": "UI / Visualization"
+        },
+        {
+          "id": "calm-mode-202638613-detail",
+          "title": "Calm Mode",
+          "type": "undocumented",
+          "description": "Tesla has added its new Calm Mode, which is available on its Robotaxis to consumer vehicles with FSD v15. Calm Mode reduces screen distractions by hiding FSD visualizations and the map view. The entire screen switches to show only vital information, such as vehicle speed, speed limit, next turn, and arrival time. The dock is replaced with a simplified view that has the vehicle settings, climate buttons and music.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-calm-mode.webp/ca8adcf93cac58520102e457e40264e0/fsd-v15-calm-mode.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available in the US",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Map / Navigation / Trip / Route"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "self-driving-app-fsd-streaks-202638613-detail",
+          "title": "Self-Driving App & FSD Streaks",
+          "type": "undocumented",
+          "description": "Tesla has added the Self-Driving app and support for FSD Streaks to the legacy Model S and Model X. This applies to vehicles running FSD v14.3 Lite. This includes celebration screens and the Self-Driving app, which lets you view FSD metrics, including the number of miles/km Self-Driving has been used, distance used per month, and how many days it has been used in a row. Note : This applies to legacy Model S/X vehicles with Intel and HW3.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-14-3-4-streak-celebrations.webp/3fc24c21b4b60ca541155b0cee40fcaa/fsd-14-3-4-streak-celebrations.jpg",
+          "imageDark": null,
+          "links": [
+            {
+              "title": "Video and Details",
+              "url": "https://www.notateslaapp.com/news/4293/tesla-adds-fsd-streak-celebrations-in-fsd-v1434"
+            }
+          ],
+          "availability": null,
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "model-y-l-badge-animation-202638613-detail",
+          "title": "Model Y L Badge Animation",
+          "type": "undocumented",
+          "description": "The Launch Series badge animation has been added to the Model Y L with this update. Simply tap it to see the badge animate.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/launch-series-badge-animation.webp/941e0f28328302ba443f18d3eb175721/launch-series-badge-animation.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "UI / Visualization"
+          ],
+          "primaryCategory": "UI / Visualization"
+        },
+        {
+          "id": "grok-no-longer-in-beta-202638613-detail",
+          "title": "Grok No Longer in Beta",
+          "type": "undocumented",
+          "description": "With this update, Tesla has removed the beta label from Grok.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2025/grok-ui-3.webp/bf6c99cdc1d0b627d04ddf1ba8b580ef/grok-ui-3.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "service-mode-improvements-202638613-detail",
+          "title": "Service Mode Improvements",
+          "type": "undocumented",
+          "description": "Service Mode Update - Quick Touchscreen Language Switch Servicing a vehicle set to an unfamiliar language has now become easier. When entering Service Mode, the customer's original language setting is saved. If the touchscreen language does not match the default language of the vehicle's current country location, a Change Touchscreen Language button (always shown in English) appears at the top of the Service panel and allows users to select a preferred language. Then, upon exiting Service Mode, the customer's original language setting is automatically restored. Note that touchscreen language changes trigger a restart of the user interface. Models : All High Voltage Panel Update - Isolation Alert Popup The High Voltage panel now displays status information for each isolation health dot via a popup. To view the popup, tap the health dot for the component. If the component is healthy, it will show the current isolation resistance values. If the component is unhealthy, it will display the current isolation resistance values and any isolation alerts or Diagnostic Trouble Codes (DTCs) that are present on the vehicle. Models : All",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2023/service-mode-6.jpg/199d11978e61b090ac54d0bc04b7c177/service-mode-6.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Service / Support"
+          ],
+          "primaryCategory": "Service / Support"
+        },
+        {
+          "id": "halloween-mode-wraps-license-plates-for-intel-202638613-detail",
           "title": "Halloween Mode Wraps & License Plates for Intel",
           "type": "undocumented",
           "description": "While Tesla’s Halloween Mode is not available on Intel vehicles , these vehicles do still receive the same Halloween Mode wraps and license plates that are available on AMD vehicles. Unfortunately, the rest of the features, including, the Halloween visualizations, Trick or Treat Mode and the lock sound are not available on Intel vehicles.",
@@ -284197,6 +284570,49 @@
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.1/release-notes"
     },
     {
+      "id": "grok-in-search-along-route-2026441-detail",
+      "title": "Grok in Search Along Route",
+      "type": "undocumented",
+      "description": "Tesla has added a button to the Search Along Route input box that lets users quickly bring up Grok when searching for a destination along their route. To bring up the Search Along Route feature, simply have a destination set, then tap the screen to show the search menu. This lets you search for specific destinations that are along your route, like coffee shops or restaurants.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.44.1",
+      "releaseDate": "November 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.1/release-notes"
+    },
+    {
+      "id": "improved-camera-visibility-alerts-2026441-detail",
+      "title": "Improved Camera Visibility Alerts",
+      "type": "undocumented",
+      "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Camera"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.44.1",
+      "releaseDate": "November 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.1/release-notes"
+    },
+    {
       "id": "service-menu-redesign-2026441-detail",
       "title": "Service Menu Redesign",
       "type": "undocumented",
@@ -284323,12 +284739,15 @@
       "description": "You can now manually precondition your battery to reach its optimal temperature before fast charging to save time. Start preconditioning about one hour before you plan to charge. Once the optimal temperature is reached, it will be maintained for thirty minutes. You can now also precondition your battery via the Mobile App before driving to a fast charger. To start, go to Charging > Precondition for Fast Charging. Requires Mobile App v4.63.0.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/manual-battery-preconditioning.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/manual-battery-preconditioning.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Photos of Feature",
+          "url": "https://www.notateslaapp.com/news/5089/first-look-at-teslas-manual-battery-preconditioning-in-update-20264431-photos"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
-        "S",
         "3",
-        "X",
         "Y",
         "CT"
       ],
@@ -284599,6 +285018,49 @@
         "Security"
       ],
       "primaryCategory": "Security",
+      "version": "2026.44.3.1",
+      "releaseDate": "November 26, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes"
+    },
+    {
+      "id": "grok-in-search-along-route-20264431-detail",
+      "title": "Grok in Search Along Route",
+      "type": "undocumented",
+      "description": "Tesla has added a button to the Search Along Route input box that lets users quickly bring up Grok when searching for a destination along their route. To bring up the Search Along Route feature, simply have a destination set, then tap the screen to show the search menu. This lets you search for specific destinations that are along your route, like coffee shops or restaurants.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.44.3.1",
+      "releaseDate": "November 26, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes"
+    },
+    {
+      "id": "improved-camera-visibility-alerts-20264431-detail",
+      "title": "Improved Camera Visibility Alerts",
+      "type": "undocumented",
+      "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Camera"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
       "version": "2026.44.3.1",
       "releaseDate": "November 26, 2026",
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes"
@@ -286785,6 +287247,343 @@
       "version": "2026.38.6.12",
       "releaseDate": "December 2, 2026",
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.12/release-notes"
+    },
+    {
+      "id": "fsd-supervised-v1503-202638613-detail",
+      "title": "FSD (Supervised) v15.0.3",
+      "type": "official",
+      "description": "v15 upgrades every part of the end-to-end driving network. Includes: - Upgraded vision encoder shared between FSD, Robotaxi, and Optimus, which is trained on millions of internet videos for improved generalization and data efficiency, improving the critical intervention rate by 25x. - Introduced Tesla Reality View, replacing all of the explicit model signals into a single end-to-end visualization using less total compute. - Improved navigation by using an end-to-end learned model based on route preference data from the fleet. - Improved parking location selection by using personalized parking history, and the map will now display multiple parking options at your destination. - Improved driver monitoring by increasing vision-based attention monitoring availability with hats and sunglasses and decreasing strictness in higher speed driver profiles. - Improved detection of road signs, small animals, road debris, and chains. - Improved detection of potholes, road details, and avoidance of deep standing water. - Improved speed handling for each driver profile, school zones and speed limits, and inclement weather. - Improved Autoshift functionality by unifying with FSD-based gear predictions.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/fsd-supervised-v1501.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/dark/fsd-supervised-v1501.png",
+      "links": [
+        {
+          "title": "More Details",
+          "url": "https://www.notateslaapp.com/news/5065/tesla-fsd-v15-rolls-out-with-incredible-new-reality-view-and-25x-better-safety-video"
+        }
+      ],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Map / Navigation / Trip / Route"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "tesla-reality-view-202638613-detail",
+      "title": "Tesla Reality View",
+      "type": "official",
+      "description": "- New real-time generative driving visualization that continuously streams a view from an arbitrary virtual camera situated above your vehicle, enabling you to see and control what FSD is planning to do. - Select between fullscreen visualizations, maps or a split view - or choose quiet mode for a calming cabin experience. - Upcoming navigation turns display directly in the driving visualization. - Turn signals are quieter and fade out after a few clicks.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/tesla-reality-view.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/dark/tesla-reality-view.png",
+      "links": [
+        {
+          "title": "Videos",
+          "url": "https://www.notateslaapp.com/news/5065/tesla-fsd-v15-rolls-out-with-incredible-new-reality-view-and-25x-better-safety-video"
+        }
+      ],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Camera"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "speed-camera-slowdown-202638613-detail",
+      "title": "Speed Camera Slowdown",
+      "type": "official",
+      "description": "FSD (Supervised) can now slow down when it detects a speed camera. Press the accelerator or increase your speed profile to cancel the slowdown. If you cancel twice at the same camera, your Tesla saves that location and will not slow down there again. To remove saved cameras, go to Controls > Service > Manage Saved Locations.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/speed-camera-slowdown.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/dark/speed-camera-slowdown.png",
+      "links": [],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Camera"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "bike-rack-mode-202638613-detail",
+      "title": "Bike Rack Mode",
+      "type": "official",
+      "description": "With Bike Rack Mode, you can now engage FSD (Supervised) and Autosteer when a bike rack or similar hitch accessory is installed. When Bike Rack Mode is enabled, FSD (Supervised) pulls over near your destination and does not reverse. Autopark, Summon, and Backup chimes and warnings will be disabled.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/bike-rack-mode.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.38/dark/bike-rack-mode.png",
+      "links": [],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Safety / Emergency"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "quieter-turn-signals-option-202638613-detail",
+      "title": "Quieter Turn Signals Option",
+      "type": "undocumented",
+      "description": "FSD v15 features a quieter turn signal chime, which causes the turn signal to be quieter and to fade out when FSD is active. However, this feature can be turned off in settings. Users can navigate to Controls > Self-Driving and scroll down to the bottom, where they can turn off “Quieter turn signal chimes.”",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-quiet-blinkers.webp/b30563a88eff10b476b386f6438c15ca/fsd-v15-quiet-blinkers.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Safety / Emergency"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "take-over-recommended-202638613-detail",
+      "title": "Take Over Recommended",
+      "type": "undocumented",
+      "description": "Tesla has added a new message that recommends when the driver should take over. The vehicle isn’t forcing the driver to take over in this case, but confidence levels are likely lower, and it’s letting the driver know before the vehicle needs to stop. The message reads “Take over recommended. Vehicle may stop in lane soon.”",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-take-over-recommended.webp/7529588cf013f7b33278fc069cc61556/fsd-v15-take-over-recommended.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "reality-view-button-name-202638613-detail",
+      "title": "Reality View Button Name",
+      "type": "undocumented",
+      "description": "With FSD v15.0.2, Tesla has renamed the button that switches between Reality View and Map View. The button now reads ‘Reality’ instead of ‘World’, as it did in FSD v15.0.1.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-reality-view-button.webp/186ad987db254864ddf828da02de1ad7/fsd-v15-reality-view-button.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Map / Navigation / Trip / Route"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "disengagement-menu-202638613-detail",
+      "title": "Disengagement Menu",
+      "type": "undocumented",
+      "description": "With FSD v15, Tesla has completely removed the disengagement menu when you disable FSD. Users no longer need to dismiss anything upon taking over — no prompts or dialogs appear of any kind",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-14-3-3-disengagement-menu-options-1779008636.webp/349f5d8221103b4bf63f536f6881facf/fsd-14-3-3-disengagement-menu-options-1779008636.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "hide-fsd-visualizations-map-mode-202638613-detail",
+      "title": "Hide FSD Visualizations — Map Mode",
+      "type": "undocumented",
+      "description": "With FSD v15, Tesla has finally added a feature many users have been requesting—the ability to hide FSD visualizations. In this new view, the navigation maps go full screen, completely hiding the FSD visuals. This is similar to the screen on a Model S/X, since the FSD visuals are on the driver display and the maps use the entire center display.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-map-mode.webp/771eb67e3e960b225f703cd3f3629c53/fsd-v15-map-mode.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Map / Navigation / Trip / Route"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "improved-parked-visualization-202638613-detail",
+      "title": "Improved Parked Visualization",
+      "type": "undocumented",
+      "description": "Tesla has applied the Unreal Engine parked visualization to HW3 vehicles with AMD Ryzen infotainment units. Previously, these improved visuals were limited to HW4 vehicles with AMD Ryzen.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/spring-update-new-visualizations-3.webp/80366bf07db954b6707af016793ab5ea/spring-update-new-visualizations-3.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y"
+      ],
+      "categories": [
+        "UI / Visualization"
+      ],
+      "primaryCategory": "UI / Visualization",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "calm-mode-202638613-detail",
+      "title": "Calm Mode",
+      "type": "undocumented",
+      "description": "Tesla has added its new Calm Mode, which is available on its Robotaxis to consumer vehicles with FSD v15. Calm Mode reduces screen distractions by hiding FSD visualizations and the map view. The entire screen switches to show only vital information, such as vehicle speed, speed limit, next turn, and arrival time. The dock is replaced with a simplified view that has the vehicle settings, climate buttons and music.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/fsd-v15-calm-mode.webp/ca8adcf93cac58520102e457e40264e0/fsd-v15-calm-mode.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available in the US",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Map / Navigation / Trip / Route"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "self-driving-app-fsd-streaks-202638613-detail",
+      "title": "Self-Driving App & FSD Streaks",
+      "type": "undocumented",
+      "description": "Tesla has added the Self-Driving app and support for FSD Streaks to the legacy Model S and Model X. This applies to vehicles running FSD v14.3 Lite. This includes celebration screens and the Self-Driving app, which lets you view FSD metrics, including the number of miles/km Self-Driving has been used, distance used per month, and how many days it has been used in a row. Note : This applies to legacy Model S/X vehicles with Intel and HW3.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/fsd-beta/fsd-14-3-4-streak-celebrations.webp/3fc24c21b4b60ca541155b0cee40fcaa/fsd-14-3-4-streak-celebrations.jpg",
+      "imageDark": null,
+      "links": [
+        {
+          "title": "Video and Details",
+          "url": "https://www.notateslaapp.com/news/4293/tesla-adds-fsd-streak-celebrations-in-fsd-v1434"
+        }
+      ],
+      "availability": null,
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "model-y-l-badge-animation-202638613-detail",
+      "title": "Model Y L Badge Animation",
+      "type": "undocumented",
+      "description": "The Launch Series badge animation has been added to the Model Y L with this update. Simply tap it to see the badge animate.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/launch-series-badge-animation.webp/941e0f28328302ba443f18d3eb175721/launch-series-badge-animation.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "UI / Visualization"
+      ],
+      "primaryCategory": "UI / Visualization",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "grok-no-longer-in-beta-202638613-detail",
+      "title": "Grok No Longer in Beta",
+      "type": "undocumented",
+      "description": "With this update, Tesla has removed the beta label from Grok.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2025/grok-ui-3.webp/bf6c99cdc1d0b627d04ddf1ba8b580ef/grok-ui-3.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "service-mode-improvements-202638613-detail",
+      "title": "Service Mode Improvements",
+      "type": "undocumented",
+      "description": "Service Mode Update - Quick Touchscreen Language Switch Servicing a vehicle set to an unfamiliar language has now become easier. When entering Service Mode, the customer's original language setting is saved. If the touchscreen language does not match the default language of the vehicle's current country location, a Change Touchscreen Language button (always shown in English) appears at the top of the Service panel and allows users to select a preferred language. Then, upon exiting Service Mode, the customer's original language setting is automatically restored. Note that touchscreen language changes trigger a restart of the user interface. Models : All High Voltage Panel Update - Isolation Alert Popup The High Voltage panel now displays status information for each isolation health dot via a popup. To view the popup, tap the health dot for the component. If the component is healthy, it will show the current isolation resistance values. If the component is unhealthy, it will display the current isolation resistance values and any isolation alerts or Diagnostic Trouble Codes (DTCs) that are present on the vehicle. Models : All",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2023/service-mode-6.jpg/199d11978e61b090ac54d0bc04b7c177/service-mode-6.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Service / Support"
+      ],
+      "primaryCategory": "Service / Support",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
+    },
+    {
+      "id": "halloween-mode-wraps-license-plates-for-intel-202638613-detail",
+      "title": "Halloween Mode Wraps & License Plates for Intel",
+      "type": "undocumented",
+      "description": "While Tesla’s Halloween Mode is not available on Intel vehicles , these vehicles do still receive the same Halloween Mode wraps and license plates that are available on AMD vehicles. Unfortunately, the rest of the features, including, the Halloween visualizations, Trick or Treat Mode and the lock sound are not available on Intel vehicles.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-screen/tesla-screen-license-plate.webp/40a7d1e572b2ed8a214f0a2856208f06/tesla-screen-license-plate.jpg",
+      "imageDark": null,
+      "links": [
+        {
+          "title": "Features of Halloween Mode",
+          "url": "https://www.notateslaapp.com/news/4780/everything-in-teslas-halloween-mode-photos-videos"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Security"
+      ],
+      "primaryCategory": "Security",
+      "version": "2026.38.6.13",
+      "releaseDate": "December 7, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.38.6.13/release-notes"
     },
     {
       "id": "ad-blocker-202632100-detail",
@@ -601029,7 +601828,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-12-05T15:59:27.533Z",
+    "enrichedAt": "2026-12-08T00:57:27.344Z",
     "enrichedCount": 81
   },
   "model3Historical": {
