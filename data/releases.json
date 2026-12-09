@@ -1,6 +1,6 @@
 {
   "source": "https://www.notateslaapp.com/software-updates/history/",
-  "scrapedAt": "2026-12-08T00:57:27.094Z",
+  "scrapedAt": "2026-12-09T22:38:07.455Z",
   "categories": [
     "Vehicle OS",
     "Autopilot / Full Self-Driving",
@@ -31,7 +31,7 @@
     "Scenario / Mode"
   ],
   "categoryCounts": {
-    "Vehicle OS": 1684,
+    "Vehicle OS": 1686,
     "Autopilot / Full Self-Driving": 1925,
     "Mobile App": 635,
     "Profile": 65,
@@ -60,13 +60,30 @@
     "Scenario / Mode": 185
   },
   "releaseCount": 1106,
-  "featureCount": 13302,
+  "featureCount": 13304,
   "releases": [
     {
       "version": "2026.44.1",
       "url": "https://www.notateslaapp.com/software-updates/version/2026.44.1/release-notes",
       "releaseDate": "November 17, 2026",
       "features": [
+        {
+          "id": "improved-turning-radius-2026441-detail",
+          "title": "Improved Turning Radius",
+          "type": "official",
+          "description": "Your Tesla now has a tighter turning radius at parking lot speeds.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/improved-turning-radius.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/improved-turning-radius.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
         {
           "id": "charger-network-view-2026441-detail",
           "title": "Charger Network View",
@@ -385,6 +402,23 @@
       "url": "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes",
       "releaseDate": "November 26, 2026",
       "features": [
+        {
+          "id": "improved-turning-radius-20264431-detail",
+          "title": "Improved Turning Radius",
+          "type": "official",
+          "description": "Your Tesla now has a tighter turning radius at parking lot speeds.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/improved-turning-radius.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/improved-turning-radius.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
         {
           "id": "user-presence-detection-20264431-detail",
           "title": "User Presence Detection",
@@ -284356,6 +284390,26 @@
   ],
   "features": [
     {
+      "id": "improved-turning-radius-2026441-detail",
+      "title": "Improved Turning Radius",
+      "type": "official",
+      "description": "Your Tesla now has a tighter turning radius at parking lot speeds.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/improved-turning-radius.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/improved-turning-radius.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.44.1",
+      "releaseDate": "November 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.1/release-notes"
+    },
+    {
       "id": "charger-network-view-2026441-detail",
       "title": "Charger Network View",
       "type": "official",
@@ -284713,6 +284767,26 @@
       "version": "2026.44.1",
       "releaseDate": "November 17, 2026",
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.1/release-notes"
+    },
+    {
+      "id": "improved-turning-radius-20264431-detail",
+      "title": "Improved Turning Radius",
+      "type": "official",
+      "description": "Your Tesla now has a tighter turning radius at parking lot speeds.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/improved-turning-radius.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/improved-turning-radius.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.44.3.1",
+      "releaseDate": "November 26, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.3.1/release-notes"
     },
     {
       "id": "user-presence-detection-20264431-detail",
@@ -601828,7 +601902,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-12-08T00:57:27.344Z",
+    "enrichedAt": "2026-12-09T22:38:07.609Z",
     "enrichedCount": 81
   },
   "model3Historical": {
