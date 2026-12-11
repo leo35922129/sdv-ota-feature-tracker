@@ -85,7 +85,7 @@
     "2023.50.01",
     "2023.46"
   ],
-  "scrapedAt": "2026-12-03T13:39:08.360Z",
+  "scrapedAt": "2026-12-11T21:10:14.665Z",
   "categories": [
     "Vehicle OS",
     "Drive Assist & Autonomy",
@@ -113,38 +113,231 @@
   ],
   "categoryCounts": {
     "Vehicle OS": 900,
-    "Drive Assist & Autonomy": 269,
+    "Drive Assist & Autonomy": 270,
     "Mobile & Watch App": 148,
-    "Connectivity": 12,
+    "Connectivity": 15,
     "User Profile": 17,
-    "Charging": 214,
-    "Vehicle Control": 195,
+    "Charging": 216,
+    "Vehicle Control": 197,
     "Drive Modes": 49,
     "Comfort / Climate": 102,
-    "Media / Entertainment": 83,
-    "Audio": 13,
-    "Map / Navigation / Trip": 141,
-    "Camera": 111,
+    "Media / Entertainment": 84,
+    "Audio": 15,
+    "Map / Navigation / Trip": 143,
+    "Camera": 113,
     "Lighting": 8,
-    "Voice & AI": 33,
+    "Voice & AI": 36,
     "Trailering": 26,
     "Gaming": 4,
     "Productivity": 5,
     "Safety / Emergency": 69,
-    "Service / Support": 322,
-    "UI / Visualization": 235,
+    "Service / Support": 326,
+    "UI / Visualization": 241,
     "Onboarding / Tutorial": 1,
     "Scenario / Mode": 24
   },
-  "releaseCount": 75,
-  "featureCount": 2117,
+  "releaseCount": 76,
+  "featureCount": 2130,
   "mergeStats": {
-    "trackrFeatures": 1590,
+    "trackrFeatures": 1603,
     "waveFeatures": 666,
     "mergedBoth": 139,
     "withWaveImage": 123
   },
   "releases": [
+    {
+      "version": "2026.46",
+      "url": "https://riviantrackr.com/2026-46/",
+      "releaseDate": "Dec 11, 2026",
+      "availableFor": null,
+      "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+      "features": [
+        {
+          "id": "2026.46-holiday-mode",
+          "title": "Holiday Mode",
+          "type": "official",
+          "description": "'Tis the season, and your Rivian vehicle is ready with a festive holiday experience. Go to Settings > Holiday Mode and turn it on, or use Rivian Assistant and say, \"Hey Rivian, turn on Holiday Mode.\"",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "2026.46-reimagined-gauges-and-new-dashboard",
+          "title": "Reimagined Gauges and New Dashboard",
+          "type": "official",
+          "description": "Introducing the flick gesture: pick your favorite gauge in the Drive Modes app and flick it over to the driver display–or use Rivian Assistant–so it's right in front of your eyes when you need it. Easily rearrange what you see, and rich visuals in a refreshed layout deliver more information available at a glance. Plus use the Dashboard to visualize the g-forces and see how your vehicle responds in real time. Go to Drive Modes and swipe left on the center display.",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Voice & AI",
+            "UI / Visualization"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "2026.46-improvements-for-cold-weather-conditions",
+          "title": "Improvements for Cold-Weather Conditions",
+          "type": "official",
+          "description": "We made the following updates for cold-weather driving: Raise wipers: Now in quick controls, you can turn on Raise wipers to raise the vehicle's wipers onto the windshield. Then manually lift the windshield wipers off the windshield. This helps prevent wipers from freezing in place if you park the vehicle in snowy or icy conditions. You can also go to Settings > Maintenance > Vehicle service on the center display to access this feature. Windshield heating: Now when you heat the side mirrors, the bottom of the front windshield also heats to help deice the windshield wipers. Choose Fan at the bottom of the center display. Then choose Heat the side mirrors. Cabin heating: Minor improvements to cabin heating calibrations during mild to cold weather conditions. Steering wheel: The heated steering wheel now provides more consistent warmth. Gen 2 Only",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Vehicle Control",
+            "Service / Support",
+            "UI / Visualization"
+          ],
+          "primaryCategory": "Vehicle Control"
+        },
+        {
+          "id": "2026.46-rivian-assistant-improvements",
+          "title": "Rivian Assistant Improvements",
+          "type": "official",
+          "description": "We made the following improvements to Rivian Assistant: You can now do more, hands-free, with Rivian Assistant: recenter the map, show the Navigation route overview, and turn Bluetooth on or off. Improved overall availability and reliability of Rivian Assistant. Improved reliability and consistency of notifications, vehicle control commands, and phone contact integration.",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Voice & AI",
+            "Map / Navigation / Trip",
+            "Connectivity",
+            "Service / Support"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "2026.46-infotainment-performance-improvements",
+          "title": "Infotainment Performance Improvements",
+          "type": "official",
+          "description": "We improved the performance, stability, and responsiveness of in-vehicle apps, including system behavior when the vehicle wakes from sleep.",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "UI / Visualization"
+          ],
+          "primaryCategory": "UI / Visualization"
+        },
+        {
+          "id": "2026.46-autonomy-improvements",
+          "title": "Autonomy Improvements",
+          "type": "official",
+          "description": "Fixed an issue that removed camera and radar notifications when Highway Assist or Adaptive Cruise Control was engaged. Fixed an issue that caused the driver display to go blank when highway driving features were canceled. Gen 2 Only Expanded the Autonomy view on the driver display with a wider field of view that identifies and shows road edges, double lane lines, yellow lane lines, and more lanes. Gen 2 Only",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Drive Assist & Autonomy",
+            "Camera",
+            "UI / Visualization"
+          ],
+          "primaryCategory": "Drive Assist & Autonomy"
+        },
+        {
+          "id": "2026.46-energy-app-improvements",
+          "title": "Energy App Improvements",
+          "type": "official",
+          "description": "The energy app now remembers your preferred charge rate units across sleep cycles and updates. You can now view both miles per hour and kilowatts while charging. Fixed an issue where the Energy app could stop responding",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Charging"
+          ],
+          "primaryCategory": "Charging"
+        },
+        {
+          "id": "2026.46-vehicle-access-improvements",
+          "title": "Vehicle Access Improvements",
+          "type": "official",
+          "description": "Added a chime notification that sounds if you walk away from the vehicle while a door is open. (The vehicle automatically locks only if all doors are closed.) Improved responsiveness of passive entry for vehicles with multiple phone keys or key fobs. Fixed an issue where duplicate digital keys prevented remote commands from working. Gen 2 Only",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Audio",
+            "Vehicle Control"
+          ],
+          "primaryCategory": "Audio"
+        },
+        {
+          "id": "2026.46-connectivity-improvements",
+          "title": "Connectivity Improvements",
+          "type": "official",
+          "description": "Made general improvements to connectivity performance and stability, especially after your vehicle wakes from sleep. The center display now prompts you to connect to Wi-Fi when a software update is ready and your vehicle isn't connected to Wi-Fi. (The update is still available if Wi-Fi isn't available.)",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Connectivity",
+            "UI / Visualization"
+          ],
+          "primaryCategory": "Connectivity"
+        },
+        {
+          "id": "2026.46-infotainment-improvements",
+          "title": "Infotainment Improvements",
+          "type": "official",
+          "description": "Fixed an issue that caused the Settings app to close unexpectedly after extended use. The Dark theme now automatically adjusts to have higher contrast in bright daytime conditions for easier viewing. Improved the rendering performance of the displays. Updated the battery information under Settings > My R1 to accurately display your vehicle's usable battery energy. This update doesn't affect your vehicle's range or battery performance.",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Charging",
+            "UI / Visualization"
+          ],
+          "primaryCategory": "Charging"
+        },
+        {
+          "id": "2026.46-media-improvements",
+          "title": "Media Improvements",
+          "type": "official",
+          "description": "Fixed an issue that caused the radio service to stop unexpectedly when audio resources were unavailable. Made further improvements to Google Cast reliability and stability. Refined equalize visualizations for Bluetooth media.",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Audio",
+            "Connectivity",
+            "Media / Entertainment",
+            "Service / Support"
+          ],
+          "primaryCategory": "Audio"
+        },
+        {
+          "id": "2026.46-improvement-0",
+          "title": "Gear Guard: Improved reliability when recording to an external USB storage device.",
+          "type": "improvement",
+          "description": "Gear Guard: Improved reliability when recording to an external USB storage device.",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Camera",
+            "Service / Support"
+          ],
+          "primaryCategory": "Camera"
+        },
+        {
+          "id": "2026.46-improvement-1",
+          "title": "Navigation: Improved the loading speed of the route preview.",
+          "type": "improvement",
+          "description": "Navigation: Improved the loading speed of the route preview.",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Map / Navigation / Trip"
+          ],
+          "primaryCategory": "Map / Navigation / Trip"
+        }
+      ]
+    },
     {
       "version": "2026.41",
       "url": "https://riviantrackr.com/2026-41/",
@@ -22356,6 +22549,294 @@
     }
   ],
   "features": [
+    {
+      "id": "2026.46-holiday-mode",
+      "title": "Holiday Mode",
+      "type": "official",
+      "description": "'Tis the season, and your Rivian vehicle is ready with a festive holiday experience. Go to Settings > Holiday Mode and turn it on, or use Rivian Assistant and say, \"Hey Rivian, turn on Holiday Mode.\"",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-reimagined-gauges-and-new-dashboard",
+      "title": "Reimagined Gauges and New Dashboard",
+      "type": "official",
+      "description": "Introducing the flick gesture: pick your favorite gauge in the Drive Modes app and flick it over to the driver display–or use Rivian Assistant–so it's right in front of your eyes when you need it. Easily rearrange what you see, and rich visuals in a refreshed layout deliver more information available at a glance. Plus use the Dashboard to visualize the g-forces and see how your vehicle responds in real time. Go to Drive Modes and swipe left on the center display.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Voice & AI",
+        "UI / Visualization"
+      ],
+      "primaryCategory": "Voice & AI",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-improvements-for-cold-weather-conditions",
+      "title": "Improvements for Cold-Weather Conditions",
+      "type": "official",
+      "description": "We made the following updates for cold-weather driving: Raise wipers: Now in quick controls, you can turn on Raise wipers to raise the vehicle's wipers onto the windshield. Then manually lift the windshield wipers off the windshield. This helps prevent wipers from freezing in place if you park the vehicle in snowy or icy conditions. You can also go to Settings > Maintenance > Vehicle service on the center display to access this feature. Windshield heating: Now when you heat the side mirrors, the bottom of the front windshield also heats to help deice the windshield wipers. Choose Fan at the bottom of the center display. Then choose Heat the side mirrors. Cabin heating: Minor improvements to cabin heating calibrations during mild to cold weather conditions. Steering wheel: The heated steering wheel now provides more consistent warmth. Gen 2 Only",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Vehicle Control",
+        "Service / Support",
+        "UI / Visualization"
+      ],
+      "primaryCategory": "Vehicle Control",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-rivian-assistant-improvements",
+      "title": "Rivian Assistant Improvements",
+      "type": "official",
+      "description": "We made the following improvements to Rivian Assistant: You can now do more, hands-free, with Rivian Assistant: recenter the map, show the Navigation route overview, and turn Bluetooth on or off. Improved overall availability and reliability of Rivian Assistant. Improved reliability and consistency of notifications, vehicle control commands, and phone contact integration.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Voice & AI",
+        "Map / Navigation / Trip",
+        "Connectivity",
+        "Service / Support"
+      ],
+      "primaryCategory": "Voice & AI",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-infotainment-performance-improvements",
+      "title": "Infotainment Performance Improvements",
+      "type": "official",
+      "description": "We improved the performance, stability, and responsiveness of in-vehicle apps, including system behavior when the vehicle wakes from sleep.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "UI / Visualization"
+      ],
+      "primaryCategory": "UI / Visualization",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-autonomy-improvements",
+      "title": "Autonomy Improvements",
+      "type": "official",
+      "description": "Fixed an issue that removed camera and radar notifications when Highway Assist or Adaptive Cruise Control was engaged. Fixed an issue that caused the driver display to go blank when highway driving features were canceled. Gen 2 Only Expanded the Autonomy view on the driver display with a wider field of view that identifies and shows road edges, double lane lines, yellow lane lines, and more lanes. Gen 2 Only",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Drive Assist & Autonomy",
+        "Camera",
+        "UI / Visualization"
+      ],
+      "primaryCategory": "Drive Assist & Autonomy",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-energy-app-improvements",
+      "title": "Energy App Improvements",
+      "type": "official",
+      "description": "The energy app now remembers your preferred charge rate units across sleep cycles and updates. You can now view both miles per hour and kilowatts while charging. Fixed an issue where the Energy app could stop responding",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Charging"
+      ],
+      "primaryCategory": "Charging",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-vehicle-access-improvements",
+      "title": "Vehicle Access Improvements",
+      "type": "official",
+      "description": "Added a chime notification that sounds if you walk away from the vehicle while a door is open. (The vehicle automatically locks only if all doors are closed.) Improved responsiveness of passive entry for vehicles with multiple phone keys or key fobs. Fixed an issue where duplicate digital keys prevented remote commands from working. Gen 2 Only",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Audio",
+        "Vehicle Control"
+      ],
+      "primaryCategory": "Audio",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-connectivity-improvements",
+      "title": "Connectivity Improvements",
+      "type": "official",
+      "description": "Made general improvements to connectivity performance and stability, especially after your vehicle wakes from sleep. The center display now prompts you to connect to Wi-Fi when a software update is ready and your vehicle isn't connected to Wi-Fi. (The update is still available if Wi-Fi isn't available.)",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Connectivity",
+        "UI / Visualization"
+      ],
+      "primaryCategory": "Connectivity",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-infotainment-improvements",
+      "title": "Infotainment Improvements",
+      "type": "official",
+      "description": "Fixed an issue that caused the Settings app to close unexpectedly after extended use. The Dark theme now automatically adjusts to have higher contrast in bright daytime conditions for easier viewing. Improved the rendering performance of the displays. Updated the battery information under Settings > My R1 to accurately display your vehicle's usable battery energy. This update doesn't affect your vehicle's range or battery performance.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Charging",
+        "UI / Visualization"
+      ],
+      "primaryCategory": "Charging",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-media-improvements",
+      "title": "Media Improvements",
+      "type": "official",
+      "description": "Fixed an issue that caused the radio service to stop unexpectedly when audio resources were unavailable. Made further improvements to Google Cast reliability and stability. Refined equalize visualizations for Bluetooth media.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Audio",
+        "Connectivity",
+        "Media / Entertainment",
+        "Service / Support"
+      ],
+      "primaryCategory": "Audio",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-improvement-0",
+      "title": "Gear Guard: Improved reliability when recording to an external USB storage device.",
+      "type": "improvement",
+      "description": "Gear Guard: Improved reliability when recording to an external USB storage device.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Camera",
+        "Service / Support"
+      ],
+      "primaryCategory": "Camera",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46-improvement-1",
+      "title": "Navigation: Improved the loading speed of the route preview.",
+      "type": "improvement",
+      "description": "Navigation: Improved the loading speed of the route preview.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Map / Navigation / Trip"
+      ],
+      "primaryCategory": "Map / Navigation / Trip",
+      "models": [],
+      "version": "2026.46",
+      "releaseDate": "Dec 11, 2026",
+      "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
     {
       "id": "2026.41-navigation",
       "title": "Navigation",
@@ -74207,6 +74688,5 @@
       ],
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2023.46/release-notes"
     }
-  ],
-  "contentUnchanged": true
+  ]
 }
