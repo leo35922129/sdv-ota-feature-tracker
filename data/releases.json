@@ -584,7 +584,12 @@
           "description": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-text-messaging.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-text-messaging.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Video",
+              "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
             "3",
@@ -603,7 +608,12 @@
           "description": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/mobile-app-game-controller.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/mobile-app-game-controller.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Video of how it works",
+              "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
             "3",
@@ -641,7 +651,12 @@
           "description": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/seat-steering-and-mirror-controls.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/seat-steering-and-mirror-controls.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Video of New Controls",
+              "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
             "CT"
@@ -1270,7 +1285,12 @@
           "description": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-text-messaging.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-text-messaging.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Video",
+              "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
             "3",
@@ -1289,7 +1309,12 @@
           "description": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/mobile-app-game-controller.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/mobile-app-game-controller.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Video of how it works",
+              "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
             "3",
@@ -1327,7 +1352,12 @@
           "description": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/seat-steering-and-mirror-controls.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/seat-steering-and-mirror-controls.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Video of New Controls",
+              "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
             "CT"
@@ -1998,7 +2028,12 @@
           "description": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-text-messaging.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-text-messaging.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Video",
+              "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
             "3",
@@ -2017,7 +2052,12 @@
           "description": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/mobile-app-game-controller.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/mobile-app-game-controller.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Video of how it works",
+              "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
             "3",
@@ -2055,7 +2095,12 @@
           "description": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
           "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/seat-steering-and-mirror-controls.png",
           "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/seat-steering-and-mirror-controls.png",
-          "links": [],
+          "links": [
+            {
+              "title": "Video of New Controls",
+              "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video"
+            }
+          ],
           "availability": "Available Worldwide",
           "models": [
             "CT"
@@ -287397,7 +287442,12 @@
       "description": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-text-messaging.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-text-messaging.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Video",
+          "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
         "3",
@@ -287419,7 +287469,12 @@
       "description": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/mobile-app-game-controller.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/mobile-app-game-controller.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Video of how it works",
+          "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
         "3",
@@ -287463,7 +287518,12 @@
       "description": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/seat-steering-and-mirror-controls.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/seat-steering-and-mirror-controls.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Video of New Controls",
+          "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
         "CT"
@@ -288178,7 +288238,12 @@
       "description": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-text-messaging.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-text-messaging.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Video",
+          "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
         "3",
@@ -288200,7 +288265,12 @@
       "description": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/mobile-app-game-controller.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/mobile-app-game-controller.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Video of how it works",
+          "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
         "3",
@@ -288244,7 +288314,12 @@
       "description": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/seat-steering-and-mirror-controls.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/seat-steering-and-mirror-controls.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Video of New Controls",
+          "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
         "CT"
@@ -289007,7 +289082,12 @@
       "description": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-text-messaging.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-text-messaging.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Video",
+          "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
         "3",
@@ -289029,7 +289109,12 @@
       "description": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/mobile-app-game-controller.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/mobile-app-game-controller.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Video of how it works",
+          "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
         "3",
@@ -289073,7 +289158,12 @@
       "description": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
       "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/seat-steering-and-mirror-controls.png",
       "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/seat-steering-and-mirror-controls.png",
-      "links": [],
+      "links": [
+        {
+          "title": "Video of New Controls",
+          "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video"
+        }
+      ],
       "availability": "Available Worldwide",
       "models": [
         "CT"
@@ -607057,7 +607147,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-12-15T05:25:32.175Z",
+    "enrichedAt": "2026-12-16T21:27:25.518Z",
     "enrichedCount": 81
   },
   "model3Historical": {
@@ -607162,5 +607252,6 @@
   },
   "electrekSxDedupe": {
     "paired": 52
-  }
+  },
+  "contentUnchanged": true
 }

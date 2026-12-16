@@ -6,6 +6,7 @@
     "https://www.rivianwave.com/software-updates/"
   ],
   "waveVersions": [
+    "2026.46",
     "2026.41",
     "2026.36.42",
     "2026.36.41",
@@ -15,7 +16,6 @@
     "2026.36",
     "2026.31.40",
     "2026.31",
-    "2026.24",
     "2025.14",
     "2025.10",
     "2024.51",
@@ -29,6 +29,7 @@
     "2024.27.30",
     "2024.19.04",
     "2024.11.02",
+    "2026.24",
     "2026.23",
     "2026.15.32",
     "2026.15.30",
@@ -82,10 +83,9 @@
     "2024.07.03",
     "2024.07.02",
     "2024.03.02",
-    "2023.50.01",
-    "2023.46"
+    "2023.50.01"
   ],
-  "scrapedAt": "2026-12-11T21:10:14.665Z",
+  "scrapedAt": "2026-12-16T21:27:29.190Z",
   "categories": [
     "Vehicle OS",
     "Drive Assist & Autonomy",
@@ -148,7 +148,7 @@
     {
       "version": "2026.46",
       "url": "https://riviantrackr.com/2026-46/",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "availableFor": null,
       "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
       "features": [
@@ -22563,7 +22563,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22585,7 +22585,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22608,7 +22608,7 @@
       "primaryCategory": "Vehicle Control",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22632,7 +22632,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22653,7 +22653,7 @@
       "primaryCategory": "UI / Visualization",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22676,7 +22676,7 @@
       "primaryCategory": "Drive Assist & Autonomy",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22697,7 +22697,7 @@
       "primaryCategory": "Charging",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22719,7 +22719,7 @@
       "primaryCategory": "Audio",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22741,7 +22741,7 @@
       "primaryCategory": "Connectivity",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22763,7 +22763,7 @@
       "primaryCategory": "Charging",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22787,7 +22787,7 @@
       "primaryCategory": "Audio",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22809,7 +22809,7 @@
       "primaryCategory": "Camera",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22830,7 +22830,7 @@
       "primaryCategory": "Map / Navigation / Trip",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 11, 2026",
+      "releaseDate": "Dec 16, 2026",
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -61905,6 +61905,27 @@
       "waveUrl": null
     },
     {
+      "id": "2026.46-wave-0-release-notes-are-not-available",
+      "title": "Release notes are not available.",
+      "type": "official",
+      "description": "Please check back shortly. If you have received 2026.46, you can share release notes with us below. Share Release Notes",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.46",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.46/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.46/release-notes"
+    },
+    {
       "id": "2026.41-wave-0-release-notes-are-not-available",
       "title": "Release notes are not available.",
       "type": "official",
@@ -65990,1202 +66011,6 @@
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.31/release-notes"
     },
     {
-      "id": "2026.24-wave-improvement-0",
-      "title": "l New audio tuning with improved audio dynamics, tonal balance, and more immersiveness …",
-      "type": "improvement",
-      "description": "l New audio tuning with improved audio dynamics, tonal balance, and more immersiveness with Dolby Atmos content.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-1",
-      "title": "Fixed an issue that caused the audio volume to drop to zero after the vehicle went to s…",
-      "type": "improvement",
-      "description": "Fixed an issue that caused the audio volume to drop to zero after the vehicle went to sleep.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-2",
-      "title": "Fixed an issue that caused Bluetooth® phone-call audio to sound muffled.",
-      "type": "improvement",
-      "description": "Fixed an issue that caused Bluetooth® phone-call audio to sound muffled.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-3",
-      "title": "Fixed an issue that caused phone-call audio to play through the phone instead of the ve…",
-      "type": "improvement",
-      "description": "Fixed an issue that caused phone-call audio to play through the phone instead of the vehicle.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-4",
-      "title": "Improved the accuracy of the displayed cabin temperature in the Rivian mobile app and f…",
-      "type": "improvement",
-      "description": "Improved the accuracy of the displayed cabin temperature in the Rivian mobile app and for Pet Comfort on the center display.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-5",
-      "title": "Enhanced sensor calibrations and updated algorithms to deliver greater cabin comfort.",
-      "type": "improvement",
-      "description": "Enhanced sensor calibrations and updated algorithms to deliver greater cabin comfort.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-6",
-      "title": "Fixed an issue that caused insufficient cooling during very hot ambient temperatures.",
-      "type": "improvement",
-      "description": "Fixed an issue that caused insufficient cooling during very hot ambient temperatures.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-7",
-      "title": "Fixed a rare issue that affected the status lights for the heated rear seats.",
-      "type": "improvement",
-      "description": "Fixed a rare issue that affected the status lights for the heated rear seats.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-8",
-      "title": "Improved passive unlocking responsiveness with digital keys when the vehicle wakes from…",
-      "type": "improvement",
-      "description": "Improved passive unlocking responsiveness with digital keys when the vehicle wakes from sleep.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-9",
-      "title": "Improved the vehicle’s ability to detect and load the driver profile associated with th…",
-      "type": "improvement",
-      "description": "Improved the vehicle’s ability to detect and load the driver profile associated with the phone key closest to the driver-side door when you enter.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-10",
-      "title": "Added more fast-charging stations to maps and routes for your convenience.",
-      "type": "improvement",
-      "description": "Added more fast-charging stations to maps and routes for your convenience.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-11",
-      "title": "Fixed an issue that caused route calculation to take longer than expected.",
-      "type": "improvement",
-      "description": "Fixed an issue that caused route calculation to take longer than expected.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-12",
-      "title": "Fixed an issue that prevented you from ending a DC fast-charging session from the Energ…",
-      "type": "improvement",
-      "description": "Fixed an issue that prevented you from ending a DC fast-charging session from the Energy screen.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-13",
-      "title": "Fixed an issue that caused a brief charging fault with a Rivian wall charger.",
-      "type": "improvement",
-      "description": "Fixed an issue that caused a brief charging fault with a Rivian wall charger.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-14",
-      "title": "Fixed an issue that caused an external power outlet fault during DC fast charging.",
-      "type": "improvement",
-      "description": "Fixed an issue that caused an external power outlet fault during DC fast charging.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-15",
-      "title": "Fixed an issue that caused the quick controls panel to show the media controls instead …",
-      "type": "improvement",
-      "description": "Fixed an issue that caused the quick controls panel to show the media controls instead of the vehicle controls.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-16",
-      "title": "Fixed an issue that caused a connectivity panel to remain open after tapping outside it.",
-      "type": "improvement",
-      "description": "Fixed an issue that caused a connectivity panel to remain open after tapping outside it.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-17",
-      "title": "Fixed an issue that hid the seat-adjustment introduction screen.",
-      "type": "improvement",
-      "description": "Fixed an issue that hid the seat-adjustment introduction screen.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-19",
-      "title": "Improved overall connectivity robustness, including recovery after extended loss of cel…",
-      "type": "improvement",
-      "description": "Improved overall connectivity robustness, including recovery after extended loss of cellular service.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-5-launch-mode",
-      "title": "Launch Mode",
-      "type": "official",
-      "description": "Designed for use on a closed-circuit track in dry road conditions, Launch mode provides maximum off-the-line acceleration, along with race stats for 0-to-60 mph (0-to-100 km/h) and quarter-mile race times. To activate Launch mode, go to Drive Modes > Sport > Launch on the center display, and follow the on-screen instructions. For more information and important warnings, go to the R2 Owner's Guide and search for Launch mode.",
-      "image": "https://www.rivianwave.com/img/paths/storage/rivian-reference/launch-mode.jpg/04418522e490b41ffbdb9e670df14733/launch-mode.jpg",
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-0",
-      "title": "Autonomy Refined hands-on-wheel detection to reduce unnecessary prompts while driving.",
-      "type": "improvement",
-      "description": "Autonomy Refined hands-on-wheel detection to reduce unnecessary prompts while driving.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-1",
-      "title": "Fixed several driver display visual issues during Blind Spot View, including overlappin…",
-      "type": "improvement",
-      "description": "Fixed several driver display visual issues during Blind Spot View, including overlapping notifications and a missing Universal Hands-Free icon during turns.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-2",
-      "title": "Fixed an issue that prevented Adaptive High Beams Assist from enabling on some vehicles.",
-      "type": "improvement",
-      "description": "Fixed an issue that prevented Adaptive High Beams Assist from enabling on some vehicles.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-3",
-      "title": "Improved vent control reliability and consistency, including more predictable behavior …",
-      "type": "improvement",
-      "description": "Improved vent control reliability and consistency, including more predictable behavior after sleep and wake cycles.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-4",
-      "title": "Fixed an issue that caused the vehicle to enter sleep while a mobile-initiated seat hea…",
-      "type": "improvement",
-      "description": "Fixed an issue that caused the vehicle to enter sleep while a mobile-initiated seat heat or vent request was active.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-5",
-      "title": "Fixed an issue that caused the vents to move in the opposite direction than intended.",
-      "type": "improvement",
-      "description": "Fixed an issue that caused the vents to move in the opposite direction than intended.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-6",
-      "title": "Fixed an issue that prevented side mirror defrost from turning on after a timeout period.",
-      "type": "improvement",
-      "description": "Fixed an issue that prevented side mirror defrost from turning on after a timeout period.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-7",
-      "title": "Improved the reliability of the in-vehicle charging menu and notifications.",
-      "type": "improvement",
-      "description": "Improved the reliability of the in-vehicle charging menu and notifications.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-8",
-      "title": "Fixed an issue that caused the Rivian mobile app to show a 0 mph charge rate during DC …",
-      "type": "improvement",
-      "description": "Fixed an issue that caused the Rivian mobile app to show a 0 mph charge rate during DC fast charging.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-9",
-      "title": "Fixed an issue that prevented the Rivian mobile app from honoring consecutive remote ch…",
-      "type": "improvement",
-      "description": "Fixed an issue that prevented the Rivian mobile app from honoring consecutive remote charge commands.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-10",
-      "title": "Fixed an issue that caused the vehicle to send an inaccurate range value of 0 to the Ri…",
-      "type": "improvement",
-      "description": "Fixed an issue that caused the vehicle to send an inaccurate range value of 0 to the Rivian mobile app.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-11",
-      "title": "Improved liftgate reliability, including power-close cinch behavior and drop glass oper…",
-      "type": "improvement",
-      "description": "Improved liftgate reliability, including power-close cinch behavior and drop glass operation after software updates.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-12",
-      "title": "Improved passive entry reliability after the vehicle wakes from sleep, including rear d…",
-      "type": "improvement",
-      "description": "Improved passive entry reliability after the vehicle wakes from sleep, including rear door handle open and close, NFC unlock with a digital key, and digital key detection on the wireless charger.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-13",
-      "title": "Fixed an issue that prevented the interior liftgate button from opening the liftgate wh…",
-      "type": "improvement",
-      "description": "Fixed an issue that prevented the interior liftgate button from opening the liftgate when the vehicle was locked.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-14",
-      "title": "Fixed an issue that caused the interior liftgate button to partially unlock the vehicle…",
-      "type": "improvement",
-      "description": "Fixed an issue that caused the interior liftgate button to partially unlock the vehicle instead of open the liftgate.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-15",
-      "title": "Fixed an issue that caused the seat and steering wheel to remain in the roomy entry pos…",
-      "type": "improvement",
-      "description": "Fixed an issue that caused the seat and steering wheel to remain in the roomy entry position.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-16",
-      "title": "Improved Dolby performance.",
-      "type": "improvement",
-      "description": "Improved Dolby performance.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-17",
-      "title": "Improved quick control drag responsiveness for a faster, more immediate feel when inter…",
-      "type": "improvement",
-      "description": "Improved quick control drag responsiveness for a faster, more immediate feel when interacting with the panel.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-18",
-      "title": "Added a trailer icon to the three-dimensional view on the driver display when a trailer…",
-      "type": "improvement",
-      "description": "Added a trailer icon to the three-dimensional view on the driver display when a trailer is connected.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-19",
-      "title": "Improved general visual display and layouts across the volume panel, efficiency graph, …",
-      "type": "improvement",
-      "description": "Improved general visual display and layouts across the volume panel, efficiency graph, quick controls, and Media panel.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-20",
-      "title": "Fixed an issue that caused Spotify® to remain in a perpetual loading state.",
-      "type": "improvement",
-      "description": "Fixed an issue that caused Spotify® to remain in a perpetual loading state.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-21",
-      "title": "Fixed an issue that prevented iHeartRadio terms and conditions from being accepted in-v…",
-      "type": "improvement",
-      "description": "Fixed an issue that prevented iHeartRadio terms and conditions from being accepted in-vehicle.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-22",
-      "title": "Fixed a rare issue that caused streaming audio to go silent after a phone call.",
-      "type": "improvement",
-      "description": "Fixed a rare issue that caused streaming audio to go silent after a phone call.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-23",
-      "title": "Fixed a rare issue that prevented the blind spot camera from appearing immediately afte…",
-      "type": "improvement",
-      "description": "Fixed a rare issue that prevented the blind spot camera from appearing immediately after the vehicle woke from sleep.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-24",
-      "title": "Improved automatic streaming quality adjustment for a better user experience.",
-      "type": "improvement",
-      "description": "Improved automatic streaming quality adjustment for a better user experience.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-25",
-      "title": "Introduced a new setting to enable higher-quality stereo tracks to play while on cellular.",
-      "type": "improvement",
-      "description": "Introduced a new setting to enable higher-quality stereo tracks to play while on cellular.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-26",
-      "title": "Fixed a rare issue that prevented songs from playing.",
-      "type": "improvement",
-      "description": "Fixed a rare issue that prevented songs from playing.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-27",
-      "title": "Fixed a rare issue that caused two media sources to play at the same time.",
-      "type": "improvement",
-      "description": "Fixed a rare issue that caused two media sources to play at the same time.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-28",
-      "title": "Fixed a rare issue that prevented successful logins.",
-      "type": "improvement",
-      "description": "Fixed a rare issue that prevented successful logins.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-29",
-      "title": "Fixed an issue that prevented turn-by-turn navigation chimes from playing during a rout…",
-      "type": "improvement",
-      "description": "Fixed an issue that prevented turn-by-turn navigation chimes from playing during a route, even though voice guidance worked.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-30",
-      "title": "Improved trip time and arrival time estimates to better account for charging stops and …",
-      "type": "improvement",
-      "description": "Improved trip time and arrival time estimates to better account for charging stops and other waypoints along a planned route.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
-      "id": "2026.24-wave-improvement-31",
-      "title": "Fixed a rare issue that caused the arrival state-of-charge percentage to display incorr…",
-      "type": "improvement",
-      "description": "Fixed a rare issue that caused the arrival state-of-charge percentage to display incorrect values.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R2"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.24",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
-    },
-    {
       "id": "2025.14-wave-2-additional-improvements-gen-1-gen-2",
       "title": "Additional Improvements (Gen 1 & Gen 2)",
       "type": "official",
@@ -68506,6 +67331,1202 @@
         "rivianwave"
       ],
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2024.11.02/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-0",
+      "title": "l New audio tuning with improved audio dynamics, tonal balance, and more immersiveness …",
+      "type": "improvement",
+      "description": "l New audio tuning with improved audio dynamics, tonal balance, and more immersiveness with Dolby Atmos content.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-1",
+      "title": "Fixed an issue that caused the audio volume to drop to zero after the vehicle went to s…",
+      "type": "improvement",
+      "description": "Fixed an issue that caused the audio volume to drop to zero after the vehicle went to sleep.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-2",
+      "title": "Fixed an issue that caused Bluetooth® phone-call audio to sound muffled.",
+      "type": "improvement",
+      "description": "Fixed an issue that caused Bluetooth® phone-call audio to sound muffled.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-3",
+      "title": "Fixed an issue that caused phone-call audio to play through the phone instead of the ve…",
+      "type": "improvement",
+      "description": "Fixed an issue that caused phone-call audio to play through the phone instead of the vehicle.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-4",
+      "title": "Improved the accuracy of the displayed cabin temperature in the Rivian mobile app and f…",
+      "type": "improvement",
+      "description": "Improved the accuracy of the displayed cabin temperature in the Rivian mobile app and for Pet Comfort on the center display.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-5",
+      "title": "Enhanced sensor calibrations and updated algorithms to deliver greater cabin comfort.",
+      "type": "improvement",
+      "description": "Enhanced sensor calibrations and updated algorithms to deliver greater cabin comfort.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-6",
+      "title": "Fixed an issue that caused insufficient cooling during very hot ambient temperatures.",
+      "type": "improvement",
+      "description": "Fixed an issue that caused insufficient cooling during very hot ambient temperatures.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-7",
+      "title": "Fixed a rare issue that affected the status lights for the heated rear seats.",
+      "type": "improvement",
+      "description": "Fixed a rare issue that affected the status lights for the heated rear seats.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-8",
+      "title": "Improved passive unlocking responsiveness with digital keys when the vehicle wakes from…",
+      "type": "improvement",
+      "description": "Improved passive unlocking responsiveness with digital keys when the vehicle wakes from sleep.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-9",
+      "title": "Improved the vehicle’s ability to detect and load the driver profile associated with th…",
+      "type": "improvement",
+      "description": "Improved the vehicle’s ability to detect and load the driver profile associated with the phone key closest to the driver-side door when you enter.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-10",
+      "title": "Added more fast-charging stations to maps and routes for your convenience.",
+      "type": "improvement",
+      "description": "Added more fast-charging stations to maps and routes for your convenience.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-11",
+      "title": "Fixed an issue that caused route calculation to take longer than expected.",
+      "type": "improvement",
+      "description": "Fixed an issue that caused route calculation to take longer than expected.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-12",
+      "title": "Fixed an issue that prevented you from ending a DC fast-charging session from the Energ…",
+      "type": "improvement",
+      "description": "Fixed an issue that prevented you from ending a DC fast-charging session from the Energy screen.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-13",
+      "title": "Fixed an issue that caused a brief charging fault with a Rivian wall charger.",
+      "type": "improvement",
+      "description": "Fixed an issue that caused a brief charging fault with a Rivian wall charger.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-14",
+      "title": "Fixed an issue that caused an external power outlet fault during DC fast charging.",
+      "type": "improvement",
+      "description": "Fixed an issue that caused an external power outlet fault during DC fast charging.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-15",
+      "title": "Fixed an issue that caused the quick controls panel to show the media controls instead …",
+      "type": "improvement",
+      "description": "Fixed an issue that caused the quick controls panel to show the media controls instead of the vehicle controls.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-16",
+      "title": "Fixed an issue that caused a connectivity panel to remain open after tapping outside it.",
+      "type": "improvement",
+      "description": "Fixed an issue that caused a connectivity panel to remain open after tapping outside it.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-17",
+      "title": "Fixed an issue that hid the seat-adjustment introduction screen.",
+      "type": "improvement",
+      "description": "Fixed an issue that hid the seat-adjustment introduction screen.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-19",
+      "title": "Improved overall connectivity robustness, including recovery after extended loss of cel…",
+      "type": "improvement",
+      "description": "Improved overall connectivity robustness, including recovery after extended loss of cellular service.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-5-launch-mode",
+      "title": "Launch Mode",
+      "type": "official",
+      "description": "Designed for use on a closed-circuit track in dry road conditions, Launch mode provides maximum off-the-line acceleration, along with race stats for 0-to-60 mph (0-to-100 km/h) and quarter-mile race times. To activate Launch mode, go to Drive Modes > Sport > Launch on the center display, and follow the on-screen instructions. For more information and important warnings, go to the R2 Owner's Guide and search for Launch mode.",
+      "image": "https://www.rivianwave.com/img/paths/storage/rivian-reference/launch-mode.jpg/04418522e490b41ffbdb9e670df14733/launch-mode.jpg",
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-0",
+      "title": "Autonomy Refined hands-on-wheel detection to reduce unnecessary prompts while driving.",
+      "type": "improvement",
+      "description": "Autonomy Refined hands-on-wheel detection to reduce unnecessary prompts while driving.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-1",
+      "title": "Fixed several driver display visual issues during Blind Spot View, including overlappin…",
+      "type": "improvement",
+      "description": "Fixed several driver display visual issues during Blind Spot View, including overlapping notifications and a missing Universal Hands-Free icon during turns.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-2",
+      "title": "Fixed an issue that prevented Adaptive High Beams Assist from enabling on some vehicles.",
+      "type": "improvement",
+      "description": "Fixed an issue that prevented Adaptive High Beams Assist from enabling on some vehicles.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-3",
+      "title": "Improved vent control reliability and consistency, including more predictable behavior …",
+      "type": "improvement",
+      "description": "Improved vent control reliability and consistency, including more predictable behavior after sleep and wake cycles.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-4",
+      "title": "Fixed an issue that caused the vehicle to enter sleep while a mobile-initiated seat hea…",
+      "type": "improvement",
+      "description": "Fixed an issue that caused the vehicle to enter sleep while a mobile-initiated seat heat or vent request was active.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-5",
+      "title": "Fixed an issue that caused the vents to move in the opposite direction than intended.",
+      "type": "improvement",
+      "description": "Fixed an issue that caused the vents to move in the opposite direction than intended.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-6",
+      "title": "Fixed an issue that prevented side mirror defrost from turning on after a timeout period.",
+      "type": "improvement",
+      "description": "Fixed an issue that prevented side mirror defrost from turning on after a timeout period.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-7",
+      "title": "Improved the reliability of the in-vehicle charging menu and notifications.",
+      "type": "improvement",
+      "description": "Improved the reliability of the in-vehicle charging menu and notifications.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-8",
+      "title": "Fixed an issue that caused the Rivian mobile app to show a 0 mph charge rate during DC …",
+      "type": "improvement",
+      "description": "Fixed an issue that caused the Rivian mobile app to show a 0 mph charge rate during DC fast charging.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-9",
+      "title": "Fixed an issue that prevented the Rivian mobile app from honoring consecutive remote ch…",
+      "type": "improvement",
+      "description": "Fixed an issue that prevented the Rivian mobile app from honoring consecutive remote charge commands.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-10",
+      "title": "Fixed an issue that caused the vehicle to send an inaccurate range value of 0 to the Ri…",
+      "type": "improvement",
+      "description": "Fixed an issue that caused the vehicle to send an inaccurate range value of 0 to the Rivian mobile app.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-11",
+      "title": "Improved liftgate reliability, including power-close cinch behavior and drop glass oper…",
+      "type": "improvement",
+      "description": "Improved liftgate reliability, including power-close cinch behavior and drop glass operation after software updates.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-12",
+      "title": "Improved passive entry reliability after the vehicle wakes from sleep, including rear d…",
+      "type": "improvement",
+      "description": "Improved passive entry reliability after the vehicle wakes from sleep, including rear door handle open and close, NFC unlock with a digital key, and digital key detection on the wireless charger.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-13",
+      "title": "Fixed an issue that prevented the interior liftgate button from opening the liftgate wh…",
+      "type": "improvement",
+      "description": "Fixed an issue that prevented the interior liftgate button from opening the liftgate when the vehicle was locked.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-14",
+      "title": "Fixed an issue that caused the interior liftgate button to partially unlock the vehicle…",
+      "type": "improvement",
+      "description": "Fixed an issue that caused the interior liftgate button to partially unlock the vehicle instead of open the liftgate.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-15",
+      "title": "Fixed an issue that caused the seat and steering wheel to remain in the roomy entry pos…",
+      "type": "improvement",
+      "description": "Fixed an issue that caused the seat and steering wheel to remain in the roomy entry position.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-16",
+      "title": "Improved Dolby performance.",
+      "type": "improvement",
+      "description": "Improved Dolby performance.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-17",
+      "title": "Improved quick control drag responsiveness for a faster, more immediate feel when inter…",
+      "type": "improvement",
+      "description": "Improved quick control drag responsiveness for a faster, more immediate feel when interacting with the panel.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-18",
+      "title": "Added a trailer icon to the three-dimensional view on the driver display when a trailer…",
+      "type": "improvement",
+      "description": "Added a trailer icon to the three-dimensional view on the driver display when a trailer is connected.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-19",
+      "title": "Improved general visual display and layouts across the volume panel, efficiency graph, …",
+      "type": "improvement",
+      "description": "Improved general visual display and layouts across the volume panel, efficiency graph, quick controls, and Media panel.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-20",
+      "title": "Fixed an issue that caused Spotify® to remain in a perpetual loading state.",
+      "type": "improvement",
+      "description": "Fixed an issue that caused Spotify® to remain in a perpetual loading state.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-21",
+      "title": "Fixed an issue that prevented iHeartRadio terms and conditions from being accepted in-v…",
+      "type": "improvement",
+      "description": "Fixed an issue that prevented iHeartRadio terms and conditions from being accepted in-vehicle.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-22",
+      "title": "Fixed a rare issue that caused streaming audio to go silent after a phone call.",
+      "type": "improvement",
+      "description": "Fixed a rare issue that caused streaming audio to go silent after a phone call.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-23",
+      "title": "Fixed a rare issue that prevented the blind spot camera from appearing immediately afte…",
+      "type": "improvement",
+      "description": "Fixed a rare issue that prevented the blind spot camera from appearing immediately after the vehicle woke from sleep.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-24",
+      "title": "Improved automatic streaming quality adjustment for a better user experience.",
+      "type": "improvement",
+      "description": "Improved automatic streaming quality adjustment for a better user experience.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-25",
+      "title": "Introduced a new setting to enable higher-quality stereo tracks to play while on cellular.",
+      "type": "improvement",
+      "description": "Introduced a new setting to enable higher-quality stereo tracks to play while on cellular.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-26",
+      "title": "Fixed a rare issue that prevented songs from playing.",
+      "type": "improvement",
+      "description": "Fixed a rare issue that prevented songs from playing.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-27",
+      "title": "Fixed a rare issue that caused two media sources to play at the same time.",
+      "type": "improvement",
+      "description": "Fixed a rare issue that caused two media sources to play at the same time.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-28",
+      "title": "Fixed a rare issue that prevented successful logins.",
+      "type": "improvement",
+      "description": "Fixed a rare issue that prevented successful logins.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-29",
+      "title": "Fixed an issue that prevented turn-by-turn navigation chimes from playing during a rout…",
+      "type": "improvement",
+      "description": "Fixed an issue that prevented turn-by-turn navigation chimes from playing during a route, even though voice guidance worked.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-30",
+      "title": "Improved trip time and arrival time estimates to better account for charging stops and …",
+      "type": "improvement",
+      "description": "Improved trip time and arrival time estimates to better account for charging stops and other waypoints along a planned route.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
+    },
+    {
+      "id": "2026.24-wave-improvement-31",
+      "title": "Fixed a rare issue that caused the arrival state-of-charge percentage to display incorr…",
+      "type": "improvement",
+      "description": "Fixed a rare issue that caused the arrival state-of-charge percentage to display incorrect values.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R2"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.24",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.24/release-notes"
     },
     {
       "id": "2026.15.32-wave-0-new-rivian-assistant",
@@ -74666,28 +74687,6 @@
         "rivianwave"
       ],
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2023.50.01/release-notes"
-    },
-    {
-      "id": "2023.46-wave-0-release-notes-are-not-available",
-      "title": "Release notes are not available.",
-      "type": "official",
-      "description": "Please check back shortly. If you have received 2023.46, you can share release notes with us below. Share Release Notes",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2023.46",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2023.46/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2023.46/release-notes"
     }
-  ],
-  "contentUnchanged": true
+  ]
 }
