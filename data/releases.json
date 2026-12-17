@@ -1,6 +1,6 @@
 {
   "source": "https://www.notateslaapp.com/software-updates/history/",
-  "scrapedAt": "2026-12-15T05:25:31.906Z",
+  "scrapedAt": "2026-12-17T22:56:56.256Z",
   "categories": [
     "Vehicle OS",
     "Autopilot / Full Self-Driving",
@@ -31,27 +31,27 @@
     "Scenario / Mode"
   ],
   "categoryCounts": {
-    "Vehicle OS": 1707,
-    "Autopilot / Full Self-Driving": 1950,
-    "Mobile App": 638,
+    "Vehicle OS": 1712,
+    "Autopilot / Full Self-Driving": 1953,
+    "Mobile App": 639,
     "Profile": 65,
-    "Range / Charging / Energy": 792,
+    "Range / Charging / Energy": 793,
     "Vehicle Control": 1177,
     "Comfort / Climate": 592,
     "Interior Cabin": 4,
     "Connectivity": 143,
-    "Media / Entertainment": 899,
-    "Audio": 822,
-    "Map / Navigation / Trip / Route": 1396,
-    "Camera": 1714,
+    "Media / Entertainment": 902,
+    "Audio": 826,
+    "Map / Navigation / Trip / Route": 1399,
+    "Camera": 1716,
     "Lighting": 192,
-    "Display": 187,
+    "Display": 189,
     "Performance": 102,
     "Phone Call": 72,
-    "Security": 510,
-    "Voice & AI": 335,
-    "Trailering": 72,
-    "Gaming": 450,
+    "Security": 512,
+    "Voice & AI": 339,
+    "Trailering": 73,
+    "Gaming": 452,
     "Productivity": 80,
     "Safety / Emergency": 652,
     "Service / Support": 222,
@@ -59,8 +59,8 @@
     "Onboarding / Tutorial": 112,
     "Scenario / Mode": 185
   },
-  "releaseCount": 1112,
-  "featureCount": 13425,
+  "releaseCount": 1113,
+  "featureCount": 13455,
   "releases": [
     {
       "version": "2026.44.1",
@@ -86380,6 +86380,617 @@
             "Vehicle OS"
           ],
           "primaryCategory": "Vehicle OS"
+        }
+      ]
+    },
+    {
+      "version": "2026.44.25.1",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes",
+      "releaseDate": "December 17, 2026",
+      "features": [
+        {
+          "id": "holiday-update-202644251-detail",
+          "title": "Holiday Update",
+          "type": "official",
+          "description": "Swipe up to see your new features in the 2026 Holiday Update.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/holiday-update.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/holiday-update.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "blind-spot-camera-202644251-detail",
+          "title": "Blind Spot Camera",
+          "type": "official",
+          "description": "When you use the turn signal, the blind spot camera now appears on the touchscreen and in the instrument cluster by default. Camera views appear more quickly when you use the turn signal, shift into Reverse, or open the Camera app.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/blind-spot-camera.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/blind-spot-camera.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Display"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "xl-text-size-202644251-detail",
+          "title": "XL Text Size",
+          "type": "official",
+          "description": "You can now set Text Size to XL, which is larger than Large. Change it while your Tesla is in Park. Available only when the touchscreen language is set to English.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/xl-text-size.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/xl-text-size.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "santa-mode-202644251-detail",
+          "title": "Santa Mode",
+          "type": "official",
+          "description": "Get into the holiday spirit with a new Santa Mode. To start the fun, turn on Jingle All the Way or just say \"Ho Ho Ho,\" then tap around the scene while your Tesla is in Park. Turn on Spread Cheer to greet visitors with festive sounds when they approach. Enjoy Elf Carnival, a new 2026 holiday light show.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/santa-mode.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/santa-mode.png",
+          "links": [
+            {
+              "title": "Video",
+              "url": "https://www.notateslaapp.com/news/5182/first-look-at-new-santa-mode-in-teslas-2026-holiday-update-video"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Media / Entertainment"
+          ],
+          "primaryCategory": "Media / Entertainment"
+        },
+        {
+          "id": "rear-and-side-camera-view-202644251-detail",
+          "title": "Rear and Side Camera View",
+          "type": "official",
+          "description": "To see the rear camera view while in Drive, swipe down from the top of the touchscreen or press and hold the rear-facing camera button on the steering wheel. Tap the rear camera view to add the side cameras. To show the rear camera automatically in Drive, set Rear View Camera to Auto.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/rear-and-side-camera-view.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/rear-and-side-camera-view.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "CT"
+          ],
+          "categories": [
+            "Camera"
+          ],
+          "primaryCategory": "Camera"
+        },
+        {
+          "id": "paint-shop-decals-202644251-detail",
+          "title": "Paint Shop Decals",
+          "type": "official",
+          "description": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/paint-shop-decals.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/paint-shop-decals.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Mobile App"
+          ],
+          "primaryCategory": "Mobile App"
+        },
+        {
+          "id": "navigation-improvements-202644251-detail",
+          "title": "Navigation Improvements",
+          "type": "official",
+          "description": "Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your route crosses a time zone, your arrival time now shows the local time at your destination.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/navigation-improvements.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/navigation-improvements.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "Map / Navigation / Trip / Route"
+          ],
+          "primaryCategory": "Map / Navigation / Trip / Route"
+        },
+        {
+          "id": "grok-bots-202644251-detail",
+          "title": "Grok Bots",
+          "type": "official",
+          "description": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-bots.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-bots.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "siriusxm-202644251-detail",
+          "title": "SiriusXM",
+          "type": "official",
+          "description": "The SiriusXM Sports section now shows live score updates while you listen to a game, and features a new layout.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/siriusxm-2.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/siriusxm-2.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "siriusxm-202644251-detail",
+          "title": "SiriusXM",
+          "type": "official",
+          "description": "SiriusXM offers an extensive and personalized audio experience. Get access to all your favorites—from ad-free music, talk and news to sports, comedy, and other exclusives in your vehicle and on your phone. Tap the SiriusXM icon from the App Launcher to start your free trial. Requires Premium Connectivity or a WiFi connection.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/siriusxm.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/siriusxm.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "Audio"
+          ],
+          "primaryCategory": "Audio"
+        },
+        {
+          "id": "grok-text-messaging-202644251-detail",
+          "title": "Grok Text Messaging",
+          "type": "official",
+          "description": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-text-messaging.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-text-messaging.png",
+          "links": [
+            {
+              "title": "Video",
+              "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "mobile-app-game-controller-202644251-detail",
+          "title": "Mobile App Game Controller",
+          "type": "official",
+          "description": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/mobile-app-game-controller.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/mobile-app-game-controller.png",
+          "links": [
+            {
+              "title": "Video of how it works",
+              "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Gaming"
+          ],
+          "primaryCategory": "Gaming"
+        },
+        {
+          "id": "roadster-stunt-arena-202644251-detail",
+          "title": "Roadster Stunt Arena",
+          "type": "official",
+          "description": "Roadster Stunt Arena is now in Arcade. Hover with thrusters, ride walls, and jump over cars in the arena. Play using the touchscreen or a controller while your Tesla is in Park.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/roadster-stunt-arena.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/roadster-stunt-arena.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Gaming"
+          ],
+          "primaryCategory": "Gaming"
+        },
+        {
+          "id": "seat-steering-and-mirror-controls-202644251-detail",
+          "title": "Seat, Steering, and Mirror Controls",
+          "type": "official",
+          "description": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/seat-steering-and-mirror-controls.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/seat-steering-and-mirror-controls.png",
+          "links": [
+            {
+              "title": "Video of New Controls",
+              "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "hbo-max-202644251-detail",
+          "title": "HBO Max",
+          "type": "official",
+          "description": "You can now log in to HBO Max in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/hbo-max.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/hbo-max.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Media / Entertainment"
+          ],
+          "primaryCategory": "Media / Entertainment"
+        },
+        {
+          "id": "disney-202644251-detail",
+          "title": "Disney+",
+          "type": "official",
+          "description": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/disney.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/disney.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Media / Entertainment"
+          ],
+          "primaryCategory": "Media / Entertainment"
+        },
+        {
+          "id": "tidal-202644251-detail",
+          "title": "TIDAL",
+          "type": "official",
+          "description": "TIDAL has a redesigned app. Find personalized mixes on Home, and your playlists (now with folders), albums, artists, and songs in Collection. Enjoy gapless playback, and swipe right on a song to add it to your queue. Downloads now save to a USB drive formatted in your Tesla, and you can manage them in the Downloads tab. Music downloaded with the previous TIDAL app needs to be downloaded again. Requires a TIDAL subscription.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/tidal.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/tidal.png",
+          "links": [
+            {
+              "title": "Photos / Features of New App",
+              "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Audio"
+          ],
+          "primaryCategory": "Audio"
+        },
+        {
+          "id": "spotify-202644251-detail",
+          "title": "Spotify",
+          "type": "official",
+          "description": "Listen to music with AI DJ in Spotify, where available, and filter your Home page by media type.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/spotify.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/spotify.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Audio"
+          ],
+          "primaryCategory": "Audio"
+        },
+        {
+          "id": "turn-off-rear-display-202644251-detail",
+          "title": "Turn Off Rear Display",
+          "type": "official",
+          "description": "To turn off the rear display completely, tap Lock Rear Display, then tap the power button. The rear display shows a lock message, then turns off. It turns back on when you unlock it.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/turn-off-rear-display.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/turn-off-rear-display.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "CT"
+          ],
+          "categories": [
+            "Display"
+          ],
+          "primaryCategory": "Display"
+        },
+        {
+          "id": "toybox-sound-effects-202644251-detail",
+          "title": "Toybox Sound Effects",
+          "type": "official",
+          "description": "You can now turn off themed sound effects, such as turn signal and lock sounds, while Halloween Mode, Santa Mode, or Tron Mode is on.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/toybox-sound-effects.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/toybox-sound-effects.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Security"
+          ],
+          "primaryCategory": "Security"
+        },
+        {
+          "id": "security-improvements-202644251-detail",
+          "title": "Security Improvements",
+          "type": "official",
+          "description": "This update includes important security fixes and improvements.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/security-improvements-2.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/security-improvements-2.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Security"
+          ],
+          "primaryCategory": "Security"
+        },
+        {
+          "id": "minor-updates-202644251-detail",
+          "title": "Minor Updates",
+          "type": "official",
+          "description": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your route crosses a time zone, your arrival time now shows the local time at your destination. - Controls Search. Search in Controls now shows apps in the top results. - Save Games to Profile. Chess, Backgammon, and 2048 now save your progress to your profile, so you can sign in to continue your game in any Tesla. - Dictation Language. Choose from more languages for keyboard dictation with the Dictation Language setting in Controls > Display.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/minor-updates.png",
+          "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/minor-updates.png",
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Map / Navigation / Trip / Route"
+          ],
+          "primaryCategory": "Map / Navigation / Trip / Route"
+        },
+        {
+          "id": "play-music-through-tesla-app-202644251-detail",
+          "title": "Play Music Through Tesla App",
+          "type": "undocumented",
+          "description": "You can now use the Tesla app to play music in your vehicle. With the Holiday Update and Tesla app 4.63.5 or higher, you can search for music across various sources, switch the music playing in your vehicle, or queue up an additional song. You can now also sign in to new services directly through the Tesla app.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-music-search-and-playback-holiday-update.png/079559a18ad33d0f50caec6874bda0cb/tesla-app-music-search-and-playback-holiday-update.jpg",
+          "imageDark": null,
+          "links": [
+            {
+              "title": "Video",
+              "url": "https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Audio"
+          ],
+          "primaryCategory": "Audio"
+        },
+        {
+          "id": "grok-on-intel-vehicles-202644251-detail",
+          "title": "Grok on Intel Vehicles",
+          "type": "undocumented",
+          "description": "Grok is now available on Intel Model 3 and Model Y vehicles for the first time.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/grok-update.png/3332dd78f60001ea6b06609151f11f99/grok-update.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": null,
+          "models": [
+            "3",
+            "Y"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "rear-screen-icon-button-202644251-detail",
+          "title": "Rear Screen Icon / Button",
+          "type": "undocumented",
+          "description": "If you’re playing a video on the vehicle’s rear screen, the mini player on the main display will now show a rear screen icon to identify the output area. However, you can also tap this icon to open up the Rear Screen app to control the back screen if needed.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-rear-screen-as-source-in-mini-player.webp/16334f4276bcdd3ad1067ae36a901324/tesla-rear-screen-as-source-in-mini-player.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "grok-icon-in-navigate-to-202644251-detail",
+          "title": "Grok Icon in Navigate To",
+          "type": "undocumented",
+          "description": "Tesla has added a Grok button when you tap the Navigate To box.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "improved-camera-visibility-alerts-202644251-detail",
+          "title": "Improved Camera Visibility Alerts",
+          "type": "undocumented",
+          "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Camera"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "service-menu-redesign-202644251-detail",
+          "title": "Service Menu Redesign",
+          "type": "undocumented",
+          "description": "The Controls > Service menu has received a fresh layout. The new layout brings the Request Service and Tow Mode buttons to the forefront, while organizing content into two sections, Health & Maintenance and Actions. Actions holds features such as Car Wash Mode, Wiper Service, Adjust Headlights, and other functions, while Health & Maintenance houses tire PSI, alerts, and recommended service.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-menu.webp/cd6d75101544661b984a769477cb39a9/service-menu.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Trailering"
+          ],
+          "primaryCategory": "Trailering"
+        },
+        {
+          "id": "si-computer-202644251-detail",
+          "title": "SI Computer",
+          "type": "undocumented",
+          "description": "Tesla has renamed the vehicle’s FSD computer from AI Computer to SI Computer. This shows up in the Controls > Software menu.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/si-computer.webp/2389a24737d33d69a35462874f577cc1/si-computer.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Autopilot / Full Self-Driving"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "service-mode-improvements-202644251-detail",
+          "title": "Service Mode Improvements",
+          "type": "undocumented",
+          "description": "HV Battery Panel Update - Reset PCS Button A Reset Power Conversion System (PCS) button has been added to the HV Battery panel PCS popup. The button allows users to reset the PCS Electronic Control Unit (ECU) directly from Service Mode instead of searching for the task in Toolbox. Models: Model 3, Model Y, Model S (2021+), Model X (2021+), Cybertruck HV Battery and Charging Panel Update - PCS2 Labeling The HV Battery and Charging panels now correctly display the component label as Power Conversion System (PCS) 2 when a PCS2 bidirectional unit is installed. Previously, vehicles with PCS2 hardware were still labeled as PCS. Models: Model 3, Model Y Interior Lighting Panel Update - Frunk LED Health Indicator The Interior Lighting panel now includes a health indicator for the front trunk (or frunk) LED. When the frunk is open, the indicator shows the LED connection status: green for connected, red for disconnected. A disconnected frunk LED is detected via an undercurrent alert, helping technicians identify when the LED connector has not been plugged back in after servicing the front area of the vehicle. Models: Model 3, Model Y, Model S (2021+), Model X (2021+) Portuguese Language (Beta) Service Mode now supports Portuguese as a language option. Users can select Portuguese from the language drop-down list in Vehicle Info. Portuguese is currently in beta and may contain translation inaccuracies. Models: All vehicles Service Mode Update - Feedback Button (Service Mode Plus) The feedback feature has been updated with a new in-app experience, replacing the previous email and QR code. A Feedback button is now available in the navigation sidebar. Tapping it opens a form where users can select a category (Bug, Improvement, or Translation), enter a description, and optionally place an on-screen marker to highlight the area of concern. Models: All vehicles CAN Viewer Button Removed and Renamed to Signal Viewer (Service Mode Plus) The CAN Viewer button has been removed from the Vehicle Overview page and renamed to Signal Viewer. Signal Viewer is now only accessible from the Tools section in the navigation menu.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-mode-2026.44.webp/3a751ec82746983c277b5b37314f1e95/service-mode-2026.44.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Map / Navigation / Trip / Route",
+            "Range / Charging / Energy"
+          ],
+          "primaryCategory": "Map / Navigation / Trip / Route"
         }
       ]
     },
@@ -383077,6 +383688,700 @@
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.46.3.2/release-notes"
     },
     {
+      "id": "holiday-update-202644251-detail",
+      "title": "Holiday Update",
+      "type": "official",
+      "description": "Swipe up to see your new features in the 2026 Holiday Update.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/holiday-update.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/holiday-update.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "blind-spot-camera-202644251-detail",
+      "title": "Blind Spot Camera",
+      "type": "official",
+      "description": "When you use the turn signal, the blind spot camera now appears on the touchscreen and in the instrument cluster by default. Camera views appear more quickly when you use the turn signal, shift into Reverse, or open the Camera app.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/blind-spot-camera.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/blind-spot-camera.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Display"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "xl-text-size-202644251-detail",
+      "title": "XL Text Size",
+      "type": "official",
+      "description": "You can now set Text Size to XL, which is larger than Large. Change it while your Tesla is in Park. Available only when the touchscreen language is set to English.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/xl-text-size.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/xl-text-size.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "santa-mode-202644251-detail",
+      "title": "Santa Mode",
+      "type": "official",
+      "description": "Get into the holiday spirit with a new Santa Mode. To start the fun, turn on Jingle All the Way or just say \"Ho Ho Ho,\" then tap around the scene while your Tesla is in Park. Turn on Spread Cheer to greet visitors with festive sounds when they approach. Enjoy Elf Carnival, a new 2026 holiday light show.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/santa-mode.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/santa-mode.png",
+      "links": [
+        {
+          "title": "Video",
+          "url": "https://www.notateslaapp.com/news/5182/first-look-at-new-santa-mode-in-teslas-2026-holiday-update-video"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Media / Entertainment"
+      ],
+      "primaryCategory": "Media / Entertainment",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "rear-and-side-camera-view-202644251-detail",
+      "title": "Rear and Side Camera View",
+      "type": "official",
+      "description": "To see the rear camera view while in Drive, swipe down from the top of the touchscreen or press and hold the rear-facing camera button on the steering wheel. Tap the rear camera view to add the side cameras. To show the rear camera automatically in Drive, set Rear View Camera to Auto.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/rear-and-side-camera-view.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/rear-and-side-camera-view.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "CT"
+      ],
+      "categories": [
+        "Camera"
+      ],
+      "primaryCategory": "Camera",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "paint-shop-decals-202644251-detail",
+      "title": "Paint Shop Decals",
+      "type": "official",
+      "description": "Paint Shop now has a Decals tab, where you can add decals and customize their appearance on your Tesla while in Park. Upload your own designs from the Mobile App in Creations > Decals. Requires version 4.63.5 or later.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/paint-shop-decals.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/paint-shop-decals.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Mobile App"
+      ],
+      "primaryCategory": "Mobile App",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "navigation-improvements-202644251-detail",
+      "title": "Navigation Improvements",
+      "type": "official",
+      "description": "Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your route crosses a time zone, your arrival time now shows the local time at your destination.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/navigation-improvements.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/navigation-improvements.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "Map / Navigation / Trip / Route"
+      ],
+      "primaryCategory": "Map / Navigation / Trip / Route",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "grok-bots-202644251-detail",
+      "title": "Grok Bots",
+      "type": "official",
+      "description": "If you have Grok Bots, you can now talk to them directly. Tap a bot's icon in the status bar to return to it for updates.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-bots.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-bots.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "siriusxm-202644251-detail",
+      "title": "SiriusXM",
+      "type": "official",
+      "description": "The SiriusXM Sports section now shows live score updates while you listen to a game, and features a new layout.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/siriusxm-2.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/siriusxm-2.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "siriusxm-202644251-detail",
+      "title": "SiriusXM",
+      "type": "official",
+      "description": "SiriusXM offers an extensive and personalized audio experience. Get access to all your favorites—from ad-free music, talk and news to sports, comedy, and other exclusives in your vehicle and on your phone. Tap the SiriusXM icon from the App Launcher to start your free trial. Requires Premium Connectivity or a WiFi connection.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/siriusxm.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/siriusxm.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "Audio"
+      ],
+      "primaryCategory": "Audio",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "grok-text-messaging-202644251-detail",
+      "title": "Grok Text Messaging",
+      "type": "official",
+      "description": "Ask Grok to read and send text messages when your phone is connected by Bluetooth and Sync Messages is on. Press the steering wheel voice button to talk to Grok. Press it again to close, or press and hold to mute the microphone. Choose Grok's voice from an expanded set of options. Grok does not store the content of your text messages unless you enable Save Conversation History.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/grok-text-messaging.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/grok-text-messaging.png",
+      "links": [
+        {
+          "title": "Video",
+          "url": "https://www.notateslaapp.com/news/5185/first-look-at-grok-text-messaging-in-teslas-2026-holiday-update-video"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "mobile-app-game-controller-202644251-detail",
+      "title": "Mobile App Game Controller",
+      "type": "official",
+      "description": "Use your phone as a game controller in Arcade with Mobile App version 4.63.5 or later. The app also lets you search and sign in to media apps and see your Tesla Passport 2026 summary.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/mobile-app-game-controller.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/mobile-app-game-controller.png",
+      "links": [
+        {
+          "title": "Video of how it works",
+          "url": "https://www.notateslaapp.com/news/5187/teslas-holiday-update-turns-your-phone-into-a-game-controller-video"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Gaming"
+      ],
+      "primaryCategory": "Gaming",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "roadster-stunt-arena-202644251-detail",
+      "title": "Roadster Stunt Arena",
+      "type": "official",
+      "description": "Roadster Stunt Arena is now in Arcade. Hover with thrusters, ride walls, and jump over cars in the arena. Play using the touchscreen or a controller while your Tesla is in Park.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/roadster-stunt-arena.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/roadster-stunt-arena.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Gaming"
+      ],
+      "primaryCategory": "Gaming",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "seat-steering-and-mirror-controls-202644251-detail",
+      "title": "Seat, Steering, and Mirror Controls",
+      "type": "official",
+      "description": "Adjust your front seats, steering column, and side mirrors from the touchscreen in the new Seats, Steering, and Mirrors tabs.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/seat-steering-and-mirror-controls.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/seat-steering-and-mirror-controls.png",
+      "links": [
+        {
+          "title": "Video of New Controls",
+          "url": "https://www.notateslaapp.com/news/5201/first-look-teslas-new-on-screen-seat-steering-mirror-controls-video"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "hbo-max-202644251-detail",
+      "title": "HBO Max",
+      "type": "official",
+      "description": "You can now log in to HBO Max in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/hbo-max.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/hbo-max.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Media / Entertainment"
+      ],
+      "primaryCategory": "Media / Entertainment",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "disney-202644251-detail",
+      "title": "Disney+",
+      "type": "official",
+      "description": "You can now log in to Disney+ in Tesla Theater. Watch on the center display while your car is in Park, or on the rear display for rear-seat passengers.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/disney.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/disney.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Media / Entertainment"
+      ],
+      "primaryCategory": "Media / Entertainment",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "tidal-202644251-detail",
+      "title": "TIDAL",
+      "type": "official",
+      "description": "TIDAL has a redesigned app. Find personalized mixes on Home, and your playlists (now with folders), albums, artists, and songs in Collection. Enjoy gapless playback, and swipe right on a song to add it to your queue. Downloads now save to a USB drive formatted in your Tesla, and you can manage them in the Downloads tab. Music downloaded with the previous TIDAL app needs to be downloaded again. Requires a TIDAL subscription.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/tidal.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/tidal.png",
+      "links": [
+        {
+          "title": "Photos / Features of New App",
+          "url": "https://www.notateslaapp.com/news/5158/tesla-revamps-tidal-app-with-2026-holiday-update-unlimited-downloads-gapless-playback-and-more"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Audio"
+      ],
+      "primaryCategory": "Audio",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "spotify-202644251-detail",
+      "title": "Spotify",
+      "type": "official",
+      "description": "Listen to music with AI DJ in Spotify, where available, and filter your Home page by media type.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/spotify.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/spotify.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Audio"
+      ],
+      "primaryCategory": "Audio",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "turn-off-rear-display-202644251-detail",
+      "title": "Turn Off Rear Display",
+      "type": "official",
+      "description": "To turn off the rear display completely, tap Lock Rear Display, then tap the power button. The rear display shows a lock message, then turns off. It turns back on when you unlock it.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/turn-off-rear-display.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/turn-off-rear-display.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "CT"
+      ],
+      "categories": [
+        "Display"
+      ],
+      "primaryCategory": "Display",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "toybox-sound-effects-202644251-detail",
+      "title": "Toybox Sound Effects",
+      "type": "official",
+      "description": "You can now turn off themed sound effects, such as turn signal and lock sounds, while Halloween Mode, Santa Mode, or Tron Mode is on.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/toybox-sound-effects.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/toybox-sound-effects.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Security"
+      ],
+      "primaryCategory": "Security",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "security-improvements-202644251-detail",
+      "title": "Security Improvements",
+      "type": "official",
+      "description": "This update includes important security fixes and improvements.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/security-improvements-2.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/security-improvements-2.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Security"
+      ],
+      "primaryCategory": "Security",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "minor-updates-202644251-detail",
+      "title": "Minor Updates",
+      "type": "official",
+      "description": "- Navigation Improvements. Swipe right on a recent place or trip stop to add it to your favorites. Swipe left on a place to delete it from your list, or on a stop to remove it when your trip has more than one. If your route crosses a time zone, your arrival time now shows the local time at your destination. - Controls Search. Search in Controls now shows apps in the top results. - Save Games to Profile. Chess, Backgammon, and 2048 now save your progress to your profile, so you can sign in to continue your game in any Tesla. - Dictation Language. Choose from more languages for keyboard dictation with the Dictation Language setting in Controls > Display.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/minor-updates.png",
+      "imageDark": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/dark/minor-updates.png",
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Map / Navigation / Trip / Route"
+      ],
+      "primaryCategory": "Map / Navigation / Trip / Route",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "play-music-through-tesla-app-202644251-detail",
+      "title": "Play Music Through Tesla App",
+      "type": "undocumented",
+      "description": "You can now use the Tesla app to play music in your vehicle. With the Holiday Update and Tesla app 4.63.5 or higher, you can search for music across various sources, switch the music playing in your vehicle, or queue up an additional song. You can now also sign in to new services directly through the Tesla app.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-music-search-and-playback-holiday-update.png/079559a18ad33d0f50caec6874bda0cb/tesla-app-music-search-and-playback-holiday-update.jpg",
+      "imageDark": null,
+      "links": [
+        {
+          "title": "Video",
+          "url": "https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Audio"
+      ],
+      "primaryCategory": "Audio",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "grok-on-intel-vehicles-202644251-detail",
+      "title": "Grok on Intel Vehicles",
+      "type": "undocumented",
+      "description": "Grok is now available on Intel Model 3 and Model Y vehicles for the first time.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/grok-update.png/3332dd78f60001ea6b06609151f11f99/grok-update.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": null,
+      "models": [
+        "3",
+        "Y"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "rear-screen-icon-button-202644251-detail",
+      "title": "Rear Screen Icon / Button",
+      "type": "undocumented",
+      "description": "If you’re playing a video on the vehicle’s rear screen, the mini player on the main display will now show a rear screen icon to identify the output area. However, you can also tap this icon to open up the Rear Screen app to control the back screen if needed.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-rear-screen-as-source-in-mini-player.webp/16334f4276bcdd3ad1067ae36a901324/tesla-rear-screen-as-source-in-mini-player.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "grok-icon-in-navigate-to-202644251-detail",
+      "title": "Grok Icon in Navigate To",
+      "type": "undocumented",
+      "description": "Tesla has added a Grok button when you tap the Navigate To box.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "improved-camera-visibility-alerts-202644251-detail",
+      "title": "Improved Camera Visibility Alerts",
+      "type": "undocumented",
+      "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Camera"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "service-menu-redesign-202644251-detail",
+      "title": "Service Menu Redesign",
+      "type": "undocumented",
+      "description": "The Controls > Service menu has received a fresh layout. The new layout brings the Request Service and Tow Mode buttons to the forefront, while organizing content into two sections, Health & Maintenance and Actions. Actions holds features such as Car Wash Mode, Wiper Service, Adjust Headlights, and other functions, while Health & Maintenance houses tire PSI, alerts, and recommended service.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-menu.webp/cd6d75101544661b984a769477cb39a9/service-menu.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Trailering"
+      ],
+      "primaryCategory": "Trailering",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "si-computer-202644251-detail",
+      "title": "SI Computer",
+      "type": "undocumented",
+      "description": "Tesla has renamed the vehicle’s FSD computer from AI Computer to SI Computer. This shows up in the Controls > Software menu.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/si-computer.webp/2389a24737d33d69a35462874f577cc1/si-computer.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Autopilot / Full Self-Driving"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "service-mode-improvements-202644251-detail",
+      "title": "Service Mode Improvements",
+      "type": "undocumented",
+      "description": "HV Battery Panel Update - Reset PCS Button A Reset Power Conversion System (PCS) button has been added to the HV Battery panel PCS popup. The button allows users to reset the PCS Electronic Control Unit (ECU) directly from Service Mode instead of searching for the task in Toolbox. Models: Model 3, Model Y, Model S (2021+), Model X (2021+), Cybertruck HV Battery and Charging Panel Update - PCS2 Labeling The HV Battery and Charging panels now correctly display the component label as Power Conversion System (PCS) 2 when a PCS2 bidirectional unit is installed. Previously, vehicles with PCS2 hardware were still labeled as PCS. Models: Model 3, Model Y Interior Lighting Panel Update - Frunk LED Health Indicator The Interior Lighting panel now includes a health indicator for the front trunk (or frunk) LED. When the frunk is open, the indicator shows the LED connection status: green for connected, red for disconnected. A disconnected frunk LED is detected via an undercurrent alert, helping technicians identify when the LED connector has not been plugged back in after servicing the front area of the vehicle. Models: Model 3, Model Y, Model S (2021+), Model X (2021+) Portuguese Language (Beta) Service Mode now supports Portuguese as a language option. Users can select Portuguese from the language drop-down list in Vehicle Info. Portuguese is currently in beta and may contain translation inaccuracies. Models: All vehicles Service Mode Update - Feedback Button (Service Mode Plus) The feedback feature has been updated with a new in-app experience, replacing the previous email and QR code. A Feedback button is now available in the navigation sidebar. Tapping it opens a form where users can select a category (Bug, Improvement, or Translation), enter a description, and optionally place an on-screen marker to highlight the area of concern. Models: All vehicles CAN Viewer Button Removed and Renamed to Signal Viewer (Service Mode Plus) The CAN Viewer button has been removed from the Vehicle Overview page and renamed to Signal Viewer. Signal Viewer is now only accessible from the Tools section in the navigation menu.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-mode-2026.44.webp/3a751ec82746983c277b5b37314f1e95/service-mode-2026.44.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Map / Navigation / Trip / Route",
+        "Range / Charging / Energy"
+      ],
+      "primaryCategory": "Map / Navigation / Trip / Route",
+      "version": "2026.44.25.1",
+      "releaseDate": "December 17, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
       "id": "quieter-turn-signals-option-202638300-detail",
       "title": "Quieter Turn Signals Option",
       "type": "undocumented",
@@ -607147,7 +608452,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-12-16T21:27:25.518Z",
+    "enrichedAt": "2026-12-17T22:56:56.431Z",
     "enrichedCount": 81
   },
   "model3Historical": {
@@ -607252,6 +608557,5 @@
   },
   "electrekSxDedupe": {
     "paired": 52
-  },
-  "contentUnchanged": true
+  }
 }

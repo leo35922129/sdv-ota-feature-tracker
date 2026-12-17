@@ -1,75 +1,75 @@
 {
   "schemaVersion": 1,
   "parserVersion": "ota-source-sync-v1",
-  "checkedAt": "2026-12-16T21:27:23.989Z",
-  "lastSuccessfulSync": "2026-12-16T21:27:23.989Z",
+  "checkedAt": "2026-12-17T22:56:55.093Z",
+  "lastSuccessfulSync": "2026-12-17T22:56:55.093Z",
   "results": {
     "tesla": {
       "brand": "tesla",
       "label": "Tesla",
       "sourceUrl": "https://www.notateslaapp.com/software-updates/history/",
-      "retrievedAt": "2026-12-16T21:27:24.110Z",
-      "contentHash": "774c81025c23352223b6213d99aa642483e32b9009aad79f4193742299cd2f57",
+      "retrievedAt": "2026-12-17T22:56:55.241Z",
+      "contentHash": "7f9522e46888d8f1525a80f03a1edde7942c3925a9044018371b280aff6b27df",
       "parserVersion": "ota-source-sync-v1",
-      "remoteCount": 1049,
-      "localCount": 1112,
-      "added": [],
+      "remoteCount": 1050,
+      "localCount": 1113,
+      "added": [
+        "2026.44.25.1"
+      ],
       "secondary": [],
-      "needsScrape": false,
+      "needsScrape": true,
       "scraped": true,
       "error": null,
-      "featureCount": 13425,
-      "scrapedAt": "2026-12-15T05:25:31.906Z",
-      "contentUnchanged": true
+      "featureCount": 13455,
+      "scrapedAt": "2026-12-17T22:56:56.256Z",
+      "contentUnchanged": false
     },
     "rivian": {
       "brand": "rivian",
       "label": "Rivian",
       "sourceUrl": "https://riviantrackr.com/updates/",
-      "retrievedAt": "2026-12-16T21:27:27.664Z",
-      "contentHash": "db0dead4ddbbbe24af42c7ec926fe84e9ce58f4cf1472e7d8ccc99c8e6b38ca8",
+      "retrievedAt": "2026-12-17T22:56:58.643Z",
+      "contentHash": "b10448a0354fdb1b1e0591c8d2ac3dd6541e4999e3ddc3ea5579262c6fee832f",
       "parserVersion": "ota-source-sync-v1",
       "remoteCount": 76,
       "localCount": 159,
-      "added": [
-        "wave:2026.46"
-      ],
+      "added": [],
       "secondary": [
         {
           "sourceUrl": "https://www.rivianwave.com/software-updates/history/",
-          "retrievedAt": "2026-12-16T21:27:27.927Z",
-          "contentHash": "e2554a946ddf03c64735f29761567f98f75a5492c01f92b5a2351f52a860a2f0",
+          "retrievedAt": "2026-12-17T22:56:58.824Z",
+          "contentHash": "a99599d1f3c6df3d1f22065bb39586e820cef23d99f34ca9f46dbc13afaa61e9",
           "remoteCount": 14
         }
       ],
-      "needsScrape": true,
+      "needsScrape": false,
       "scraped": true,
       "error": null,
       "featureCount": 2130,
       "scrapedAt": "2026-12-16T21:27:29.190Z",
-      "contentUnchanged": false
+      "contentUnchanged": true
     }
   },
   "summary": [
     {
       "brand": "tesla",
-      "added": 0,
+      "added": 1,
       "scraped": true,
-      "contentUnchanged": true,
+      "contentUnchanged": false,
       "sourceUrl": "https://www.notateslaapp.com/software-updates/history/",
-      "retrievedAt": "2026-12-16T21:27:24.110Z",
-      "contentHash": "774c81025c23352223b6213d99aa642483e32b9009aad79f4193742299cd2f57",
+      "retrievedAt": "2026-12-17T22:56:55.241Z",
+      "contentHash": "7f9522e46888d8f1525a80f03a1edde7942c3925a9044018371b280aff6b27df",
       "parserVersion": "ota-source-sync-v1",
       "error": null
     },
     {
       "brand": "rivian",
-      "added": 1,
+      "added": 0,
       "scraped": true,
-      "contentUnchanged": false,
+      "contentUnchanged": true,
       "sourceUrl": "https://riviantrackr.com/updates/",
-      "retrievedAt": "2026-12-16T21:27:27.664Z",
-      "contentHash": "db0dead4ddbbbe24af42c7ec926fe84e9ce58f4cf1472e7d8ccc99c8e6b38ca8",
+      "retrievedAt": "2026-12-17T22:56:58.643Z",
+      "contentHash": "b10448a0354fdb1b1e0591c8d2ac3dd6541e4999e3ddc3ea5579262c6fee832f",
       "parserVersion": "ota-source-sync-v1",
       "error": null
     }
