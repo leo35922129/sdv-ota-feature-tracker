@@ -1,6 +1,6 @@
 {
   "source": "https://www.notateslaapp.com/software-updates/history/",
-  "scrapedAt": "2026-12-19T17:45:33.929Z",
+  "scrapedAt": "2026-12-19T20:42:03.776Z",
   "categories": [
     "Vehicle OS",
     "Autopilot / Full Self-Driving",
@@ -3021,7 +3021,7 @@
           "id": "snow-in-santa-mode-202644258-detail",
           "title": "Snow in Santa Mode",
           "type": "undocumented",
-          "description": "With FSD v15.1.13, Tesla has improved Santa Mode by adding snow to Reality View. Snow is displayed on roads and on top of objects, and vehicles will leave tire tracks in the snow.",
+          "description": "With FSD v15.1.3, Tesla has improved Santa Mode by adding snow to Reality View. Snow is displayed on roads and on top of objects, and vehicles will leave tire tracks in the snow.",
           "image": "https://www.notateslaapp.com/img/containers/article_images/2026/santa-mode-reality-view-snow.webp/0740e2e94f37cc072a3e1f7d5eddb3da/santa-mode-reality-view-snow.jpg",
           "imageDark": null,
           "links": [
@@ -3225,6 +3225,241 @@
         },
         {
           "id": "service-mode-improvements-202644258-detail",
+          "title": "Service Mode Improvements",
+          "type": "undocumented",
+          "description": "HV Battery Panel Update - Reset PCS Button A Reset Power Conversion System (PCS) button has been added to the HV Battery panel PCS popup. The button allows users to reset the PCS Electronic Control Unit (ECU) directly from Service Mode instead of searching for the task in Toolbox. Models: Model 3, Model Y, Model S (2021+), Model X (2021+), Cybertruck HV Battery and Charging Panel Update - PCS2 Labeling The HV Battery and Charging panels now correctly display the component label as Power Conversion System (PCS) 2 when a PCS2 bidirectional unit is installed. Previously, vehicles with PCS2 hardware were still labeled as PCS. Models: Model 3, Model Y Interior Lighting Panel Update - Frunk LED Health Indicator The Interior Lighting panel now includes a health indicator for the front trunk (or frunk) LED. When the frunk is open, the indicator shows the LED connection status: green for connected, red for disconnected. A disconnected frunk LED is detected via an undercurrent alert, helping technicians identify when the LED connector has not been plugged back in after servicing the front area of the vehicle. Models: Model 3, Model Y, Model S (2021+), Model X (2021+) Portuguese Language (Beta) Service Mode now supports Portuguese as a language option. Users can select Portuguese from the language drop-down list in Vehicle Info. Portuguese is currently in beta and may contain translation inaccuracies. Models: All vehicles Service Mode Update - Feedback Button (Service Mode Plus) The feedback feature has been updated with a new in-app experience, replacing the previous email and QR code. A Feedback button is now available in the navigation sidebar. Tapping it opens a form where users can select a category (Bug, Improvement, or Translation), enter a description, and optionally place an on-screen marker to highlight the area of concern. Models: All vehicles CAN Viewer Button Removed and Renamed to Signal Viewer (Service Mode Plus) The CAN Viewer button has been removed from the Vehicle Overview page and renamed to Signal Viewer. Signal Viewer is now only accessible from the Tools section in the navigation menu.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-mode-2026.44.webp/3a751ec82746983c277b5b37314f1e95/service-mode-2026.44.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Map / Navigation / Trip / Route",
+            "Range / Charging / Energy"
+          ],
+          "primaryCategory": "Map / Navigation / Trip / Route"
+        }
+      ]
+    },
+    {
+      "version": "2026.44.26",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes",
+      "releaseDate": "December 19, 2026",
+      "features": [
+        {
+          "id": "snow-in-santa-mode-20264426-detail",
+          "title": "Snow in Santa Mode",
+          "type": "undocumented",
+          "description": "With FSD v15.1.13, Tesla has improved Santa Mode by adding snow to Reality View. Snow is displayed on roads and on top of objects, and vehicles will leave tire tracks in the snow.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/santa-mode-reality-view-snow.webp/0740e2e94f37cc072a3e1f7d5eddb3da/santa-mode-reality-view-snow.jpg",
+          "imageDark": null,
+          "links": [
+            {
+              "title": "Video",
+              "url": "https://www.notateslaapp.com/news/5217/tesla-improves-santa-mode-with-snow-in-reality-view-video"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [
+            "3",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Autopilot / Full Self-Driving"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "santa-mode-in-reality-view-20264426-detail",
+          "title": "Santa Mode in Reality View",
+          "type": "undocumented",
+          "description": "With this update, Tesla adds Santa’s sleigh to Reality View when Santa Mode is enabled. However, other Santa Mode visualizations traditionally shown with Santa Mode, such as candy cane poles and reindeer, do not appear in Reality View.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/reality-view-santa-mode.webp/0cc986ef7fff3c417426b3147465f6b6/reality-view-santa-mode.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "mini-map-on-reality-view-20264426-detail",
+          "title": "Mini Map on Reality View",
+          "type": "undocumented",
+          "description": "As you approach a turn or your destination, a map view window will appear in the top-right corner to help guide you. Tapping the window will enlarge the map.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/reality-view-mini-map.webp/5ba576a3b738b085479c6ca25e97d2d1/reality-view-mini-map.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Map / Navigation / Trip / Route"
+          ],
+          "primaryCategory": "Map / Navigation / Trip / Route"
+        },
+        {
+          "id": "play-music-through-tesla-app-20264426-detail",
+          "title": "Play Music Through Tesla App",
+          "type": "undocumented",
+          "description": "You can now use the Tesla app to play music in your vehicle. With the Holiday Update and Tesla app 4.63.5 or higher, you can search for music across various sources, switch the music playing in your vehicle, or queue up an additional song. You can now also sign in to new services directly through the Tesla app.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-music-search-and-playback-holiday-update.png/079559a18ad33d0f50caec6874bda0cb/tesla-app-music-search-and-playback-holiday-update.jpg",
+          "imageDark": null,
+          "links": [
+            {
+              "title": "Video",
+              "url": "https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Audio"
+          ],
+          "primaryCategory": "Audio"
+        },
+        {
+          "id": "grok-on-intel-vehicles-20264426-detail",
+          "title": "Grok on Intel Vehicles",
+          "type": "undocumented",
+          "description": "Grok is now available on Intel Model 3 and Model Y vehicles for the first time.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/grok-update.png/3332dd78f60001ea6b06609151f11f99/grok-update.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": null,
+          "models": [
+            "3",
+            "Y"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "rear-screen-icon-button-20264426-detail",
+          "title": "Rear Screen Icon / Button",
+          "type": "undocumented",
+          "description": "If you’re playing a video on the vehicle’s rear screen, the mini player on the main display will now show a rear screen icon to identify the output area. However, you can also tap this icon to open up the Rear Screen app to control the back screen if needed.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-rear-screen-as-source-in-mini-player.webp/16334f4276bcdd3ad1067ae36a901324/tesla-rear-screen-as-source-in-mini-player.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "CT"
+          ],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
+        },
+        {
+          "id": "grok-icon-in-navigate-to-20264426-detail",
+          "title": "Grok Icon in Navigate To",
+          "type": "undocumented",
+          "description": "Tesla has added a Grok button when you tap the Navigate To box.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Voice & AI"
+          ],
+          "primaryCategory": "Voice & AI"
+        },
+        {
+          "id": "improved-camera-visibility-alerts-20264426-detail",
+          "title": "Improved Camera Visibility Alerts",
+          "type": "undocumented",
+          "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving",
+            "Camera"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "service-menu-redesign-20264426-detail",
+          "title": "Service Menu Redesign",
+          "type": "undocumented",
+          "description": "The Controls > Service menu has received a fresh layout. The new layout brings the Request Service and Tow Mode buttons to the forefront, while organizing content into two sections, Health & Maintenance and Actions. Actions holds features such as Car Wash Mode, Wiper Service, Adjust Headlights, and other functions, while Health & Maintenance houses tire PSI, alerts, and recommended service.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-menu.webp/cd6d75101544661b984a769477cb39a9/service-menu.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Trailering"
+          ],
+          "primaryCategory": "Trailering"
+        },
+        {
+          "id": "si-computer-20264426-detail",
+          "title": "SI Computer",
+          "type": "undocumented",
+          "description": "Tesla has renamed the vehicle’s FSD computer from AI Computer to SI Computer. This shows up in the Controls > Software menu.",
+          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/si-computer.webp/2389a24737d33d69a35462874f577cc1/si-computer.jpg",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [
+            "S",
+            "3",
+            "X",
+            "Y",
+            "CT"
+          ],
+          "categories": [
+            "Autopilot / Full Self-Driving"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "service-mode-improvements-20264426-detail",
           "title": "Service Mode Improvements",
           "type": "undocumented",
           "description": "HV Battery Panel Update - Reset PCS Button A Reset Power Conversion System (PCS) button has been added to the HV Battery panel PCS popup. The button allows users to reset the PCS Electronic Control Unit (ECU) directly from Service Mode instead of searching for the task in Toolbox. Models: Model 3, Model Y, Model S (2021+), Model X (2021+), Cybertruck HV Battery and Charging Panel Update - PCS2 Labeling The HV Battery and Charging panels now correctly display the component label as Power Conversion System (PCS) 2 when a PCS2 bidirectional unit is installed. Previously, vehicles with PCS2 hardware were still labeled as PCS. Models: Model 3, Model Y Interior Lighting Panel Update - Frunk LED Health Indicator The Interior Lighting panel now includes a health indicator for the front trunk (or frunk) LED. When the frunk is open, the indicator shows the LED connection status: green for connected, red for disconnected. A disconnected frunk LED is detected via an undercurrent alert, helping technicians identify when the LED connector has not been plugged back in after servicing the front area of the vehicle. Models: Model 3, Model Y, Model S (2021+), Model X (2021+) Portuguese Language (Beta) Service Mode now supports Portuguese as a language option. Users can select Portuguese from the language drop-down list in Vehicle Info. Portuguese is currently in beta and may contain translation inaccuracies. Models: All vehicles Service Mode Update - Feedback Button (Service Mode Plus) The feedback feature has been updated with a new in-app experience, replacing the previous email and QR code. A Feedback button is now available in the navigation sidebar. Tapping it opens a form where users can select a category (Bug, Improvement, or Translation), enter a description, and optionally place an on-screen marker to highlight the area of concern. Models: All vehicles CAN Viewer Button Removed and Renamed to Signal Viewer (Service Mode Plus) The CAN Viewer button has been removed from the Vehicle Overview page and renamed to Signal Viewer. Signal Viewer is now only accessible from the Tools section in the navigation menu.",
@@ -87142,241 +87377,6 @@
             "Vehicle OS"
           ],
           "primaryCategory": "Vehicle OS"
-        }
-      ]
-    },
-    {
-      "version": "2026.44.26",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes",
-      "releaseDate": "December 19, 2026",
-      "features": [
-        {
-          "id": "snow-in-santa-mode-20264426-detail",
-          "title": "Snow in Santa Mode",
-          "type": "undocumented",
-          "description": "With FSD v15.1.13, Tesla has improved Santa Mode by adding snow to Reality View. Snow is displayed on roads and on top of objects, and vehicles will leave tire tracks in the snow.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/santa-mode-reality-view-snow.webp/0740e2e94f37cc072a3e1f7d5eddb3da/santa-mode-reality-view-snow.jpg",
-          "imageDark": null,
-          "links": [
-            {
-              "title": "Video",
-              "url": "https://www.notateslaapp.com/news/5217/tesla-improves-santa-mode-with-snow-in-reality-view-video"
-            }
-          ],
-          "availability": "Available Worldwide",
-          "models": [
-            "3",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Autopilot / Full Self-Driving"
-          ],
-          "primaryCategory": "Autopilot / Full Self-Driving"
-        },
-        {
-          "id": "santa-mode-in-reality-view-20264426-detail",
-          "title": "Santa Mode in Reality View",
-          "type": "undocumented",
-          "description": "With this update, Tesla adds Santa’s sleigh to Reality View when Santa Mode is enabled. However, other Santa Mode visualizations traditionally shown with Santa Mode, such as candy cane poles and reindeer, do not appear in Reality View.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/reality-view-santa-mode.webp/0cc986ef7fff3c417426b3147465f6b6/reality-view-santa-mode.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Vehicle OS"
-          ],
-          "primaryCategory": "Vehicle OS"
-        },
-        {
-          "id": "mini-map-on-reality-view-20264426-detail",
-          "title": "Mini Map on Reality View",
-          "type": "undocumented",
-          "description": "As you approach a turn or your destination, a map view window will appear in the top-right corner to help guide you. Tapping the window will enlarge the map.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/reality-view-mini-map.webp/5ba576a3b738b085479c6ca25e97d2d1/reality-view-mini-map.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Map / Navigation / Trip / Route"
-          ],
-          "primaryCategory": "Map / Navigation / Trip / Route"
-        },
-        {
-          "id": "play-music-through-tesla-app-20264426-detail",
-          "title": "Play Music Through Tesla App",
-          "type": "undocumented",
-          "description": "You can now use the Tesla app to play music in your vehicle. With the Holiday Update and Tesla app 4.63.5 or higher, you can search for music across various sources, switch the music playing in your vehicle, or queue up an additional song. You can now also sign in to new services directly through the Tesla app.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-music-search-and-playback-holiday-update.png/079559a18ad33d0f50caec6874bda0cb/tesla-app-music-search-and-playback-holiday-update.jpg",
-          "imageDark": null,
-          "links": [
-            {
-              "title": "Video",
-              "url": "https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app"
-            }
-          ],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Audio"
-          ],
-          "primaryCategory": "Audio"
-        },
-        {
-          "id": "grok-on-intel-vehicles-20264426-detail",
-          "title": "Grok on Intel Vehicles",
-          "type": "undocumented",
-          "description": "Grok is now available on Intel Model 3 and Model Y vehicles for the first time.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/grok-update.png/3332dd78f60001ea6b06609151f11f99/grok-update.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": null,
-          "models": [
-            "3",
-            "Y"
-          ],
-          "categories": [
-            "Voice & AI"
-          ],
-          "primaryCategory": "Voice & AI"
-        },
-        {
-          "id": "rear-screen-icon-button-20264426-detail",
-          "title": "Rear Screen Icon / Button",
-          "type": "undocumented",
-          "description": "If you’re playing a video on the vehicle’s rear screen, the mini player on the main display will now show a rear screen icon to identify the output area. However, you can also tap this icon to open up the Rear Screen app to control the back screen if needed.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-rear-screen-as-source-in-mini-player.webp/16334f4276bcdd3ad1067ae36a901324/tesla-rear-screen-as-source-in-mini-player.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "CT"
-          ],
-          "categories": [
-            "Vehicle OS"
-          ],
-          "primaryCategory": "Vehicle OS"
-        },
-        {
-          "id": "grok-icon-in-navigate-to-20264426-detail",
-          "title": "Grok Icon in Navigate To",
-          "type": "undocumented",
-          "description": "Tesla has added a Grok button when you tap the Navigate To box.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Voice & AI"
-          ],
-          "primaryCategory": "Voice & AI"
-        },
-        {
-          "id": "improved-camera-visibility-alerts-20264426-detail",
-          "title": "Improved Camera Visibility Alerts",
-          "type": "undocumented",
-          "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [],
-          "categories": [
-            "Autopilot / Full Self-Driving",
-            "Camera"
-          ],
-          "primaryCategory": "Autopilot / Full Self-Driving"
-        },
-        {
-          "id": "service-menu-redesign-20264426-detail",
-          "title": "Service Menu Redesign",
-          "type": "undocumented",
-          "description": "The Controls > Service menu has received a fresh layout. The new layout brings the Request Service and Tow Mode buttons to the forefront, while organizing content into two sections, Health & Maintenance and Actions. Actions holds features such as Car Wash Mode, Wiper Service, Adjust Headlights, and other functions, while Health & Maintenance houses tire PSI, alerts, and recommended service.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-menu.webp/cd6d75101544661b984a769477cb39a9/service-menu.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Trailering"
-          ],
-          "primaryCategory": "Trailering"
-        },
-        {
-          "id": "si-computer-20264426-detail",
-          "title": "SI Computer",
-          "type": "undocumented",
-          "description": "Tesla has renamed the vehicle’s FSD computer from AI Computer to SI Computer. This shows up in the Controls > Software menu.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/si-computer.webp/2389a24737d33d69a35462874f577cc1/si-computer.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Autopilot / Full Self-Driving"
-          ],
-          "primaryCategory": "Autopilot / Full Self-Driving"
-        },
-        {
-          "id": "service-mode-improvements-20264426-detail",
-          "title": "Service Mode Improvements",
-          "type": "undocumented",
-          "description": "HV Battery Panel Update - Reset PCS Button A Reset Power Conversion System (PCS) button has been added to the HV Battery panel PCS popup. The button allows users to reset the PCS Electronic Control Unit (ECU) directly from Service Mode instead of searching for the task in Toolbox. Models: Model 3, Model Y, Model S (2021+), Model X (2021+), Cybertruck HV Battery and Charging Panel Update - PCS2 Labeling The HV Battery and Charging panels now correctly display the component label as Power Conversion System (PCS) 2 when a PCS2 bidirectional unit is installed. Previously, vehicles with PCS2 hardware were still labeled as PCS. Models: Model 3, Model Y Interior Lighting Panel Update - Frunk LED Health Indicator The Interior Lighting panel now includes a health indicator for the front trunk (or frunk) LED. When the frunk is open, the indicator shows the LED connection status: green for connected, red for disconnected. A disconnected frunk LED is detected via an undercurrent alert, helping technicians identify when the LED connector has not been plugged back in after servicing the front area of the vehicle. Models: Model 3, Model Y, Model S (2021+), Model X (2021+) Portuguese Language (Beta) Service Mode now supports Portuguese as a language option. Users can select Portuguese from the language drop-down list in Vehicle Info. Portuguese is currently in beta and may contain translation inaccuracies. Models: All vehicles Service Mode Update - Feedback Button (Service Mode Plus) The feedback feature has been updated with a new in-app experience, replacing the previous email and QR code. A Feedback button is now available in the navigation sidebar. Tapping it opens a form where users can select a category (Bug, Improvement, or Translation), enter a description, and optionally place an on-screen marker to highlight the area of concern. Models: All vehicles CAN Viewer Button Removed and Renamed to Signal Viewer (Service Mode Plus) The CAN Viewer button has been removed from the Vehicle Overview page and renamed to Signal Viewer. Signal Viewer is now only accessible from the Tools section in the navigation menu.",
-          "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-mode-2026.44.webp/3a751ec82746983c277b5b37314f1e95/service-mode-2026.44.jpg",
-          "imageDark": null,
-          "links": [],
-          "availability": "Available Worldwide",
-          "models": [
-            "S",
-            "3",
-            "X",
-            "Y",
-            "CT"
-          ],
-          "categories": [
-            "Map / Navigation / Trip / Route",
-            "Range / Charging / Energy"
-          ],
-          "primaryCategory": "Map / Navigation / Trip / Route"
         }
       ]
     },
@@ -292167,7 +292167,7 @@
       "id": "snow-in-santa-mode-202644258-detail",
       "title": "Snow in Santa Mode",
       "type": "undocumented",
-      "description": "With FSD v15.1.13, Tesla has improved Santa Mode by adding snow to Reality View. Snow is displayed on roads and on top of objects, and vehicles will leave tire tracks in the snow.",
+      "description": "With FSD v15.1.3, Tesla has improved Santa Mode by adding snow to Reality View. Snow is displayed on roads and on top of objects, and vehicles will leave tire tracks in the snow.",
       "image": "https://www.notateslaapp.com/img/containers/article_images/2026/santa-mode-reality-view-snow.webp/0740e2e94f37cc072a3e1f7d5eddb3da/santa-mode-reality-view-snow.jpg",
       "imageDark": null,
       "links": [
@@ -292423,6 +292423,267 @@
       "version": "2026.44.25.8",
       "releaseDate": "December 17, 2026",
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.8/release-notes"
+    },
+    {
+      "id": "snow-in-santa-mode-20264426-detail",
+      "title": "Snow in Santa Mode",
+      "type": "undocumented",
+      "description": "With FSD v15.1.13, Tesla has improved Santa Mode by adding snow to Reality View. Snow is displayed on roads and on top of objects, and vehicles will leave tire tracks in the snow.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/santa-mode-reality-view-snow.webp/0740e2e94f37cc072a3e1f7d5eddb3da/santa-mode-reality-view-snow.jpg",
+      "imageDark": null,
+      "links": [
+        {
+          "title": "Video",
+          "url": "https://www.notateslaapp.com/news/5217/tesla-improves-santa-mode-with-snow-in-reality-view-video"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [
+        "3",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Autopilot / Full Self-Driving"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "santa-mode-in-reality-view-20264426-detail",
+      "title": "Santa Mode in Reality View",
+      "type": "undocumented",
+      "description": "With this update, Tesla adds Santa’s sleigh to Reality View when Santa Mode is enabled. However, other Santa Mode visualizations traditionally shown with Santa Mode, such as candy cane poles and reindeer, do not appear in Reality View.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/reality-view-santa-mode.webp/0cc986ef7fff3c417426b3147465f6b6/reality-view-santa-mode.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "mini-map-on-reality-view-20264426-detail",
+      "title": "Mini Map on Reality View",
+      "type": "undocumented",
+      "description": "As you approach a turn or your destination, a map view window will appear in the top-right corner to help guide you. Tapping the window will enlarge the map.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/reality-view-mini-map.webp/5ba576a3b738b085479c6ca25e97d2d1/reality-view-mini-map.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Map / Navigation / Trip / Route"
+      ],
+      "primaryCategory": "Map / Navigation / Trip / Route",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "play-music-through-tesla-app-20264426-detail",
+      "title": "Play Music Through Tesla App",
+      "type": "undocumented",
+      "description": "You can now use the Tesla app to play music in your vehicle. With the Holiday Update and Tesla app 4.63.5 or higher, you can search for music across various sources, switch the music playing in your vehicle, or queue up an additional song. You can now also sign in to new services directly through the Tesla app.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-music-search-and-playback-holiday-update.png/079559a18ad33d0f50caec6874bda0cb/tesla-app-music-search-and-playback-holiday-update.jpg",
+      "imageDark": null,
+      "links": [
+        {
+          "title": "Video",
+          "url": "https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Audio"
+      ],
+      "primaryCategory": "Audio",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "grok-on-intel-vehicles-20264426-detail",
+      "title": "Grok on Intel Vehicles",
+      "type": "undocumented",
+      "description": "Grok is now available on Intel Model 3 and Model Y vehicles for the first time.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/grok-update.png/3332dd78f60001ea6b06609151f11f99/grok-update.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": null,
+      "models": [
+        "3",
+        "Y"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "rear-screen-icon-button-20264426-detail",
+      "title": "Rear Screen Icon / Button",
+      "type": "undocumented",
+      "description": "If you’re playing a video on the vehicle’s rear screen, the mini player on the main display will now show a rear screen icon to identify the output area. However, you can also tap this icon to open up the Rear Screen app to control the back screen if needed.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-rear-screen-as-source-in-mini-player.webp/16334f4276bcdd3ad1067ae36a901324/tesla-rear-screen-as-source-in-mini-player.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "CT"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "grok-icon-in-navigate-to-20264426-detail",
+      "title": "Grok Icon in Navigate To",
+      "type": "undocumented",
+      "description": "Tesla has added a Grok button when you tap the Navigate To box.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Voice & AI"
+      ],
+      "primaryCategory": "Voice & AI",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "improved-camera-visibility-alerts-20264426-detail",
+      "title": "Improved Camera Visibility Alerts",
+      "type": "undocumented",
+      "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving",
+        "Camera"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "service-menu-redesign-20264426-detail",
+      "title": "Service Menu Redesign",
+      "type": "undocumented",
+      "description": "The Controls > Service menu has received a fresh layout. The new layout brings the Request Service and Tow Mode buttons to the forefront, while organizing content into two sections, Health & Maintenance and Actions. Actions holds features such as Car Wash Mode, Wiper Service, Adjust Headlights, and other functions, while Health & Maintenance houses tire PSI, alerts, and recommended service.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-menu.webp/cd6d75101544661b984a769477cb39a9/service-menu.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Trailering"
+      ],
+      "primaryCategory": "Trailering",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "si-computer-20264426-detail",
+      "title": "SI Computer",
+      "type": "undocumented",
+      "description": "Tesla has renamed the vehicle’s FSD computer from AI Computer to SI Computer. This shows up in the Controls > Software menu.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/si-computer.webp/2389a24737d33d69a35462874f577cc1/si-computer.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Autopilot / Full Self-Driving"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
+    },
+    {
+      "id": "service-mode-improvements-20264426-detail",
+      "title": "Service Mode Improvements",
+      "type": "undocumented",
+      "description": "HV Battery Panel Update - Reset PCS Button A Reset Power Conversion System (PCS) button has been added to the HV Battery panel PCS popup. The button allows users to reset the PCS Electronic Control Unit (ECU) directly from Service Mode instead of searching for the task in Toolbox. Models: Model 3, Model Y, Model S (2021+), Model X (2021+), Cybertruck HV Battery and Charging Panel Update - PCS2 Labeling The HV Battery and Charging panels now correctly display the component label as Power Conversion System (PCS) 2 when a PCS2 bidirectional unit is installed. Previously, vehicles with PCS2 hardware were still labeled as PCS. Models: Model 3, Model Y Interior Lighting Panel Update - Frunk LED Health Indicator The Interior Lighting panel now includes a health indicator for the front trunk (or frunk) LED. When the frunk is open, the indicator shows the LED connection status: green for connected, red for disconnected. A disconnected frunk LED is detected via an undercurrent alert, helping technicians identify when the LED connector has not been plugged back in after servicing the front area of the vehicle. Models: Model 3, Model Y, Model S (2021+), Model X (2021+) Portuguese Language (Beta) Service Mode now supports Portuguese as a language option. Users can select Portuguese from the language drop-down list in Vehicle Info. Portuguese is currently in beta and may contain translation inaccuracies. Models: All vehicles Service Mode Update - Feedback Button (Service Mode Plus) The feedback feature has been updated with a new in-app experience, replacing the previous email and QR code. A Feedback button is now available in the navigation sidebar. Tapping it opens a form where users can select a category (Bug, Improvement, or Translation), enter a description, and optionally place an on-screen marker to highlight the area of concern. Models: All vehicles CAN Viewer Button Removed and Renamed to Signal Viewer (Service Mode Plus) The CAN Viewer button has been removed from the Vehicle Overview page and renamed to Signal Viewer. Signal Viewer is now only accessible from the Tools section in the navigation menu.",
+      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-mode-2026.44.webp/3a751ec82746983c277b5b37314f1e95/service-mode-2026.44.jpg",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [
+        "S",
+        "3",
+        "X",
+        "Y",
+        "CT"
+      ],
+      "categories": [
+        "Map / Navigation / Trip / Route",
+        "Range / Charging / Energy"
+      ],
+      "primaryCategory": "Map / Navigation / Trip / Route",
+      "version": "2026.44.26",
+      "releaseDate": "December 19, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
     },
     {
       "id": "improved-turning-radius-20264431-detail",
@@ -385896,267 +386157,6 @@
       "version": "2026.46.3.2",
       "releaseDate": "December 13, 2026",
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.46.3.2/release-notes"
-    },
-    {
-      "id": "snow-in-santa-mode-20264426-detail",
-      "title": "Snow in Santa Mode",
-      "type": "undocumented",
-      "description": "With FSD v15.1.13, Tesla has improved Santa Mode by adding snow to Reality View. Snow is displayed on roads and on top of objects, and vehicles will leave tire tracks in the snow.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/santa-mode-reality-view-snow.webp/0740e2e94f37cc072a3e1f7d5eddb3da/santa-mode-reality-view-snow.jpg",
-      "imageDark": null,
-      "links": [
-        {
-          "title": "Video",
-          "url": "https://www.notateslaapp.com/news/5217/tesla-improves-santa-mode-with-snow-in-reality-view-video"
-        }
-      ],
-      "availability": "Available Worldwide",
-      "models": [
-        "3",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Autopilot / Full Self-Driving"
-      ],
-      "primaryCategory": "Autopilot / Full Self-Driving",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "santa-mode-in-reality-view-20264426-detail",
-      "title": "Santa Mode in Reality View",
-      "type": "undocumented",
-      "description": "With this update, Tesla adds Santa’s sleigh to Reality View when Santa Mode is enabled. However, other Santa Mode visualizations traditionally shown with Santa Mode, such as candy cane poles and reindeer, do not appear in Reality View.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/reality-view-santa-mode.webp/0cc986ef7fff3c417426b3147465f6b6/reality-view-santa-mode.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "mini-map-on-reality-view-20264426-detail",
-      "title": "Mini Map on Reality View",
-      "type": "undocumented",
-      "description": "As you approach a turn or your destination, a map view window will appear in the top-right corner to help guide you. Tapping the window will enlarge the map.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/reality-view-mini-map.webp/5ba576a3b738b085479c6ca25e97d2d1/reality-view-mini-map.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Map / Navigation / Trip / Route"
-      ],
-      "primaryCategory": "Map / Navigation / Trip / Route",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "play-music-through-tesla-app-20264426-detail",
-      "title": "Play Music Through Tesla App",
-      "type": "undocumented",
-      "description": "You can now use the Tesla app to play music in your vehicle. With the Holiday Update and Tesla app 4.63.5 or higher, you can search for music across various sources, switch the music playing in your vehicle, or queue up an additional song. You can now also sign in to new services directly through the Tesla app.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-app/tesla-app-music-search-and-playback-holiday-update.png/079559a18ad33d0f50caec6874bda0cb/tesla-app-music-search-and-playback-holiday-update.jpg",
-      "imageDark": null,
-      "links": [
-        {
-          "title": "Video",
-          "url": "https://www.notateslaapp.com/news/5183/first-look-holiday-update-lets-you-search-and-play-music-from-the-tesla-app"
-        }
-      ],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Audio"
-      ],
-      "primaryCategory": "Audio",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "grok-on-intel-vehicles-20264426-detail",
-      "title": "Grok on Intel Vehicles",
-      "type": "undocumented",
-      "description": "Grok is now available on Intel Model 3 and Model Y vehicles for the first time.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/tesla-update/grok-update.png/3332dd78f60001ea6b06609151f11f99/grok-update.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": null,
-      "models": [
-        "3",
-        "Y"
-      ],
-      "categories": [
-        "Voice & AI"
-      ],
-      "primaryCategory": "Voice & AI",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "rear-screen-icon-button-20264426-detail",
-      "title": "Rear Screen Icon / Button",
-      "type": "undocumented",
-      "description": "If you’re playing a video on the vehicle’s rear screen, the mini player on the main display will now show a rear screen icon to identify the output area. However, you can also tap this icon to open up the Rear Screen app to control the back screen if needed.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-rear-screen-as-source-in-mini-player.webp/16334f4276bcdd3ad1067ae36a901324/tesla-rear-screen-as-source-in-mini-player.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "CT"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "grok-icon-in-navigate-to-20264426-detail",
-      "title": "Grok Icon in Navigate To",
-      "type": "undocumented",
-      "description": "Tesla has added a Grok button when you tap the Navigate To box.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/tesla-grok-search-button-in-navigation-1795204852.webp/23c8d7ec95001954132d4af528d86e5c/tesla-grok-search-button-in-navigation-1795204852.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Voice & AI"
-      ],
-      "primaryCategory": "Voice & AI",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "improved-camera-visibility-alerts-20264426-detail",
-      "title": "Improved Camera Visibility Alerts",
-      "type": "undocumented",
-      "description": "Tesla is adding the newer style of camera visibility alerts to vehicles without FSD with this update. This features a much larger view of the camera, along with a message advising the user to clean the camera.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/camera-visibility.webp/4e79bf4ca51c410e33ceb594857dff6e/camera-visibility.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [],
-      "categories": [
-        "Autopilot / Full Self-Driving",
-        "Camera"
-      ],
-      "primaryCategory": "Autopilot / Full Self-Driving",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "service-menu-redesign-20264426-detail",
-      "title": "Service Menu Redesign",
-      "type": "undocumented",
-      "description": "The Controls > Service menu has received a fresh layout. The new layout brings the Request Service and Tow Mode buttons to the forefront, while organizing content into two sections, Health & Maintenance and Actions. Actions holds features such as Car Wash Mode, Wiper Service, Adjust Headlights, and other functions, while Health & Maintenance houses tire PSI, alerts, and recommended service.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-menu.webp/cd6d75101544661b984a769477cb39a9/service-menu.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Trailering"
-      ],
-      "primaryCategory": "Trailering",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "si-computer-20264426-detail",
-      "title": "SI Computer",
-      "type": "undocumented",
-      "description": "Tesla has renamed the vehicle’s FSD computer from AI Computer to SI Computer. This shows up in the Controls > Software menu.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/si-computer.webp/2389a24737d33d69a35462874f577cc1/si-computer.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Autopilot / Full Self-Driving"
-      ],
-      "primaryCategory": "Autopilot / Full Self-Driving",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
-    },
-    {
-      "id": "service-mode-improvements-20264426-detail",
-      "title": "Service Mode Improvements",
-      "type": "undocumented",
-      "description": "HV Battery Panel Update - Reset PCS Button A Reset Power Conversion System (PCS) button has been added to the HV Battery panel PCS popup. The button allows users to reset the PCS Electronic Control Unit (ECU) directly from Service Mode instead of searching for the task in Toolbox. Models: Model 3, Model Y, Model S (2021+), Model X (2021+), Cybertruck HV Battery and Charging Panel Update - PCS2 Labeling The HV Battery and Charging panels now correctly display the component label as Power Conversion System (PCS) 2 when a PCS2 bidirectional unit is installed. Previously, vehicles with PCS2 hardware were still labeled as PCS. Models: Model 3, Model Y Interior Lighting Panel Update - Frunk LED Health Indicator The Interior Lighting panel now includes a health indicator for the front trunk (or frunk) LED. When the frunk is open, the indicator shows the LED connection status: green for connected, red for disconnected. A disconnected frunk LED is detected via an undercurrent alert, helping technicians identify when the LED connector has not been plugged back in after servicing the front area of the vehicle. Models: Model 3, Model Y, Model S (2021+), Model X (2021+) Portuguese Language (Beta) Service Mode now supports Portuguese as a language option. Users can select Portuguese from the language drop-down list in Vehicle Info. Portuguese is currently in beta and may contain translation inaccuracies. Models: All vehicles Service Mode Update - Feedback Button (Service Mode Plus) The feedback feature has been updated with a new in-app experience, replacing the previous email and QR code. A Feedback button is now available in the navigation sidebar. Tapping it opens a form where users can select a category (Bug, Improvement, or Translation), enter a description, and optionally place an on-screen marker to highlight the area of concern. Models: All vehicles CAN Viewer Button Removed and Renamed to Signal Viewer (Service Mode Plus) The CAN Viewer button has been removed from the Vehicle Overview page and renamed to Signal Viewer. Signal Viewer is now only accessible from the Tools section in the navigation menu.",
-      "image": "https://www.notateslaapp.com/img/containers/article_images/2026/service-mode-2026.44.webp/3a751ec82746983c277b5b37314f1e95/service-mode-2026.44.jpg",
-      "imageDark": null,
-      "links": [],
-      "availability": "Available Worldwide",
-      "models": [
-        "S",
-        "3",
-        "X",
-        "Y",
-        "CT"
-      ],
-      "categories": [
-        "Map / Navigation / Trip / Route",
-        "Range / Charging / Energy"
-      ],
-      "primaryCategory": "Map / Navigation / Trip / Route",
-      "version": "2026.44.26",
-      "releaseDate": "December 19, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.26/release-notes"
     },
     {
       "id": "rear-screen-icon-button-20264422-detail",
@@ -611310,7 +611310,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-12-19T17:45:34.134Z",
+    "enrichedAt": "2026-12-19T20:42:04.038Z",
     "enrichedCount": 81
   },
   "model3Historical": {
