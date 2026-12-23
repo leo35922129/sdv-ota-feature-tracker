@@ -1,6 +1,6 @@
 {
   "source": "https://www.notateslaapp.com/software-updates/history/",
-  "scrapedAt": "2026-12-23T14:08:50.194Z",
+  "scrapedAt": "2026-12-23T20:02:11.237Z",
   "categories": [
     "Vehicle OS",
     "Autopilot / Full Self-Driving",
@@ -32,7 +32,7 @@
   ],
   "categoryCounts": {
     "Vehicle OS": 1746,
-    "Autopilot / Full Self-Driving": 1997,
+    "Autopilot / Full Self-Driving": 1998,
     "Mobile App": 644,
     "Profile": 65,
     "Range / Charging / Energy": 801,
@@ -43,7 +43,7 @@
     "Media / Entertainment": 917,
     "Audio": 848,
     "Map / Navigation / Trip / Route": 1428,
-    "Camera": 1735,
+    "Camera": 1736,
     "Lighting": 192,
     "Display": 199,
     "Performance": 102,
@@ -60,7 +60,7 @@
     "Scenario / Mode": 185
   },
   "releaseCount": 1122,
-  "featureCount": 13666,
+  "featureCount": 13668,
   "releases": [
     {
       "version": "2026.44.1",
@@ -1777,6 +1777,41 @@
       "releaseDate": "December 23, 2026",
       "features": [
         {
+          "id": "driving-visualization-2026442512-detail",
+          "title": "Driving Visualization",
+          "type": "official",
+          "description": "The driving visualization and the Self-Driving controls now appear on the center display.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/driving-visualization.png",
+          "imageDark": null,
+          "links": [
+            {
+              "title": "Photos & Video",
+              "url": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster"
+            }
+          ],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "Autopilot / Full Self-Driving"
+          ],
+          "primaryCategory": "Autopilot / Full Self-Driving"
+        },
+        {
+          "id": "rear-view-camera-2026442512-detail",
+          "title": "Rear View Camera",
+          "type": "official",
+          "description": "To see the rear camera view while in Drive, swipe down from the top of the touchscreen or press and hold the camera button on the steering wheel. To show the rear camera automatically in Drive, set Rear View Camera to Auto.",
+          "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/rear-camera.png",
+          "imageDark": null,
+          "links": [],
+          "availability": "Available Worldwide",
+          "models": [],
+          "categories": [
+            "Camera"
+          ],
+          "primaryCategory": "Camera"
+        },
+        {
           "id": "fsd-supervised-v1516-2026442512-detail",
           "title": "FSD (Supervised) v15.1.6",
           "type": "official",
@@ -1786,7 +1821,9 @@
           "links": [],
           "availability": "Available in the US",
           "models": [
+            "S",
             "3",
+            "X",
             "Y",
             "CT"
           ],
@@ -1811,7 +1848,9 @@
           ],
           "availability": "Available in the US",
           "models": [
+            "S",
             "3",
+            "X",
             "Y",
             "CT"
           ],
@@ -1831,7 +1870,9 @@
           "links": [],
           "availability": "Available in the US",
           "models": [
+            "S",
             "3",
+            "X",
             "Y",
             "CT"
           ],
@@ -1851,7 +1892,9 @@
           "links": [],
           "availability": "Available in the US",
           "models": [
+            "S",
             "3",
+            "X",
             "Y",
             "CT"
           ],
@@ -293763,6 +293806,47 @@
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.11/release-notes"
     },
     {
+      "id": "driving-visualization-2026442512-detail",
+      "title": "Driving Visualization",
+      "type": "official",
+      "description": "The driving visualization and the Self-Driving controls now appear on the center display.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/driving-visualization.png",
+      "imageDark": null,
+      "links": [
+        {
+          "title": "Photos & Video",
+          "url": "https://www.notateslaapp.com/news/5244/tesla-redesigns-model-sx-ui-adds-full-screen-reality-view-parked-visuals-updates-instrument-cluster"
+        }
+      ],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "Autopilot / Full Self-Driving"
+      ],
+      "primaryCategory": "Autopilot / Full Self-Driving",
+      "version": "2026.44.25.12",
+      "releaseDate": "December 23, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.12/release-notes"
+    },
+    {
+      "id": "rear-view-camera-2026442512-detail",
+      "title": "Rear View Camera",
+      "type": "official",
+      "description": "To see the rear camera view while in Drive, swipe down from the top of the touchscreen or press and hold the camera button on the steering wheel. To show the rear camera automatically in Drive, set Rear View Camera to Auto.",
+      "image": "https://www.notateslaapp.com/images/tesla-car-updates/2026.44/rear-camera.png",
+      "imageDark": null,
+      "links": [],
+      "availability": "Available Worldwide",
+      "models": [],
+      "categories": [
+        "Camera"
+      ],
+      "primaryCategory": "Camera",
+      "version": "2026.44.25.12",
+      "releaseDate": "December 23, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.12/release-notes"
+    },
+    {
       "id": "fsd-supervised-v1516-2026442512-detail",
       "title": "FSD (Supervised) v15.1.6",
       "type": "official",
@@ -293772,7 +293856,9 @@
       "links": [],
       "availability": "Available in the US",
       "models": [
+        "S",
         "3",
+        "X",
         "Y",
         "CT"
       ],
@@ -293800,7 +293886,9 @@
       ],
       "availability": "Available in the US",
       "models": [
+        "S",
         "3",
+        "X",
         "Y",
         "CT"
       ],
@@ -293823,7 +293911,9 @@
       "links": [],
       "availability": "Available in the US",
       "models": [
+        "S",
         "3",
+        "X",
         "Y",
         "CT"
       ],
@@ -293846,7 +293936,9 @@
       "links": [],
       "availability": "Available in the US",
       "models": [
+        "S",
         "3",
+        "X",
         "Y",
         "CT"
       ],
@@ -617742,7 +617834,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-12-23T14:08:50.428Z",
+    "enrichedAt": "2026-12-23T20:02:11.472Z",
     "enrichedCount": 81
   },
   "model3Historical": {
