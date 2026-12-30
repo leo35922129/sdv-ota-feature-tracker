@@ -86,7 +86,7 @@
     "2024.03.02",
     "2023.50.01"
   ],
-  "scrapedAt": "2026-12-30T00:52:43.716Z",
+  "scrapedAt": "2026-12-30T07:29:06.299Z",
   "categories": [
     "Vehicle OS",
     "Drive Assist & Autonomy",
@@ -146,28 +146,6 @@
     "withWaveImage": 123
   },
   "releases": [
-    {
-      "version": "2026.46.01",
-      "url": "https://riviantrackr.com/2026-46-01/",
-      "releaseDate": null,
-      "availableFor": null,
-      "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright-r2.png",
-      "features": [
-        {
-          "id": "2026.46.01-additional-improvements",
-          "title": "Additional Improvements",
-          "type": "official",
-          "description": "Fixed a rare issue that could cause system faults to appear when the vehicle woke from sleep.",
-          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright-r2.png",
-          "imageDark": null,
-          "links": [],
-          "categories": [
-            "Service / Support"
-          ],
-          "primaryCategory": "Service / Support"
-        }
-      ]
-    },
     {
       "version": "2026.46",
       "url": "https://riviantrackr.com/2026-46/",
@@ -358,6 +336,28 @@
             "Map / Navigation / Trip"
           ],
           "primaryCategory": "Map / Navigation / Trip"
+        }
+      ]
+    },
+    {
+      "version": "2026.46.01",
+      "url": "https://riviantrackr.com/2026-46-01/",
+      "releaseDate": null,
+      "availableFor": null,
+      "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright-r2.png",
+      "features": [
+        {
+          "id": "2026.46.01-additional-improvements",
+          "title": "Additional Improvements",
+          "type": "official",
+          "description": "Fixed a rare issue that could cause system faults to appear when the vehicle woke from sleep.",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright-r2.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Service / Support"
+          ],
+          "primaryCategory": "Service / Support"
         }
       ]
     },
@@ -22573,27 +22573,6 @@
   ],
   "features": [
     {
-      "id": "2026.46.01-additional-improvements",
-      "title": "Additional Improvements",
-      "type": "official",
-      "description": "Fixed a rare issue that could cause system faults to appear when the vehicle woke from sleep.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "categories": [
-        "Service / Support"
-      ],
-      "primaryCategory": "Service / Support",
-      "models": [],
-      "version": "2026.46.01",
-      "releaseDate": null,
-      "releaseUrl": "https://riviantrackr.com/2026-46-01/",
-      "sources": [
-        "riviantrackr"
-      ],
-      "waveUrl": null
-    },
-    {
       "id": "2026.46-holiday-mode",
       "title": "Holiday Mode",
       "type": "official",
@@ -22876,6 +22855,27 @@
       "version": "2026.46",
       "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
+      "id": "2026.46.01-additional-improvements",
+      "title": "Additional Improvements",
+      "type": "official",
+      "description": "Fixed a rare issue that could cause system faults to appear when the vehicle woke from sleep.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Service / Support"
+      ],
+      "primaryCategory": "Service / Support",
+      "models": [],
+      "version": "2026.46.01",
+      "releaseDate": null,
+      "releaseUrl": "https://riviantrackr.com/2026-46-01/",
       "sources": [
         "riviantrackr"
       ],
