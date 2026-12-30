@@ -6,6 +6,7 @@
     "https://www.rivianwave.com/software-updates/"
   ],
   "waveVersions": [
+    "2026.46.01",
     "2026.46",
     "2026.41",
     "2026.36.42",
@@ -85,7 +86,7 @@
     "2024.03.02",
     "2023.50.01"
   ],
-  "scrapedAt": "2026-12-16T21:27:29.190Z",
+  "scrapedAt": "2026-12-30T00:52:43.716Z",
   "categories": [
     "Vehicle OS",
     "Drive Assist & Autonomy",
@@ -112,7 +113,7 @@
     "Scenario / Mode"
   ],
   "categoryCounts": {
-    "Vehicle OS": 900,
+    "Vehicle OS": 901,
     "Drive Assist & Autonomy": 270,
     "Mobile & Watch App": 148,
     "Connectivity": 15,
@@ -131,24 +132,46 @@
     "Gaming": 4,
     "Productivity": 5,
     "Safety / Emergency": 69,
-    "Service / Support": 326,
+    "Service / Support": 327,
     "UI / Visualization": 241,
     "Onboarding / Tutorial": 1,
     "Scenario / Mode": 24
   },
-  "releaseCount": 76,
-  "featureCount": 2130,
+  "releaseCount": 77,
+  "featureCount": 2132,
   "mergeStats": {
-    "trackrFeatures": 1603,
-    "waveFeatures": 666,
+    "trackrFeatures": 1604,
+    "waveFeatures": 667,
     "mergedBoth": 139,
     "withWaveImage": 123
   },
   "releases": [
     {
+      "version": "2026.46.01",
+      "url": "https://riviantrackr.com/2026-46-01/",
+      "releaseDate": null,
+      "availableFor": null,
+      "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright-r2.png",
+      "features": [
+        {
+          "id": "2026.46.01-additional-improvements",
+          "title": "Additional Improvements",
+          "type": "official",
+          "description": "Fixed a rare issue that could cause system faults to appear when the vehicle woke from sleep.",
+          "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright-r2.png",
+          "imageDark": null,
+          "links": [],
+          "categories": [
+            "Service / Support"
+          ],
+          "primaryCategory": "Service / Support"
+        }
+      ]
+    },
+    {
       "version": "2026.46",
       "url": "https://riviantrackr.com/2026-46/",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "availableFor": null,
       "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
       "features": [
@@ -341,7 +364,7 @@
     {
       "version": "2026.41",
       "url": "https://riviantrackr.com/2026-41/",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "availableFor": null,
       "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
       "features": [
@@ -488,7 +511,7 @@
     {
       "version": "2026.36",
       "url": "https://riviantrackr.com/2026-36/",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "availableFor": null,
       "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright.png",
       "features": [
@@ -665,7 +688,7 @@
     {
       "version": "2026.31",
       "url": "https://riviantrackr.com/2026-31/",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "availableFor": null,
       "image": "https://riviantrackr.com/wp-content/uploads/2026/07/update-display-bright-r1.jpg",
       "features": [
@@ -22550,6 +22573,27 @@
   ],
   "features": [
     {
+      "id": "2026.46.01-additional-improvements",
+      "title": "Additional Improvements",
+      "type": "official",
+      "description": "Fixed a rare issue that could cause system faults to appear when the vehicle woke from sleep.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "categories": [
+        "Service / Support"
+      ],
+      "primaryCategory": "Service / Support",
+      "models": [],
+      "version": "2026.46.01",
+      "releaseDate": null,
+      "releaseUrl": "https://riviantrackr.com/2026-46-01/",
+      "sources": [
+        "riviantrackr"
+      ],
+      "waveUrl": null
+    },
+    {
       "id": "2026.46-holiday-mode",
       "title": "Holiday Mode",
       "type": "official",
@@ -22563,7 +22607,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22585,7 +22629,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22608,7 +22652,7 @@
       "primaryCategory": "Vehicle Control",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22632,7 +22676,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22653,7 +22697,7 @@
       "primaryCategory": "UI / Visualization",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22676,7 +22720,7 @@
       "primaryCategory": "Drive Assist & Autonomy",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22697,7 +22741,7 @@
       "primaryCategory": "Charging",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22719,7 +22763,7 @@
       "primaryCategory": "Audio",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22741,7 +22785,7 @@
       "primaryCategory": "Connectivity",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22763,7 +22807,7 @@
       "primaryCategory": "Charging",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22787,7 +22831,7 @@
       "primaryCategory": "Audio",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22809,7 +22853,7 @@
       "primaryCategory": "Camera",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22830,7 +22874,7 @@
       "primaryCategory": "Map / Navigation / Trip",
       "models": [],
       "version": "2026.46",
-      "releaseDate": "Dec 16, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-46/",
       "sources": [
         "riviantrackr"
@@ -22853,7 +22897,7 @@
       "primaryCategory": "Charging",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -22875,7 +22919,7 @@
       "primaryCategory": "Mobile & Watch App",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -22896,7 +22940,7 @@
       "primaryCategory": "UI / Visualization",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -22918,7 +22962,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -22939,7 +22983,7 @@
       "primaryCategory": "Camera",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -22960,7 +23004,7 @@
       "primaryCategory": "Service / Support",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -22981,7 +23025,7 @@
       "primaryCategory": "Comfort / Climate",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -23004,7 +23048,7 @@
       "primaryCategory": "User Profile",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -23027,7 +23071,7 @@
       "primaryCategory": "Camera",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -23048,7 +23092,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.41",
-      "releaseDate": "Nov 23, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-41/",
       "sources": [
         "riviantrackr"
@@ -23071,7 +23115,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23094,7 +23138,7 @@
       "primaryCategory": "Mobile & Watch App",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23118,7 +23162,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23139,7 +23183,7 @@
       "primaryCategory": "Drive Assist & Autonomy",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23161,7 +23205,7 @@
       "primaryCategory": "Vehicle Control",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23182,7 +23226,7 @@
       "primaryCategory": "Comfort / Climate",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23205,7 +23249,7 @@
       "primaryCategory": "Audio",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23227,7 +23271,7 @@
       "primaryCategory": "Audio",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23248,7 +23292,7 @@
       "primaryCategory": "Vehicle OS",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23270,7 +23314,7 @@
       "primaryCategory": "Camera",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23291,7 +23335,7 @@
       "primaryCategory": "Vehicle Control",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23312,7 +23356,7 @@
       "primaryCategory": "Service / Support",
       "models": [],
       "version": "2026.36",
-      "releaseDate": "Oct 7, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-36/",
       "sources": [
         "riviantrackr"
@@ -23337,7 +23381,7 @@
       "primaryCategory": "Map / Navigation / Trip",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23360,7 +23404,7 @@
       "primaryCategory": "Camera",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23381,7 +23425,7 @@
       "primaryCategory": "Voice & AI",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23403,7 +23447,7 @@
       "primaryCategory": "Connectivity",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23424,7 +23468,7 @@
       "primaryCategory": "Charging",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23445,7 +23489,7 @@
       "primaryCategory": "Charging",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23466,7 +23510,7 @@
       "primaryCategory": "Vehicle OS",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23487,7 +23531,7 @@
       "primaryCategory": "Charging",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23508,7 +23552,7 @@
       "primaryCategory": "Vehicle Control",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23529,7 +23573,7 @@
       "primaryCategory": "Comfort / Climate",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23550,7 +23594,7 @@
       "primaryCategory": "Comfort / Climate",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23574,7 +23618,7 @@
       "primaryCategory": "Mobile & Watch App",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -23595,7 +23639,7 @@
       "primaryCategory": "Vehicle OS",
       "models": [],
       "version": "2026.31",
-      "releaseDate": "Sep 4, 2026",
+      "releaseDate": null,
       "releaseUrl": "https://riviantrackr.com/2026-31/",
       "sources": [
         "riviantrackr"
@@ -61905,6 +61949,27 @@
       "waveUrl": null
     },
     {
+      "id": "2026.46.01-wave-0-release-notes-are-not-available",
+      "title": "Release notes are not available.",
+      "type": "official",
+      "description": "Please check back shortly. If you have received 2026.46.01, you can share release notes with us below. Share Release Notes",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.46.01",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.46.01/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.46.01/release-notes"
+    },
+    {
       "id": "2026.46-wave-0-release-notes-are-not-available",
       "title": "Release notes are not available.",
       "type": "official",
@@ -74688,6 +74753,5 @@
       ],
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2023.50.01/release-notes"
     }
-  ],
-  "contentUnchanged": true
+  ]
 }
