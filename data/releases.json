@@ -627356,7 +627356,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-12-31T09:39:40.722Z",
+    "enrichedAt": "2026-12-31T22:56:24.729Z",
     "enrichedCount": 81
   },
   "model3Historical": {
@@ -627461,5 +627461,6 @@
   },
   "electrekSxDedupe": {
     "paired": 52
-  }
+  },
+  "contentUnchanged": true
 }

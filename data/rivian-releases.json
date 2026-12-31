@@ -17,6 +17,16 @@
     "2026.36",
     "2026.31.40",
     "2026.31",
+    "2026.23",
+    "2026.15",
+    "2026.07",
+    "2026.03",
+    "2025.46",
+    "2025.38",
+    "2025.34",
+    "2025.26.30",
+    "2025.22.30",
+    "2025.18",
     "2025.14",
     "2025.10",
     "2024.51",
@@ -31,28 +41,18 @@
     "2024.19.04",
     "2024.11.02",
     "2026.24",
-    "2026.23",
     "2026.15.32",
     "2026.15.30",
     "2026.15.01",
-    "2026.15",
-    "2026.07",
-    "2026.03",
     "2025.46.30",
-    "2025.46",
     "2025.38.30",
-    "2025.38",
     "2025.34.30",
     "2025.34.20",
     "2025.34.01",
-    "2025.34",
-    "2025.26.30",
     "2025.26.01",
-    "2025.22.30",
     "2025.22.01",
     "2025.18.30",
     "2025.18.01",
-    "2025.18",
     "2025.14.30",
     "2025.14.01",
     "2025.10.30",
@@ -86,7 +86,7 @@
     "2024.03.02",
     "2023.50.01"
   ],
-  "scrapedAt": "2026-12-30T07:29:06.299Z",
+  "scrapedAt": "2026-12-31T22:56:29.505Z",
   "categories": [
     "Vehicle OS",
     "Drive Assist & Autonomy",
@@ -66076,6 +66076,745 @@
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.31/release-notes"
     },
     {
+      "id": "2026.15-wave-improvement-0",
+      "title": "Rivian Autonomy Platform ( Gen 2 ) Improved defrost for the front driver assistance cam…",
+      "type": "improvement",
+      "description": "Rivian Autonomy Platform ( Gen 2 ) Improved defrost for the front driver assistance cameras to increase the availability of driver assistance features.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.15",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes"
+    },
+    {
+      "id": "2026.15-wave-improvement-1",
+      "title": "Improved the smoothness and comfort of Autonomy+ features, Lane Change on Command and U…",
+      "type": "improvement",
+      "description": "Improved the smoothness and comfort of Autonomy+ features, Lane Change on Command and Universal Hands-Free.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.15",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes"
+    },
+    {
+      "id": "2026.15-wave-improvement-2",
+      "title": "Fixed a rare issue that inadvertently turned off the HD Radio setting.",
+      "type": "improvement",
+      "description": "Fixed a rare issue that inadvertently turned off the HD Radio setting.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.15",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes"
+    },
+    {
+      "id": "2026.15-wave-improvement-3",
+      "title": "Fixed a rare issue that prevented or delayed rendering of graphics on the Drive Modes a…",
+      "type": "improvement",
+      "description": "Fixed a rare issue that prevented or delayed rendering of graphics on the Drive Modes and Camping screens.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.15",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes"
+    },
+    {
+      "id": "2026.07-wave-1-infotainment",
+      "title": "Infotainment",
+      "type": "official",
+      "description": "- Improved general stability and performance. - Decreased the amount of time it takes for an app to initially launch during a drive session. - Fixed an issue that caused the media content tiles to flash in TuneIn®.",
+      "image": "https://www.rivianwave.com/img/paths/storage/rivian-software/rivian-r2-sport-mode.webp/efc09fbfce8b81c2a672fa63959f8c8a/rivian-r2-sport-mode.jpg",
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.07",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes"
+    },
+    {
+      "id": "2026.07-wave-2-connectivity",
+      "title": "Connectivity",
+      "type": "official",
+      "description": "- Improved the reliability of Wi-Fi, cellular, and app connectivity. - Updated in-vehicle connectivity status to better indicate network issues.",
+      "image": "https://www.rivianwave.com/img/paths/storage/rivian-software/rivian-r2-maps-music.webp/4e3f8326ee143bf9e5d31be0290d3e2c/rivian-r2-maps-music.jpg",
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.07",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes"
+    },
+    {
+      "id": "2026.07-wave-6-other-improvements",
+      "title": "Other Improvements",
+      "type": "official",
+      "description": "- Turning on Rear Defrost now also turns on the front wiper heating element in the windshield. (Gen 1 and Gen 2) - Improved capacity management of the 12 V battery system. (Gen 1 only) - Fixed an issue that caused persistent digital key passive unlock and vehicle start failures. (Gen 2 only) - Fixed a rare issue that caused the charge port door to stick after water ingress. (Gen 2 only) - Fixed a rare issue that caused the trip meter gauge to display a much higher energy consumption value than the actual. (Gen 2 only)",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.07",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes"
+    },
+    {
+      "id": "2026.03-wave-1-apple-watch-app-gen-1",
+      "title": "Apple Watch App (Gen 1)",
+      "type": "official",
+      "description": "The latest Rivian mobile app update includes a companion app for your Apple Watch. This allows you to remotely access and control your vehicle from your Apple Watch. Access to your vehicle is easy: you can lock or unlock your vehicle with a tap of the Lock icon. With the app open, you can start to drive. NOTE You must foreground the Apple Watch app to ensure that your Apple Watch can be used as a key for your Rivian vehicle. You can also use the Apple Watch app to lock or unlock your doors, vent your windows, or sound the alarm, all with a simple tap on your wrist. For even more control, use the digital crown to set a target state of charge or adjust the cabin temperature. Additionally, the app’s customizable design lets you choose up to four quick controls for instant access to the features you use most. Go to the Owner's Guide on the center display for more information about all the Apple Watch app has to offer. NOTE The Apple Watch app requires version 3.9 or later of the Rivian mobile app. More About Watch App",
+      "image": "https://www.rivianwave.com/img/paths/storage/rivian-app/rivian-apple-watch-app-hero-7.png/31ee8d9e602d53bf85537e8b711ae90f/rivian-apple-watch-app-hero-7.jpg",
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.03",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes"
+    },
+    {
+      "id": "2026.03-wave-2-apple-watch-app-gen-2",
+      "title": "Apple Watch App (Gen 2)",
+      "type": "official",
+      "description": "The latest Rivian mobile app update includes a companion app for your Apple Watch. This allows you to remotely access and control your vehicle from your Apple Watch. Access to your vehicle is easy: passive entry is automatically enabled if your digital key is set up. Walk up to your vehicle, and it automatically unlocks as you approach. Then you can start to drive. You can also use the Apple Watch app to lock or unlock your doors, vent your windows, or sound the alarm, all with a simple tap on your wrist. For even more control, use the digital crown to set a target state of charge or adjust the cabin temperature. Additionally, the app’s customizable design lets you choose up to four quick controls for instant access to the features you use most. Go to the Owner's Guide on the center display for more information about all the Apple Watch app has to offer. NOTE The Apple Watch app requires version 3.9 or later of the Rivian mobile app. More About Watch App",
+      "image": "https://www.rivianwave.com/img/paths/storage/rivian-app/rivian-apple-watch-app-hero-7.png/31ee8d9e602d53bf85537e8b711ae90f/rivian-apple-watch-app-hero-7.jpg",
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.03",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes"
+    },
+    {
+      "id": "2026.03-wave-improvement-1",
+      "title": "Fixed an issue that caused Universal Hands-Free to not automatically re-engage after a …",
+      "type": "improvement",
+      "description": "Fixed an issue that caused Universal Hands-Free to not automatically re-engage after a manual lane change. ( R1T Gen 2, R1S Gen 2 )",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.03",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes"
+    },
+    {
+      "id": "2025.46-wave-3-driver-display-now-customizable",
+      "title": "Driver Display Now Customizable",
+      "type": "official",
+      "description": "You can now switch between the Autonomy view, which shows surrounding lanes and vehicles, and the Maps and Navigation view on the driver display. Press the right thumbwheel on the steering wheel to swap. NOTE While showing the Maps and Navigation view, the driver display automatically switches back to the Autonomy view if you engage Universal Hands-Free or Highway Assist, or if the Park Assist sensors are triggered.",
+      "image": "https://www.rivianwave.com/img/paths/storage/rivian-autonomy/rivian-autonomy-platform.webp/581ab283687fea7fb5c74bb772ab9a15/rivian-autonomy-platform.jpg",
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.46",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
+    },
+    {
+      "id": "2025.46-wave-6-rad-tuner-drive-mode-create-customize-curate",
+      "title": "RAD Tuner Drive Mode: Create, Customize, Curate",
+      "type": "official",
+      "description": "The Rivian Adventure Department (RAD) brings you RAD Tuner, which was developed by the team behind our historic wins at Rebelle Rally and Pikes Peak International Hill Climb. Exclusive to Quad-Motor vehicles, this feature allows you to go beyond the factory presets and optimize the vehicle's dynamic behavior for your preferences and the terrain. Use intuitive touch sliders to build and save custom drive modes by adjusting these independent settings: Acceleration Regen Brake assist Steering assist Ride height Torque balance Wheel slip Stability Damping Roll stiffness DANGER Keep Stability on in most driving conditions. Electronic Stability Control optimizes vehicle traction and provides anti-skid support. Turning off Stability disables Electronic Stability Control. To access RAD Tuner mode, go to Drive Modes on the center display. Choose RAD Tuner presets next to the Off-Road tab. For more information and important warnings, go to the Owner's Guide on the center display and search for RAD Tuner .",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.46",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
+    },
+    {
+      "id": "2025.46-wave-improvement-0",
+      "title": "Navigation When the vehicle isn’t following a route, Navigation now zooms out on the ma…",
+      "type": "improvement",
+      "description": "Navigation When the vehicle isn’t following a route, Navigation now zooms out on the map and shows more geographical context, such as buildings and parking lots.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.46",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
+    },
+    {
+      "id": "2025.46-wave-improvement-1",
+      "title": "At the start of a route, you now have a brief window to select alternate routes after y…",
+      "type": "improvement",
+      "description": "At the start of a route, you now have a brief window to select alternate routes after you choose the Home button, the Work button, or Go on a search item.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.46",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
+    },
+    {
+      "id": "2025.46-wave-improvement-3",
+      "title": "Improved stability of AC charging. (R1T Gen 2, R1S Gen 2)",
+      "type": "improvement",
+      "description": "Improved stability of AC charging. (R1T Gen 2, R1S Gen 2)",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.46",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
+    },
+    {
+      "id": "2025.38-wave-0-happy-haunting",
+      "title": "Happy Haunting!",
+      "type": "official",
+      "description": "If you dare, gather your family and friends for some Halloween frights and fun! Touch the eerie scene in the All-Purpose drive mode screen on the center display. Can you find what’s lurking? Dress your car up in its costume to enter a world of spooky images, foreboding sounds, and ghastly lights! Is that a frog I hear? Yikes! A swamp monster! To don the costume: Update the Rivian mobile app on your phone to version 3.6.0. Place the vehicle in P (Park), and make sure it has more than 30 miles of range. Turn off Pet Comfort and Vehicle Shipping mode (if they’re on). Make sure to have WiFi or cellular reception on the vehicle and on your phone. Tap Let's Get Spooky on the main screen of the Rivian mobile app to dive in! NOTES While car costume is on, passive entry and the horn are disabled, and range decreases slightly. Car costume stays on after you leave the vehicle, so turn it off through the mobile app (or press the brake pedal) if you want to preserve the vehicle battery.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.38",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes"
+    },
+    {
+      "id": "2025.38-wave-improvement-1",
+      "title": "Improved the reliability of the touch sensor on the driver door handle for tap to unloc…",
+      "type": "improvement",
+      "description": "Improved the reliability of the touch sensor on the driver door handle for tap to unlock. ( R1T Gen 2, R1S Gen 2 )",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.38",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes"
+    },
+    {
+      "id": "2025.38-wave-improvement-2",
+      "title": "Navigation Updated zoom behavior, including adjusted the zoom in on maneuvers to show m…",
+      "type": "improvement",
+      "description": "Navigation Updated zoom behavior, including adjusted the zoom in on maneuvers to show more of the map.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.38",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes"
+    },
+    {
+      "id": "2025.34-wave-0-enhanced-highway-assist-improvements",
+      "title": "Enhanced Highway Assist Improvements",
+      "type": "official",
+      "description": "The new Co-Steer feature allows you to adjust your position within a lane using gentle steering inputs while Highway Assist is active without the system disengaging. Co-Steer enables you to make adjustments within the lane in certain situations, like driving beside barriers or passing a semi-truck in an adjacent lane. This feature provides you with collaborative steering while using Highway Assist. The availability of Enhanced Highway Assist has increased by up to 50%, particularly on urban and suburban highways. Introduced a new perception model that improves lane centering performance, especially in moderate to tight curves.",
+      "image": "https://www.rivianwave.com/img/paths/storage/rivian-autonomy/autonomy-plus.webp/649bc486fe79f5e6bc531c85a01f6af5/autonomy-plus.jpg",
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.34",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.34/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.34/release-notes"
+    },
+    {
+      "id": "2025.34-wave-3-additional-improvements-gen-1-gen-2",
+      "title": "Additional Improvements (Gen 1 & Gen 2)",
+      "type": "official",
+      "description": "Performance Improvements Updated and improved media apps, including increased touchscreen responsiveness. Improved Navigation stability and responsiveness. Improved responsiveness to mobile commands while vehicle is asleep. Resolved a rare issue that prevented users from accepting the terms of service for Rivian Navigation with Google Maps. Fixed an issue that kept Gear Guard video thumbnails from displaying properly on the Motion Cam and Incidents screens. Fixed an issue that caused trip energy and efficiency data to fluctuate unexpectedly. Made improvements to the accuracy of battery range on arrival estimates, including adding location air density as a factor for locations at higher elevations.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.34",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.34/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.34/release-notes"
+    },
+    {
+      "id": "2025.26.30-wave-0-improvements-gen-1-gen-2",
+      "title": "Improvements (Gen 1 & Gen 2)",
+      "type": "official",
+      "description": "Improved the performance and stability of apps on the center display. In Navigation, improved the stability, usability, and responsiveness to touch gestures, such as swiping. Fixed an issue that prevented the center display from responding properly to multi-touch gestures after streaming video content protected by Digital Rights Management (DRM). (Thanks, u/SnazzyLabs, for the report.) Fixed an issue in Apple Music that prevented certain users from signing back into the app. Enhanced steering calibrations for Sport and Off-Road drive modes to further optimize steering performance. Sport drive mode: Maximized tire feedback and enhanced cornering precision. Off-Road drive modes: Reduced steering wheel kickback when you drive over rocky terrain. Enhanced steering effort and damping to improve feedback during controlled rotation or drifting over gravel. Improved steering torque feedback when you drive over loose surfaces and if wheel slip occurs. NOTE All-Purpose, Snow, and Conserve drive modes remain unchanged. Increased the availability of on-demand battery conditioning when the vehicle battery is low. Fixed an issue that caused the “range is too low” notification to repeatedly appear during on-demand battery conditioning for DC fast charging. Improved calibration to display the appropriate seat conditioning icon.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.26.30",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes"
+    },
+    {
+      "id": "2025.26.30-wave-1-improvements-gen-2",
+      "title": "Improvements (Gen 2)",
+      "type": "official",
+      "description": "Enhanced perception upgrades the autonomous and active safety features on R1 Gen 2 vehicles. Improved system performance when sensors are temporarily obstructed by snow, mud, or direct sunlight. Improved detection and quicker reaction times to dynamic traffic conditions, such as cut-ins, merges, and stopped traffic. Expanded vehicle detection across multiple lanes and in cross-traffic, with improved visualizations on the driver display. Reduced number of system disengagements due to poorly marked lanes. Improved cabin climate behavior in humid conditions. (Thanks, u/RivianTrackr, for the report.) Increased the availability of on-demand battery conditioning when the vehicle battery is low. Fixed an issue that caused the “range is too low” notification to repeatedly appear during on-demand battery conditioning for DC fast charging. Fixed an issue that displayed inaccurate efficiency and energy consumption values for Trips A and B. Improved calibration to display the appropriate seat conditioning icon. Added a way to restart the vehicle to the Settings > Vehicle > Service screen.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.26.30",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes"
+    },
+    {
+      "id": "2025.26.30-wave-2-improvements-gen-1",
+      "title": "Improvements (Gen 1)",
+      "type": "official",
+      "description": "Reduced active grille shutter noise from the front of the vehicle when it wakes from sleep.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.26.30",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes"
+    },
+    {
+      "id": "2025.22.30-wave-5-additional-improvements-gen-1-gen-2",
+      "title": "Additional Improvements (Gen 1 & Gen 2)",
+      "type": "official",
+      "description": "Improved the performance of remote address sharing. Improved the stability of the infotainment system. Fixed a rare issue that prevented the Apple Music sign-in screen from opening. Fixed a rare issue with Multi-factor Drive that allowed drivers to shift the vehicle out of P (Park) without requiring the second factor. (Thanks, Kilowatts, for the report.) Fixed an issue that caused a delay when using proximity unlock with an Apple iPhone 14 phone key. In the Energy Monitor tab of the Energy app, fixed an issue that prevented the last unit selection from persisting. (Thanks, u/caj_account, for the report.) Fixed an issue in the Energy Monitor tab of the Energy app session details for Park and Drive that will cause charging, park, and drive session data to reset during this software update. Fixed an issue that caused an erroneous pre-conditioning not available warning to appear on the charging screen. Fixed an issue on some vehicles that allowed an incorrect backlight brightness to load onto the displays.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.22.30",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes"
+    },
+    {
+      "id": "2025.22.30-wave-6-additional-improvements-gen-1",
+      "title": "Additional Improvements (Gen 1)",
+      "type": "official",
+      "description": "Improved AC charging stability and fault handling.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.22.30",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes"
+    },
+    {
+      "id": "2025.22.30-wave-7-additional-improvements-gen-2",
+      "title": "Additional Improvements (Gen 2)",
+      "type": "official",
+      "description": "Improved climate control cool-down speed and steady state comfort in hot weather. Fixed a rare issue that caused a power draw after an AC charging session. Removed the Standard option for High Beams Assist, and renamed the feature Adaptive High Beams Assist. (Thanks, RivianRoamer, for the report.)",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.22.30",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes"
+    },
+    {
+      "id": "2025.18-wave-5-charging-improvements",
+      "title": "Charging Improvements",
+      "type": "official",
+      "description": "We’ve improved DC fast charging performance and consistency for all battery pack variants. All battery pack variants now have improved charge times and expanded capability across a larger range of temperatures. Max Pack and Standard Pack: Optimized charging algorithms to reduce the time required when charging the battery from 10% to 80%. Large Pack: Optimized charging algorithms to: Improve peak charge rate. Reduce the time required when charging the battery from 10% to 80% Increase the number of miles added in the first 15 minutes of charging.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.18",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes"
+    },
+    {
+      "id": "2025.18-wave-6-additional-improvements-gen-1",
+      "title": "Additional Improvements (Gen 1)",
+      "type": "official",
+      "description": "Improved the responsiveness of Go Chime, resulting in fewer extraneous chimes. To enhance driver assistance features, exterior camera images shared for product improvement and development may be reviewed by Rivian in a raw, unblurred format.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.18",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes"
+    },
+    {
+      "id": "2025.18-wave-7-additional-improvements-gen-2",
+      "title": "Additional Improvements (Gen 2)",
+      "type": "official",
+      "description": "Fixed a rare issue that caused camera views and recorded videos to be unavailable in the Gear Guard app. Enhanced the driver display to show a great number of vehicles across five lanes and in more diverse situations, such as cross-traffic, oncoming traffic, and parked vehicles. Optimized low-voltage battery management to improve long-term battery health.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.18",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes"
+    },
+    {
+      "id": "2025.18-wave-8-additional-improvements-gen-1-gen-2",
+      "title": "Additional Improvements (Gen 1 & Gen 2)",
+      "type": "official",
+      "description": "Enhanced the vehicle visualizations with new, more details vehicle models on the driver display. Improved the stability and responsiveness of the infotainment system. Improved the performance and stability of media apps.",
+      "image": null,
+      "imageDark": null,
+      "links": [],
+      "models": [
+        "R1T",
+        "R2",
+        "R1S"
+      ],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2025.18",
+      "releaseDate": "",
+      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes",
+      "sources": [
+        "rivianwave"
+      ],
+      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes"
+    },
+    {
       "id": "2025.14-wave-2-additional-improvements-gen-1-gen-2",
       "title": "Additional Improvements (Gen 1 & Gen 2)",
       "type": "official",
@@ -69119,254 +69858,6 @@
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.15.01/release-notes"
     },
     {
-      "id": "2026.15-wave-improvement-0",
-      "title": "Rivian Autonomy Platform ( Gen 2 ) Improved defrost for the front driver assistance cam…",
-      "type": "improvement",
-      "description": "Rivian Autonomy Platform ( Gen 2 ) Improved defrost for the front driver assistance cameras to increase the availability of driver assistance features.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.15",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes"
-    },
-    {
-      "id": "2026.15-wave-improvement-1",
-      "title": "Improved the smoothness and comfort of Autonomy+ features, Lane Change on Command and U…",
-      "type": "improvement",
-      "description": "Improved the smoothness and comfort of Autonomy+ features, Lane Change on Command and Universal Hands-Free.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.15",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes"
-    },
-    {
-      "id": "2026.15-wave-improvement-2",
-      "title": "Fixed a rare issue that inadvertently turned off the HD Radio setting.",
-      "type": "improvement",
-      "description": "Fixed a rare issue that inadvertently turned off the HD Radio setting.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.15",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes"
-    },
-    {
-      "id": "2026.15-wave-improvement-3",
-      "title": "Fixed a rare issue that prevented or delayed rendering of graphics on the Drive Modes a…",
-      "type": "improvement",
-      "description": "Fixed a rare issue that prevented or delayed rendering of graphics on the Drive Modes and Camping screens.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.15",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.15/release-notes"
-    },
-    {
-      "id": "2026.07-wave-1-infotainment",
-      "title": "Infotainment",
-      "type": "official",
-      "description": "- Improved general stability and performance. - Decreased the amount of time it takes for an app to initially launch during a drive session. - Fixed an issue that caused the media content tiles to flash in TuneIn®.",
-      "image": "https://www.rivianwave.com/img/paths/storage/rivian-software/rivian-r2-sport-mode.webp/efc09fbfce8b81c2a672fa63959f8c8a/rivian-r2-sport-mode.jpg",
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.07",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes"
-    },
-    {
-      "id": "2026.07-wave-2-connectivity",
-      "title": "Connectivity",
-      "type": "official",
-      "description": "- Improved the reliability of Wi-Fi, cellular, and app connectivity. - Updated in-vehicle connectivity status to better indicate network issues.",
-      "image": "https://www.rivianwave.com/img/paths/storage/rivian-software/rivian-r2-maps-music.webp/4e3f8326ee143bf9e5d31be0290d3e2c/rivian-r2-maps-music.jpg",
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.07",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes"
-    },
-    {
-      "id": "2026.07-wave-6-other-improvements",
-      "title": "Other Improvements",
-      "type": "official",
-      "description": "- Turning on Rear Defrost now also turns on the front wiper heating element in the windshield. (Gen 1 and Gen 2) - Improved capacity management of the 12 V battery system. (Gen 1 only) - Fixed an issue that caused persistent digital key passive unlock and vehicle start failures. (Gen 2 only) - Fixed a rare issue that caused the charge port door to stick after water ingress. (Gen 2 only) - Fixed a rare issue that caused the trip meter gauge to display a much higher energy consumption value than the actual. (Gen 2 only)",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.07",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.07/release-notes"
-    },
-    {
-      "id": "2026.03-wave-1-apple-watch-app-gen-1",
-      "title": "Apple Watch App (Gen 1)",
-      "type": "official",
-      "description": "The latest Rivian mobile app update includes a companion app for your Apple Watch. This allows you to remotely access and control your vehicle from your Apple Watch. Access to your vehicle is easy: you can lock or unlock your vehicle with a tap of the Lock icon. With the app open, you can start to drive. NOTE You must foreground the Apple Watch app to ensure that your Apple Watch can be used as a key for your Rivian vehicle. You can also use the Apple Watch app to lock or unlock your doors, vent your windows, or sound the alarm, all with a simple tap on your wrist. For even more control, use the digital crown to set a target state of charge or adjust the cabin temperature. Additionally, the app’s customizable design lets you choose up to four quick controls for instant access to the features you use most. Go to the Owner's Guide on the center display for more information about all the Apple Watch app has to offer. NOTE The Apple Watch app requires version 3.9 or later of the Rivian mobile app. More About Watch App",
-      "image": "https://www.rivianwave.com/img/paths/storage/rivian-app/rivian-apple-watch-app-hero-7.png/31ee8d9e602d53bf85537e8b711ae90f/rivian-apple-watch-app-hero-7.jpg",
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.03",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes"
-    },
-    {
-      "id": "2026.03-wave-2-apple-watch-app-gen-2",
-      "title": "Apple Watch App (Gen 2)",
-      "type": "official",
-      "description": "The latest Rivian mobile app update includes a companion app for your Apple Watch. This allows you to remotely access and control your vehicle from your Apple Watch. Access to your vehicle is easy: passive entry is automatically enabled if your digital key is set up. Walk up to your vehicle, and it automatically unlocks as you approach. Then you can start to drive. You can also use the Apple Watch app to lock or unlock your doors, vent your windows, or sound the alarm, all with a simple tap on your wrist. For even more control, use the digital crown to set a target state of charge or adjust the cabin temperature. Additionally, the app’s customizable design lets you choose up to four quick controls for instant access to the features you use most. Go to the Owner's Guide on the center display for more information about all the Apple Watch app has to offer. NOTE The Apple Watch app requires version 3.9 or later of the Rivian mobile app. More About Watch App",
-      "image": "https://www.rivianwave.com/img/paths/storage/rivian-app/rivian-apple-watch-app-hero-7.png/31ee8d9e602d53bf85537e8b711ae90f/rivian-apple-watch-app-hero-7.jpg",
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.03",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes"
-    },
-    {
-      "id": "2026.03-wave-improvement-1",
-      "title": "Fixed an issue that caused Universal Hands-Free to not automatically re-engage after a …",
-      "type": "improvement",
-      "description": "Fixed an issue that caused Universal Hands-Free to not automatically re-engage after a manual lane change. ( R1T Gen 2, R1S Gen 2 )",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2026.03",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2026.03/release-notes"
-    },
-    {
       "id": "2025.46.30-wave-0-universal-hands-free",
       "title": "Universal Hands-Free",
       "type": "official",
@@ -69783,130 +70274,6 @@
         "rivianwave"
       ],
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46.30/release-notes"
-    },
-    {
-      "id": "2025.46-wave-3-driver-display-now-customizable",
-      "title": "Driver Display Now Customizable",
-      "type": "official",
-      "description": "You can now switch between the Autonomy view, which shows surrounding lanes and vehicles, and the Maps and Navigation view on the driver display. Press the right thumbwheel on the steering wheel to swap. NOTE While showing the Maps and Navigation view, the driver display automatically switches back to the Autonomy view if you engage Universal Hands-Free or Highway Assist, or if the Park Assist sensors are triggered.",
-      "image": "https://www.rivianwave.com/img/paths/storage/rivian-autonomy/rivian-autonomy-platform.webp/581ab283687fea7fb5c74bb772ab9a15/rivian-autonomy-platform.jpg",
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.46",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
-    },
-    {
-      "id": "2025.46-wave-6-rad-tuner-drive-mode-create-customize-curate",
-      "title": "RAD Tuner Drive Mode: Create, Customize, Curate",
-      "type": "official",
-      "description": "The Rivian Adventure Department (RAD) brings you RAD Tuner, which was developed by the team behind our historic wins at Rebelle Rally and Pikes Peak International Hill Climb. Exclusive to Quad-Motor vehicles, this feature allows you to go beyond the factory presets and optimize the vehicle's dynamic behavior for your preferences and the terrain. Use intuitive touch sliders to build and save custom drive modes by adjusting these independent settings: Acceleration Regen Brake assist Steering assist Ride height Torque balance Wheel slip Stability Damping Roll stiffness DANGER Keep Stability on in most driving conditions. Electronic Stability Control optimizes vehicle traction and provides anti-skid support. Turning off Stability disables Electronic Stability Control. To access RAD Tuner mode, go to Drive Modes on the center display. Choose RAD Tuner presets next to the Off-Road tab. For more information and important warnings, go to the Owner's Guide on the center display and search for RAD Tuner .",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.46",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
-    },
-    {
-      "id": "2025.46-wave-improvement-0",
-      "title": "Navigation When the vehicle isn’t following a route, Navigation now zooms out on the ma…",
-      "type": "improvement",
-      "description": "Navigation When the vehicle isn’t following a route, Navigation now zooms out on the map and shows more geographical context, such as buildings and parking lots.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.46",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
-    },
-    {
-      "id": "2025.46-wave-improvement-1",
-      "title": "At the start of a route, you now have a brief window to select alternate routes after y…",
-      "type": "improvement",
-      "description": "At the start of a route, you now have a brief window to select alternate routes after you choose the Home button, the Work button, or Go on a search item.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.46",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
-    },
-    {
-      "id": "2025.46-wave-improvement-3",
-      "title": "Improved stability of AC charging. (R1T Gen 2, R1S Gen 2)",
-      "type": "improvement",
-      "description": "Improved stability of AC charging. (R1T Gen 2, R1S Gen 2)",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.46",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.46/release-notes"
     },
     {
       "id": "2025.38.30-wave-0-happy-haunting",
@@ -70409,81 +70776,6 @@
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.38.30/release-notes"
     },
     {
-      "id": "2025.38-wave-0-happy-haunting",
-      "title": "Happy Haunting!",
-      "type": "official",
-      "description": "If you dare, gather your family and friends for some Halloween frights and fun! Touch the eerie scene in the All-Purpose drive mode screen on the center display. Can you find what’s lurking? Dress your car up in its costume to enter a world of spooky images, foreboding sounds, and ghastly lights! Is that a frog I hear? Yikes! A swamp monster! To don the costume: Update the Rivian mobile app on your phone to version 3.6.0. Place the vehicle in P (Park), and make sure it has more than 30 miles of range. Turn off Pet Comfort and Vehicle Shipping mode (if they’re on). Make sure to have WiFi or cellular reception on the vehicle and on your phone. Tap Let's Get Spooky on the main screen of the Rivian mobile app to dive in! NOTES While car costume is on, passive entry and the horn are disabled, and range decreases slightly. Car costume stays on after you leave the vehicle, so turn it off through the mobile app (or press the brake pedal) if you want to preserve the vehicle battery.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.38",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes"
-    },
-    {
-      "id": "2025.38-wave-improvement-1",
-      "title": "Improved the reliability of the touch sensor on the driver door handle for tap to unloc…",
-      "type": "improvement",
-      "description": "Improved the reliability of the touch sensor on the driver door handle for tap to unlock. ( R1T Gen 2, R1S Gen 2 )",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.38",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes"
-    },
-    {
-      "id": "2025.38-wave-improvement-2",
-      "title": "Navigation Updated zoom behavior, including adjusted the zoom in on maneuvers to show m…",
-      "type": "improvement",
-      "description": "Navigation Updated zoom behavior, including adjusted the zoom in on maneuvers to show more of the map.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.38",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.38/release-notes"
-    },
-    {
       "id": "2025.34.30-wave-0-enhanced-highway-assist-improvements",
       "title": "Enhanced Highway Assist Improvements",
       "type": "official",
@@ -70781,128 +71073,6 @@
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.34.01/release-notes"
     },
     {
-      "id": "2025.34-wave-0-enhanced-highway-assist-improvements",
-      "title": "Enhanced Highway Assist Improvements",
-      "type": "official",
-      "description": "The new Co-Steer feature allows you to adjust your position within a lane using gentle steering inputs while Highway Assist is active without the system disengaging. Co-Steer enables you to make adjustments within the lane in certain situations, like driving beside barriers or passing a semi-truck in an adjacent lane. This feature provides you with collaborative steering while using Highway Assist. The availability of Enhanced Highway Assist has increased by up to 50%, particularly on urban and suburban highways. Introduced a new perception model that improves lane centering performance, especially in moderate to tight curves.",
-      "image": "https://www.rivianwave.com/img/paths/storage/rivian-autonomy/autonomy-plus.webp/649bc486fe79f5e6bc531c85a01f6af5/autonomy-plus.jpg",
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.34",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.34/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.34/release-notes"
-    },
-    {
-      "id": "2025.34-wave-3-additional-improvements-gen-1-gen-2",
-      "title": "Additional Improvements (Gen 1 & Gen 2)",
-      "type": "official",
-      "description": "Performance Improvements Updated and improved media apps, including increased touchscreen responsiveness. Improved Navigation stability and responsiveness. Improved responsiveness to mobile commands while vehicle is asleep. Resolved a rare issue that prevented users from accepting the terms of service for Rivian Navigation with Google Maps. Fixed an issue that kept Gear Guard video thumbnails from displaying properly on the Motion Cam and Incidents screens. Fixed an issue that caused trip energy and efficiency data to fluctuate unexpectedly. Made improvements to the accuracy of battery range on arrival estimates, including adding location air density as a factor for locations at higher elevations.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.34",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.34/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.34/release-notes"
-    },
-    {
-      "id": "2025.26.30-wave-0-improvements-gen-1-gen-2",
-      "title": "Improvements (Gen 1 & Gen 2)",
-      "type": "official",
-      "description": "Improved the performance and stability of apps on the center display. In Navigation, improved the stability, usability, and responsiveness to touch gestures, such as swiping. Fixed an issue that prevented the center display from responding properly to multi-touch gestures after streaming video content protected by Digital Rights Management (DRM). (Thanks, u/SnazzyLabs, for the report.) Fixed an issue in Apple Music that prevented certain users from signing back into the app. Enhanced steering calibrations for Sport and Off-Road drive modes to further optimize steering performance. Sport drive mode: Maximized tire feedback and enhanced cornering precision. Off-Road drive modes: Reduced steering wheel kickback when you drive over rocky terrain. Enhanced steering effort and damping to improve feedback during controlled rotation or drifting over gravel. Improved steering torque feedback when you drive over loose surfaces and if wheel slip occurs. NOTE All-Purpose, Snow, and Conserve drive modes remain unchanged. Increased the availability of on-demand battery conditioning when the vehicle battery is low. Fixed an issue that caused the “range is too low” notification to repeatedly appear during on-demand battery conditioning for DC fast charging. Improved calibration to display the appropriate seat conditioning icon.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.26.30",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes"
-    },
-    {
-      "id": "2025.26.30-wave-1-improvements-gen-2",
-      "title": "Improvements (Gen 2)",
-      "type": "official",
-      "description": "Enhanced perception upgrades the autonomous and active safety features on R1 Gen 2 vehicles. Improved system performance when sensors are temporarily obstructed by snow, mud, or direct sunlight. Improved detection and quicker reaction times to dynamic traffic conditions, such as cut-ins, merges, and stopped traffic. Expanded vehicle detection across multiple lanes and in cross-traffic, with improved visualizations on the driver display. Reduced number of system disengagements due to poorly marked lanes. Improved cabin climate behavior in humid conditions. (Thanks, u/RivianTrackr, for the report.) Increased the availability of on-demand battery conditioning when the vehicle battery is low. Fixed an issue that caused the “range is too low” notification to repeatedly appear during on-demand battery conditioning for DC fast charging. Fixed an issue that displayed inaccurate efficiency and energy consumption values for Trips A and B. Improved calibration to display the appropriate seat conditioning icon. Added a way to restart the vehicle to the Settings > Vehicle > Service screen.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.26.30",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes"
-    },
-    {
-      "id": "2025.26.30-wave-2-improvements-gen-1",
-      "title": "Improvements (Gen 1)",
-      "type": "official",
-      "description": "Reduced active grille shutter noise from the front of the vehicle when it wakes from sleep.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.26.30",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.26.30/release-notes"
-    },
-    {
       "id": "2025.26.01-wave-0-improvements-gen-1-gen-2",
       "title": "Improvements (Gen 1 & Gen 2)",
       "type": "official",
@@ -70974,79 +71144,6 @@
         "rivianwave"
       ],
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.26.01/release-notes"
-    },
-    {
-      "id": "2025.22.30-wave-5-additional-improvements-gen-1-gen-2",
-      "title": "Additional Improvements (Gen 1 & Gen 2)",
-      "type": "official",
-      "description": "Improved the performance of remote address sharing. Improved the stability of the infotainment system. Fixed a rare issue that prevented the Apple Music sign-in screen from opening. Fixed a rare issue with Multi-factor Drive that allowed drivers to shift the vehicle out of P (Park) without requiring the second factor. (Thanks, Kilowatts, for the report.) Fixed an issue that caused a delay when using proximity unlock with an Apple iPhone 14 phone key. In the Energy Monitor tab of the Energy app, fixed an issue that prevented the last unit selection from persisting. (Thanks, u/caj_account, for the report.) Fixed an issue in the Energy Monitor tab of the Energy app session details for Park and Drive that will cause charging, park, and drive session data to reset during this software update. Fixed an issue that caused an erroneous pre-conditioning not available warning to appear on the charging screen. Fixed an issue on some vehicles that allowed an incorrect backlight brightness to load onto the displays.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.22.30",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes"
-    },
-    {
-      "id": "2025.22.30-wave-6-additional-improvements-gen-1",
-      "title": "Additional Improvements (Gen 1)",
-      "type": "official",
-      "description": "Improved AC charging stability and fault handling.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.22.30",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes"
-    },
-    {
-      "id": "2025.22.30-wave-7-additional-improvements-gen-2",
-      "title": "Additional Improvements (Gen 2)",
-      "type": "official",
-      "description": "Improved climate control cool-down speed and steady state comfort in hot weather. Fixed a rare issue that caused a power draw after an AC charging session. Removed the Standard option for High Beams Assist, and renamed the feature Adaptive High Beams Assist. (Thanks, RivianRoamer, for the report.)",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.22.30",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.22.30/release-notes"
     },
     {
       "id": "2025.22.01-wave-0-rivian-navigation-with-google-maps",
@@ -71685,103 +71782,6 @@
         "rivianwave"
       ],
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.18.01/release-notes"
-    },
-    {
-      "id": "2025.18-wave-5-charging-improvements",
-      "title": "Charging Improvements",
-      "type": "official",
-      "description": "We’ve improved DC fast charging performance and consistency for all battery pack variants. All battery pack variants now have improved charge times and expanded capability across a larger range of temperatures. Max Pack and Standard Pack: Optimized charging algorithms to reduce the time required when charging the battery from 10% to 80%. Large Pack: Optimized charging algorithms to: Improve peak charge rate. Reduce the time required when charging the battery from 10% to 80% Increase the number of miles added in the first 15 minutes of charging.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.18",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes"
-    },
-    {
-      "id": "2025.18-wave-6-additional-improvements-gen-1",
-      "title": "Additional Improvements (Gen 1)",
-      "type": "official",
-      "description": "Improved the responsiveness of Go Chime, resulting in fewer extraneous chimes. To enhance driver assistance features, exterior camera images shared for product improvement and development may be reviewed by Rivian in a raw, unblurred format.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.18",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes"
-    },
-    {
-      "id": "2025.18-wave-7-additional-improvements-gen-2",
-      "title": "Additional Improvements (Gen 2)",
-      "type": "official",
-      "description": "Fixed a rare issue that caused camera views and recorded videos to be unavailable in the Gear Guard app. Enhanced the driver display to show a great number of vehicles across five lanes and in more diverse situations, such as cross-traffic, oncoming traffic, and parked vehicles. Optimized low-voltage battery management to improve long-term battery health.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.18",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes"
-    },
-    {
-      "id": "2025.18-wave-8-additional-improvements-gen-1-gen-2",
-      "title": "Additional Improvements (Gen 1 & Gen 2)",
-      "type": "official",
-      "description": "Enhanced the vehicle visualizations with new, more details vehicle models on the driver display. Improved the stability and responsiveness of the infotainment system. Improved the performance and stability of media apps.",
-      "image": null,
-      "imageDark": null,
-      "links": [],
-      "models": [
-        "R1T",
-        "R2",
-        "R1S"
-      ],
-      "categories": [
-        "Vehicle OS"
-      ],
-      "primaryCategory": "Vehicle OS",
-      "version": "2025.18",
-      "releaseDate": "",
-      "releaseUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes",
-      "sources": [
-        "rivianwave"
-      ],
-      "waveUrl": "https://www.rivianwave.com/software-updates/version/2025.18/release-notes"
     },
     {
       "id": "2025.14.30-wave-0-new-feature-in-spotify",
@@ -74753,6 +74753,5 @@
       ],
       "waveUrl": "https://www.rivianwave.com/software-updates/version/2023.50.01/release-notes"
     }
-  ],
-  "contentUnchanged": true
+  ]
 }
