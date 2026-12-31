@@ -1,6 +1,6 @@
 {
   "source": "https://www.notateslaapp.com/software-updates/history/",
-  "scrapedAt": "2026-12-31T02:01:52.534Z",
+  "scrapedAt": "2026-12-31T09:39:40.495Z",
   "categories": [
     "Vehicle OS",
     "Autopilot / Full Self-Driving",
@@ -31,7 +31,7 @@
     "Scenario / Mode"
   ],
   "categoryCounts": {
-    "Vehicle OS": 1779,
+    "Vehicle OS": 1780,
     "Autopilot / Full Self-Driving": 2040,
     "Mobile App": 650,
     "Profile": 65,
@@ -59,8 +59,8 @@
     "Onboarding / Tutorial": 112,
     "Scenario / Mode": 185
   },
-  "releaseCount": 1131,
-  "featureCount": 13885,
+  "releaseCount": 1132,
+  "featureCount": 13886,
   "releases": [
     {
       "version": "2026.44.1",
@@ -90915,21 +90915,21 @@
       ]
     },
     {
-      "version": "2026.46.3.2",
-      "url": "https://www.notateslaapp.com/software-updates/version/2026.46.3.2/release-notes",
-      "releaseDate": "December 13, 2026",
+      "version": "2026.46.25.4",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.46.25.4/release-notes",
+      "releaseDate": "December 31, 2026",
       "features": [
         {
-          "id": "release-notes-not-available-2026.46.3.2",
+          "id": "release-notes-not-available-2026.46.25.4",
           "title": "Release notes are not available.",
           "type": "official",
-          "description": "Please check back shortly. If you have received 2026.46.3.2, you can share release notes with us below.",
+          "description": "Please check back shortly. If you have received 2026.46.25.4, you can share release notes with us below.",
           "image": null,
           "imageDark": null,
           "links": [
             {
               "title": "Share Release Notes",
-              "url": "https://www.notateslaapp.com/share-release?version=2026.46.3.2"
+              "url": "https://www.notateslaapp.com/share-release?version=2026.46.25.4"
             }
           ],
           "availability": null,
@@ -95836,6 +95836,33 @@
             "Range / Charging / Energy"
           ],
           "primaryCategory": "Map / Navigation / Trip / Route"
+        }
+      ]
+    },
+    {
+      "version": "2026.46.3.2",
+      "url": "https://www.notateslaapp.com/software-updates/version/2026.46.3.2/release-notes",
+      "releaseDate": "December 13, 2026",
+      "features": [
+        {
+          "id": "release-notes-not-available-2026.46.3.2",
+          "title": "Release notes are not available.",
+          "type": "official",
+          "description": "Please check back shortly. If you have received 2026.46.3.2, you can share release notes with us below.",
+          "image": null,
+          "imageDark": null,
+          "links": [
+            {
+              "title": "Share Release Notes",
+              "url": "https://www.notateslaapp.com/share-release?version=2026.46.3.2"
+            }
+          ],
+          "availability": null,
+          "models": [],
+          "categories": [
+            "Vehicle OS"
+          ],
+          "primaryCategory": "Vehicle OS"
         }
       ]
     },
@@ -397673,16 +397700,16 @@
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2019.40.50.1/release-notes"
     },
     {
-      "id": "release-notes-not-available-2026.46.3.2",
+      "id": "release-notes-not-available-2026.46.25.4",
       "title": "Release notes are not available.",
       "type": "official",
-      "description": "Please check back shortly. If you have received 2026.46.3.2, you can share release notes with us below.",
+      "description": "Please check back shortly. If you have received 2026.46.25.4, you can share release notes with us below.",
       "image": null,
       "imageDark": null,
       "links": [
         {
           "title": "Share Release Notes",
-          "url": "https://www.notateslaapp.com/share-release?version=2026.46.3.2"
+          "url": "https://www.notateslaapp.com/share-release?version=2026.46.25.4"
         }
       ],
       "availability": null,
@@ -397691,9 +397718,9 @@
         "Vehicle OS"
       ],
       "primaryCategory": "Vehicle OS",
-      "version": "2026.46.3.2",
-      "releaseDate": "December 13, 2026",
-      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.46.3.2/release-notes"
+      "version": "2026.46.25.4",
+      "releaseDate": "December 31, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.46.25.4/release-notes"
     },
     {
       "id": "quieter-turn-signals-option-20263810013-detail",
@@ -403234,6 +403261,29 @@
       "version": "2026.44.25.1",
       "releaseDate": "December 17, 2026",
       "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.44.25.1/release-notes"
+    },
+    {
+      "id": "release-notes-not-available-2026.46.3.2",
+      "title": "Release notes are not available.",
+      "type": "official",
+      "description": "Please check back shortly. If you have received 2026.46.3.2, you can share release notes with us below.",
+      "image": null,
+      "imageDark": null,
+      "links": [
+        {
+          "title": "Share Release Notes",
+          "url": "https://www.notateslaapp.com/share-release?version=2026.46.3.2"
+        }
+      ],
+      "availability": null,
+      "models": [],
+      "categories": [
+        "Vehicle OS"
+      ],
+      "primaryCategory": "Vehicle OS",
+      "version": "2026.46.3.2",
+      "releaseDate": "December 13, 2026",
+      "releaseUrl": "https://www.notateslaapp.com/software-updates/version/2026.46.3.2/release-notes"
     },
     {
       "id": "quieter-turn-signals-option-202638300-detail",
@@ -627306,7 +627356,7 @@
     "scrapedAt": "2026-08-14T14:31:42.343Z"
   },
   "electrekEnrichment": {
-    "enrichedAt": "2026-12-31T02:01:52.727Z",
+    "enrichedAt": "2026-12-31T09:39:40.722Z",
     "enrichedCount": 81
   },
   "model3Historical": {
